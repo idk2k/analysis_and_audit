@@ -1,0 +1,1883 @@
+========================================================
+ПОИСК СЕТЕВЫХ ИНДИКАТОРОВ (IP, URL, СОКЕТЫ) В ИСХОДНИКАХ
+========================================================
+
+########################################################
+РЕПОЗИТОРИЙ: blockcheckw
+########################################################
+
+--- [1] ВСЕ IPv4-АДРЕСА В КОДЕ И КОНФИГАХ ---
+/tmp/repos/blockcheckw/tools/test_strategy.sh:9:104.21.32.39
+/tmp/repos/blockcheckw/tests/repro/nfq-throughput-ab.sh:67:127.0.0.1
+/tmp/repos/blockcheckw/tests/repro/nfq-throughput-ab.sh:98:127.0.0.1
+/tmp/repos/blockcheckw/tests/repro/nfq-throughput-ab.sh:115:127.0.0.1
+/tmp/repos/blockcheckw/tests/repro/nfq-throughput-ab.sh:166:127.0.0.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:144:1.1.1.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:169:1.1.1.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:213:1.1.1.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:314:1.1.1.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:338:1.1.1.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:385:1.1.1.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:421:1.1.1.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:439:1.1.1.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:538:1.0.0.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:538:1.1.1.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:553:1.0.0.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:761:127.0.0.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:834:127.0.0.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:840:127.0.0.1
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:866:127.0.0.1
+/tmp/repos/blockcheckw/tests/parallel_benchmark.rs:79:172.67.182.217
+/tmp/repos/blockcheckw/src/main.rs:74:100.64.0.5
+/tmp/repos/blockcheckw/src/main.rs:1209:127.0.0.1
+/tmp/repos/blockcheckw/src/main.rs:1214:127.0.0.1
+/tmp/repos/blockcheckw/src/network/isp.rs:64:1.2.3.4
+/tmp/repos/blockcheckw/src/network/isp.rs:77:1.2.3.4
+/tmp/repos/blockcheckw/src/network/isp.rs:101:1.2.3.4
+/tmp/repos/blockcheckw/src/network/isp.rs:109:1.2.3.4
+/tmp/repos/blockcheckw/src/network/dns.rs:310:192.168.1.1
+/tmp/repos/blockcheckw/src/network/dns.rs:311:0.0.0.0
+/tmp/repos/blockcheckw/src/network/dns.rs:312:255.255.255.255
+/tmp/repos/blockcheckw/src/network/dns.rs:313:1.2.3.4
+/tmp/repos/blockcheckw/src/network/dns.rs:314:172.67.182.217
+/tmp/repos/blockcheckw/src/network/dns.rs:319:256.1.1.1
+/tmp/repos/blockcheckw/src/network/dns.rs:321:1.2.3.4
+/tmp/repos/blockcheckw/src/network/http_client.rs:961:127.0.0.1
+/tmp/repos/blockcheckw/src/network/http_client.rs:1152:1.2.3.4
+/tmp/repos/blockcheckw/src/network/http_client.rs:1153:1.2.3.4
+/tmp/repos/blockcheckw/src/network/http_client.rs:1158:1.2.3.4
+/tmp/repos/blockcheckw/src/network/http_client.rs:1158:5.6.7.8
+/tmp/repos/blockcheckw/src/network/via.rs:361:127.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:365:127.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:388:10.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:392:10.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:403:192.168.1.1
+/tmp/repos/blockcheckw/src/network/via.rs:407:192.168.1.1
+/tmp/repos/blockcheckw/src/network/via.rs:429:10.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:430:10.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:444:10.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:445:10.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:516:10.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:517:10.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:563:127.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:566:93.184.216.34
+/tmp/repos/blockcheckw/src/network/via.rs:587:127.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:601:127.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:604:93.184.216.34
+/tmp/repos/blockcheckw/src/network/via.rs:624:127.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:633:127.0.0.1
+/tmp/repos/blockcheckw/src/network/via.rs:636:93.184.216.34
+/tmp/repos/blockcheckw/src/network/via.rs:666:127.0.0.1
+/tmp/repos/blockcheckw/src/network/doh.rs:26:1.1.1.1
+/tmp/repos/blockcheckw/src/network/doh.rs:31:8.8.8.8
+/tmp/repos/blockcheckw/src/network/doh.rs:36:9.9.9.9
+/tmp/repos/blockcheckw/src/network/doh.rs:181:172.67.182.217
+/tmp/repos/blockcheckw/src/network/doh.rs:181:104.21.32.39
+/tmp/repos/blockcheckw/src/network/doh.rs:183:172.67.182.217
+/tmp/repos/blockcheckw/src/network/doh.rs:183:104.21.32.39
+/tmp/repos/blockcheckw/src/network/doh.rs:189:93.184.216.34
+/tmp/repos/blockcheckw/src/network/doh.rs:191:93.184.216.34
+/tmp/repos/blockcheckw/src/firewall/nftables.rs:148:1.2.3.4
+/tmp/repos/blockcheckw/src/firewall/nftables.rs:218:1.2.3.4
+/tmp/repos/blockcheckw/src/firewall/nftables.rs:248:1.2.3.4
+/tmp/repos/blockcheckw/src/firewall/nftables.rs:288:1.2.3.4
+/tmp/repos/blockcheckw/src/firewall/nftables.rs:317:1.2.3.4
+/tmp/repos/blockcheckw/src/cmd/mod.rs:1074:10.0.0.1
+/tmp/repos/blockcheckw/src/pipeline/test_runner.rs:153:127.0.0.1
+/tmp/repos/blockcheckw/src/pipeline/test_runner.rs:195:127.0.0.1
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:109:100.64.0.2
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:176:127.0.0.1
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:238:127.0.0.1
+
+--- [2] ВСЕ URL (HTTP / HTTPS / WS / SOCKS) ---
+/tmp/repos/blockcheckw/tools/test_strategy.sh:54:https://$DOMAIN
+/tmp/repos/blockcheckw/.gitmodules:3:https://github.com/bol-van/zapret2.git
+/tmp/repos/blockcheckw/SECURITY.md:15:https://github.com/bol-van/zapret2
+/tmp/repos/blockcheckw/CONTRIBUTING.md:5:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/.github/workflows/release-please.yml:127:https://github.com/cro
+/tmp/repos/blockcheckw/.github/FUNDING.yml:1:https://github.com/rcd27/blockcheckw#donate
+/tmp/repos/blockcheckw/Cargo.toml:21:https://github.com/rcd27/reflex
+/tmp/repos/blockcheckw/Cargo.toml:22:https://github.com/rcd27/reflex
+/tmp/repos/blockcheckw/Cargo.lock:8:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:17:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:32:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:38:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:47:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:56:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:67:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:73:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:84:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:95:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:106:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:112:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:118:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:128:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:141:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:168:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:188:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:194:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:232:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:238:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:244:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:256:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:262:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:268:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:279:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:289:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:301:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:310:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:322:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:328:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:337:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:343:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:356:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:365:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:371:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:377:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:383:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:389:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:399:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:405:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:411:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:417:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:432:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:442:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:448:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:459:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:465:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:476:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:482:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:488:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:505:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:516:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:528:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:534:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:553:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:559:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:565:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:571:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:581:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:591:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:604:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:610:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:616:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:638:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:651:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:672:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:682:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:692:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:705:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:711:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:720:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:726:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:736:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:747:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:753:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:759:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:765:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:774:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:780:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:786:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:792:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:803:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:815:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:824:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:830:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:836:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:842:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:856:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:875:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:887:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:908:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:914:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:923:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:934:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:940:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:946:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:952:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:961:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:970:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:980:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:993:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1002:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1008:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1019:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1030:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1040:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1049:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1055:https://github.com/rcd27/reflex?rev=08bc0b4#08bc0b44aa4df4bf08d697c0a4c6450d44d96833
+/tmp/repos/blockcheckw/Cargo.lock:1067:https://github.com/rcd27/reflex?rev=08bc0b4#08bc0b44aa4df4bf08d697c0a4c6450d44d96833
+/tmp/repos/blockcheckw/Cargo.lock:1076:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1088:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1099:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1105:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1119:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1134:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1143:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1155:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1161:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1171:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1180:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1191:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1204:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1213:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1219:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1229:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1235:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1241:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1251:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1261:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1267:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1273:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1284:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1295:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1301:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1310:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1319:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1330:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1341:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1350:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1366:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1377:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1387:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1398:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1412:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1442:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1462:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1476:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1482:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1488:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1499:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1510:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1520:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1531:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1549:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1567:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1573:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1579:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1585:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1591:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1597:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1603:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1612:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1618:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1630:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1640:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1653:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1662:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1672:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1681:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1687:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1693:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1702:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1711:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1720:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1729:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1745:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1751:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1757:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1763:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1769:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1775:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1781:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1787:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1793:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1802:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1813:https://github.com/ru
+/tmp/repos/blockcheckw/Cargo.lock:1819:https://github.com/ru
+/tmp/repos/blockcheckw/tests/nfqws2_isolation.rs:20:https://` в литералах.
+/tmp/repos/blockcheckw/src/main.rs:74:socks5://ho
+/tmp/repos/blockcheckw/src/main.rs:282:socks5://ho
+/tmp/repos/blockcheckw/src/main.rs:861:socks5://ho
+/tmp/repos/blockcheckw/src/main.rs:1005:https://raw.githubu
+/tmp/repos/blockcheckw/src/main.rs:1209:socks5://127.0.0.1:1080
+/tmp/repos/blockcheckw/src/main.rs:1214:socks5://127.0.0.1:1080
+/tmp/repos/blockcheckw/src/network/http_client.rs:587:https://www.xnxx.com/path
+/tmp/repos/blockcheckw/src/network/http_client.rs:1113:https://example.com/
+/tmp/repos/blockcheckw/src/network/http_client.rs:1130:https://warning.i
+/tmp/repos/blockcheckw/src/network/http_client.rs:1307:https://www.xnxx.com/
+/tmp/repos/blockcheckw/src/network/http_client.rs:1310:https://www.xnxx.com/
+/tmp/repos/blockcheckw/src/network/http_client.rs:1327:https://rutracker.org/forum/index.php
+/tmp/repos/blockcheckw/src/network/http_client.rs:1335:https://www.xnxx.com/
+/tmp/repos/blockcheckw/src/network/http_client.rs:1343:https://www.xnxx.com
+/tmp/repos/blockcheckw/src/network/http_client.rs:1347:https://www.xnxx.com/
+/tmp/repos/blockcheckw/src/network/http_client.rs:1366:https://warning.rkn.gov.ru/blocked
+/tmp/repos/blockcheckw/src/network/http_client.rs:1386:https://www.xnxx.com/path
+/tmp/repos/blockcheckw/src/network/http_client.rs:1390:http://example.com
+/tmp/repos/blockcheckw/src/network/http_client.rs:1394:https://ho
+/tmp/repos/blockcheckw/src/network/via.rs:36:socks5://ho
+/tmp/repos/blockcheckw/src/network/via.rs:37:http://ho
+/tmp/repos/blockcheckw/src/network/via.rs:38:https://…`          → error (TLS not 
+/tmp/repos/blockcheckw/src/network/via.rs:54:http:// in
+/tmp/repos/blockcheckw/src/network/via.rs:361:socks5://127.0.0.1:1080
+/tmp/repos/blockcheckw/src/network/via.rs:374:socks5://proxy.example.com:9050
+/tmp/repos/blockcheckw/src/network/via.rs:388:http://10.0.0.1:3128
+/tmp/repos/blockcheckw/src/network/via.rs:452:https://proxy:443
+/tmp/repos/blockcheckw/src/network/via.rs:455:http://: {err}
+/tmp/repos/blockcheckw/src/network/via.rs:467:http://ho
+/tmp/repos/blockcheckw/src/network/via.rs:472:http://ho
+/tmp/repos/blockcheckw/src/network/via.rs:477:http://ho
+/tmp/repos/blockcheckw/src/network/via.rs:482:http://:8080
+/tmp/repos/blockcheckw/src/network/via.rs:489:socks5://[::1]:1080
+/tmp/repos/blockcheckw/src/network/via.rs:501:http://[fe80::1]:3128
+/tmp/repos/blockcheckw/src/network/update_check.rs:3:https://api.github.com/repo
+/tmp/repos/blockcheckw/src/pipeline/test_report.rs:327:http://howardhinnant.github.io/date_algorithm
+/tmp/repos/blockcheckw/src/pipeline/baseline.rs:168:https://warning.i
+/tmp/repos/blockcheckw/src/pipeline/baseline.rs:250:https://www.cloudflare.com/
+/tmp/repos/blockcheckw/src/pipeline/check.rs:1082:http://blocked.gov.ru/
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:22:https://github.com/bol-van/zapret2
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:27:https://github.com/bol-van/zapret2/relea
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:40:https://raw.githubu
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:46:https://raw.githubu
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:59:https://github.com/rcd27/blockcheckw/relea
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:176:socks5://127.0.0.1:1080
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:238:socks5://127.0.0.1:1080
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:384:https://github.com/bol-van/zapret2/relea
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:427:https://github.com/bol-van/zapret2
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:428:https://github.com/rcd27/blockcheckw/relea
+/tmp/repos/blockcheckw/README.md:3:https://github.com/rcd27/blockcheckw/action
+/tmp/repos/blockcheckw/README.md:3:https://github.com/rcd27/blockcheckw/action
+/tmp/repos/blockcheckw/README.md:4:https://img.
+/tmp/repos/blockcheckw/README.md:4:https://github.com/rcd27/blockcheckw/relea
+/tmp/repos/blockcheckw/README.md:5:https://img.
+/tmp/repos/blockcheckw/README.md:6:https://img.
+/tmp/repos/blockcheckw/README.md:6:https://github.com/rcd27/blockcheckw/relea
+/tmp/repos/blockcheckw/README.md:8:https://github.com/bol-van/zapret2
+/tmp/repos/blockcheckw/README.md:118:socks5://ho
+/tmp/repos/blockcheckw/README.md:492:https://github.com/bol-van/zapret2
+/tmp/repos/blockcheckw/scripts/install.sh:6:https://raw.githubu
+/tmp/repos/blockcheckw/scripts/install.sh:68:https://api.github.com/repo
+/tmp/repos/blockcheckw/scripts/install.sh:71:https://api.github.com/repo
+/tmp/repos/blockcheckw/scripts/install.sh:82:https://github.com/${REPO}/relea
+/tmp/repos/blockcheckw/release-please-config.json:2:https://raw.githubu
+/tmp/repos/blockcheckw/CHANGELOG.md:3:https://github.com/rcd27/blockcheckw/compare/v0.12.0...v0.12.1
+/tmp/repos/blockcheckw/CHANGELOG.md:8:https://github.com/rcd27/blockcheckw/commit/0db1f4514339807c309ab2cee46d76d24cd059f9
+/tmp/repos/blockcheckw/CHANGELOG.md:9:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:9:https://github.com/rcd27/blockcheckw/commit/4135ef9bcd195c04596c316372a801704d627300
+/tmp/repos/blockcheckw/CHANGELOG.md:11:https://github.com/rcd27/blockcheckw/compare/v0.11.4...v0.12.0
+/tmp/repos/blockcheckw/CHANGELOG.md:21:https://github.com/rcd27/blockcheckw/commit/1529c06cabba8d3afa8a0398e0398af6057616e2
+/tmp/repos/blockcheckw/CHANGELOG.md:22:https://github.com/rcd27/blockcheckw/commit/8e7e9abdab6cf6a8ddb1c6ace83ad749174a2cb0
+/tmp/repos/blockcheckw/CHANGELOG.md:23:https://github.com/rcd27/blockcheckw/commit/bc7403d3b52b5333ee9ab7a071a2c25fc894e903
+/tmp/repos/blockcheckw/CHANGELOG.md:24:https://github.com/rcd27/blockcheckw/commit/1e235022192b99ef1168a2cb8fd37d0bc2c63677
+/tmp/repos/blockcheckw/CHANGELOG.md:25:https://github.com/rcd27/blockcheckw/commit/f7c8aad63894671f3e96643c9b26e0a1b98cc7f3
+/tmp/repos/blockcheckw/CHANGELOG.md:30:https://github.com/rcd27/blockcheckw/commit/3c8ee824ca3b7710bc2447cc19c6410468696810
+/tmp/repos/blockcheckw/CHANGELOG.md:31:https://github.com/rcd27/blockcheckw/commit/094102b041cdcbd04f0896af3c4dd2a93e0a0c01
+/tmp/repos/blockcheckw/CHANGELOG.md:32:https://github.com/rcd27/blockcheckw/commit/09e48bce0e91d5a1db830aa4e5255fcd012d7250
+/tmp/repos/blockcheckw/CHANGELOG.md:33:https://github.com/rcd27/blockcheckw/commit/43c0e42857587a47836fc17a6186254cde8dc647
+/tmp/repos/blockcheckw/CHANGELOG.md:34:https://github.com/rcd27/blockcheckw/commit/9e2e96d6c34583a128a57dd038b789b15dbe9fb1
+/tmp/repos/blockcheckw/CHANGELOG.md:35:https://github.com/rcd27/blockcheckw/commit/3f5a001ccb6c2f210ee10846476a4c921475ba54
+/tmp/repos/blockcheckw/CHANGELOG.md:37:https://github.com/rcd27/blockcheckw/compare/v0.11.3...v0.11.4
+/tmp/repos/blockcheckw/CHANGELOG.md:42:https://github.com/rcd27/blockcheckw/commit/02ef875c12db650f699b02ffaeb4627cc38c104d
+/tmp/repos/blockcheckw/CHANGELOG.md:47:https://github.com/rcd27/blockcheckw/commit/9cf72f6b593343b48b4437b8abb8c265d0b3f762
+/tmp/repos/blockcheckw/CHANGELOG.md:49:https://github.com/rcd27/blockcheckw/compare/v0.11.2...v0.11.3
+/tmp/repos/blockcheckw/CHANGELOG.md:54:https://github.com/rcd27/blockcheckw/commit/8997e302b6e634ea72b060c57d5cdaa1921ee70f
+/tmp/repos/blockcheckw/CHANGELOG.md:59:https://github.com/rcd27/blockcheckw/commit/69e7193fa6ad4663eb293610f54c0f22648fc826
+/tmp/repos/blockcheckw/CHANGELOG.md:61:https://github.com/rcd27/blockcheckw/compare/v0.11.1...v0.11.2
+/tmp/repos/blockcheckw/CHANGELOG.md:66:https://github.com/rcd27/blockcheckw/commit/c03d96fd607e97851a2721affb8c09f804371ea1
+/tmp/repos/blockcheckw/CHANGELOG.md:71:https://github.com/rcd27/blockcheckw/commit/881abe12259ae8dee22e7f8b60fce51740a283b9
+/tmp/repos/blockcheckw/CHANGELOG.md:73:https://github.com/rcd27/blockcheckw/compare/v0.11.0...v0.11.1
+/tmp/repos/blockcheckw/CHANGELOG.md:78:https://github.com/rcd27/blockcheckw/commit/ebf597eb6260c865c70408c3f2e33161a45a46c5
+/tmp/repos/blockcheckw/CHANGELOG.md:80:https://github.com/rcd27/blockcheckw/compare/v0.10.0...v0.11.0
+/tmp/repos/blockcheckw/CHANGELOG.md:93:https://github.com/rcd27/blockcheckw/commit/1857fa7b5400b032312b8fd4334b6a4daad57cb7
+/tmp/repos/blockcheckw/CHANGELOG.md:94:https://github.com/rcd27/blockcheckw/commit/abfbade4288f3ce98fca03da959b9223d73b33d0
+/tmp/repos/blockcheckw/CHANGELOG.md:95:https://github.com/rcd27/blockcheckw/commit/3b39eec3a91dac5d53ce794f8829c225534e9221
+/tmp/repos/blockcheckw/CHANGELOG.md:96:https://github.com/rcd27/blockcheckw/commit/89c7d94c61be584c162e5be91c8395b7cc61ca3a
+/tmp/repos/blockcheckw/CHANGELOG.md:97:https://github.com/rcd27/blockcheckw/commit/77f50a1e0bfc003600cca8d8f6f7eb6050506304
+/tmp/repos/blockcheckw/CHANGELOG.md:98:https://github.com/rcd27/blockcheckw/commit/da9fbcb3e065e6831fb68f3dfdd8d9337e66f870
+/tmp/repos/blockcheckw/CHANGELOG.md:99:https://github.com/rcd27/blockcheckw/commit/38e1c2160af58fe815dd19da8e179860a2b5aae5
+/tmp/repos/blockcheckw/CHANGELOG.md:100:https://github.com/rcd27/blockcheckw/commit/e0df328fce819b87fb1c4884c21d83413c9413ca
+/tmp/repos/blockcheckw/CHANGELOG.md:101:https://github.com/rcd27/blockcheckw/commit/f4008372e76e6702ed22dd484c7c8fe495db6771
+/tmp/repos/blockcheckw/CHANGELOG.md:102:https://github.com/rcd27/blockcheckw/commit/8a36b1cc84654e934e5ad8dc8bd3dce7f33accbb
+/tmp/repos/blockcheckw/CHANGELOG.md:107:https://github.com/rcd27/blockcheckw/commit/8c3e4605dca20a35f85ef94a3078d412880ffbf9
+/tmp/repos/blockcheckw/CHANGELOG.md:108:https://github.com/rcd27/blockcheckw/commit/f5dd02aaf7d463b8b4bd7a67063ff351572dad90
+/tmp/repos/blockcheckw/CHANGELOG.md:109:https://github.com/rcd27/blockcheckw/commit/97379138c2ed54aca500422bd2bc9f653a610387
+/tmp/repos/blockcheckw/CHANGELOG.md:111:https://github.com/rcd27/blockcheckw/compare/v0.9.5...v0.10.0
+/tmp/repos/blockcheckw/CHANGELOG.md:120:https://github.com/rcd27/blockcheckw/commit/3df1f68c7a5fa6fc4f229d7ae15499433bb7bbbc
+/tmp/repos/blockcheckw/CHANGELOG.md:122:https://github.com/rcd27/blockcheckw/compare/v0.9.4...v0.9.5
+/tmp/repos/blockcheckw/CHANGELOG.md:127:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:127:https://github.com/rcd27/blockcheckw/commit/d9692e328cd0844108f38d57860c02bf8fae4654
+/tmp/repos/blockcheckw/CHANGELOG.md:129:https://github.com/rcd27/blockcheckw/compare/v0.9.3...v0.9.4
+/tmp/repos/blockcheckw/CHANGELOG.md:134:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:134:https://github.com/rcd27/blockcheckw/commit/4caabb77121e967d8214f761101e96f51a482c46
+/tmp/repos/blockcheckw/CHANGELOG.md:135:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:135:https://github.com/rcd27/blockcheckw/commit/52bef70acd3a208e6555c1aee34ce6e219715191
+/tmp/repos/blockcheckw/CHANGELOG.md:136:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:136:https://github.com/rcd27/blockcheckw/commit/6eb1d92ad8916606ddd6f618cd38c39099c1d25c
+/tmp/repos/blockcheckw/CHANGELOG.md:137:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:137:https://github.com/rcd27/blockcheckw/commit/dc16c6064e236424e45fbc64ef74681f01c3cfc6
+/tmp/repos/blockcheckw/CHANGELOG.md:138:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:138:https://github.com/rcd27/blockcheckw/commit/b4208a16ca9c7b96de2e8fe54fc98aba9846fea9
+/tmp/repos/blockcheckw/CHANGELOG.md:139:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:139:https://github.com/rcd27/blockcheckw/commit/9add2d4970e3308ddf4cb454b0753d68ca67d9a5
+/tmp/repos/blockcheckw/CHANGELOG.md:140:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:140:https://github.com/rcd27/blockcheckw/commit/263346709ebcda408f746d627c80c9f0e25b7fc7
+/tmp/repos/blockcheckw/CHANGELOG.md:145:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:145:https://github.com/rcd27/blockcheckw/commit/9a74f949a02724fc1d0eef09d583b6296e3d47d5
+/tmp/repos/blockcheckw/CHANGELOG.md:147:https://github.com/rcd27/blockcheckw/compare/v0.9.2...v0.9.3
+/tmp/repos/blockcheckw/CHANGELOG.md:152:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:152:https://github.com/rcd27/blockcheckw/commit/168ef312d1dc31d2b6f8c17a0629429b3a404733
+/tmp/repos/blockcheckw/CHANGELOG.md:153:https://github.com/rcd27/blockcheckw/commit/6ef57dc6c8c926f52d8dba29f52ea52cd068e7a7
+/tmp/repos/blockcheckw/CHANGELOG.md:154:https://github.com/rcd27/blockcheckw/commit/482d46d83d48c55c9caf3e4d6769d1190a509e20
+/tmp/repos/blockcheckw/CHANGELOG.md:156:https://github.com/rcd27/blockcheckw/compare/v0.9.1...v0.9.2
+/tmp/repos/blockcheckw/CHANGELOG.md:161:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:161:https://github.com/rcd27/blockcheckw/commit/5fcd746bc0e7153dad7b6001d066a38fa3a7ef26
+/tmp/repos/blockcheckw/CHANGELOG.md:163:https://github.com/rcd27/blockcheckw/compare/v0.9.0...v0.9.1
+/tmp/repos/blockcheckw/CHANGELOG.md:168:https://github.com/rcd27/blockcheckw/commit/60bd91d01a98676a710761b14b58d50a7d135473
+/tmp/repos/blockcheckw/CHANGELOG.md:173:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:173:https://github.com/rcd27/blockcheckw/commit/18373573c3f8d55bdc1feb79cf8964d3560bab6e
+/tmp/repos/blockcheckw/CHANGELOG.md:174:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:174:https://github.com/rcd27/blockcheckw/commit/d0e5e8af9d0a46d7de9b06b3abf1da13c3f3c55a
+/tmp/repos/blockcheckw/CHANGELOG.md:176:https://github.com/rcd27/blockcheckw/compare/v0.8.10...v0.9.0
+/tmp/repos/blockcheckw/CHANGELOG.md:185:https://github.com/rcd27/blockcheckw/commit/7060ca5165067ffd392a0b55d0b0bc5593c38fad
+/tmp/repos/blockcheckw/CHANGELOG.md:187:https://github.com/rcd27/blockcheckw/compare/v0.8.9...v0.8.10
+/tmp/repos/blockcheckw/CHANGELOG.md:192:https://github.com/rcd27/blockcheckw/commit/7cfacf3228926c20b938889333b712ea5458275c
+/tmp/repos/blockcheckw/CHANGELOG.md:197:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:197:https://github.com/rcd27/blockcheckw/commit/87e1aff6b3ba802ba70731422788a4dbc01dd504
+/tmp/repos/blockcheckw/CHANGELOG.md:198:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:198:https://github.com/rcd27/blockcheckw/commit/8376984fd0741bd708d8998bcd8b39484a0c07e4
+/tmp/repos/blockcheckw/CHANGELOG.md:200:https://github.com/rcd27/blockcheckw/compare/v0.8.8...v0.8.9
+/tmp/repos/blockcheckw/CHANGELOG.md:205:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:205:https://github.com/rcd27/blockcheckw/commit/aae465e9d457912a469cb2d71aa086acf3f74b68
+/tmp/repos/blockcheckw/CHANGELOG.md:206:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:206:https://github.com/rcd27/blockcheckw/commit/567cdaebe8374db78e4b4f3194afeb4eee9230fd
+/tmp/repos/blockcheckw/CHANGELOG.md:207:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:207:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:207:https://github.com/rcd27/blockcheckw/commit/d1f9e94c2fc2af0f856e74878f7fadbc2cb8563e
+/tmp/repos/blockcheckw/CHANGELOG.md:208:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:208:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:208:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:208:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:208:https://github.com/rcd27/blockcheckw/commit/4817671179c4364cd944bd768bda6d4f02690805
+/tmp/repos/blockcheckw/CHANGELOG.md:210:https://github.com/rcd27/blockcheckw/compare/v0.8.7...v0.8.8
+/tmp/repos/blockcheckw/CHANGELOG.md:215:https://github.com/rcd27/blockcheckw/commit/e94b10e8dc3c9b19d4c31dec8a75f67c66742b72
+/tmp/repos/blockcheckw/CHANGELOG.md:217:https://github.com/rcd27/blockcheckw/compare/v0.8.6...v0.8.7
+/tmp/repos/blockcheckw/CHANGELOG.md:222:https://github.com/rcd27/blockcheckw/commit/68332fea0d9ada925e483cad3cc70a3b6a4dcb8e
+/tmp/repos/blockcheckw/CHANGELOG.md:223:https://github.com/rcd27/blockcheckw/commit/ea5c21675dd3eae79041ec805150d27aae7e8a0d
+/tmp/repos/blockcheckw/CHANGELOG.md:224:https://github.com/rcd27/blockcheckw/commit/308b539f20c60d63d2733a45ce17e805b9b90172
+/tmp/repos/blockcheckw/CHANGELOG.md:225:https://github.com/rcd27/blockcheckw/commit/5bb821cce6896baf2a92919b1c82c870739e0bb3
+/tmp/repos/blockcheckw/CHANGELOG.md:226:https://github.com/rcd27/blockcheckw/commit/56174945d7aca4409b21b48d0597b5e5f7b56309
+/tmp/repos/blockcheckw/CHANGELOG.md:231:https://github.com/rcd27/blockcheckw/commit/26f8c00ce5491d6dc1aac08913eca3107b4d2834
+/tmp/repos/blockcheckw/CHANGELOG.md:232:https://github.com/rcd27/blockcheckw/commit/ee769005aa3c59b03a90b2260818bd7f54cfc4ee
+/tmp/repos/blockcheckw/CHANGELOG.md:233:https://github.com/rcd27/blockcheckw/commit/70c8e381fa15246e938c36a21b891df57fbc35b5
+/tmp/repos/blockcheckw/CHANGELOG.md:234:https://github.com/rcd27/blockcheckw/commit/69665f4bfb46a7d774e6dc982e13825106c99837
+/tmp/repos/blockcheckw/CHANGELOG.md:235:https://github.com/rcd27/blockcheckw/commit/d2451ac8df895a5716d4d649a10d70052d2a1ba5
+/tmp/repos/blockcheckw/CHANGELOG.md:236:https://github.com/rcd27/blockcheckw/commit/08189aa79b5d9c8ed0f1736296875720e4a62f02
+/tmp/repos/blockcheckw/CHANGELOG.md:238:https://github.com/rcd27/blockcheckw/compare/v0.8.5...v0.8.6
+/tmp/repos/blockcheckw/CHANGELOG.md:243:https://github.com/rcd27/blockcheckw/commit/df13615e04d4455dfe70e35684aa01b7e4a4ee1a
+/tmp/repos/blockcheckw/CHANGELOG.md:245:https://github.com/rcd27/blockcheckw/compare/v0.8.4...v0.8.5
+/tmp/repos/blockcheckw/CHANGELOG.md:250:https://github.com/rcd27/blockcheckw/commit/6c4fe364ba4cc05f43e98d14b850553625649501
+/tmp/repos/blockcheckw/CHANGELOG.md:251:https://github.com/rcd27/blockcheckw/commit/a803ea69cee790bd771054219377c6cb77b8a567
+/tmp/repos/blockcheckw/CHANGELOG.md:253:https://github.com/rcd27/blockcheckw/compare/v0.8.3...v0.8.4
+/tmp/repos/blockcheckw/CHANGELOG.md:258:https://github.com/rcd27/blockcheckw/commit/0cba1d06e63d4a4df53b7fe75b66174097db8479
+/tmp/repos/blockcheckw/CHANGELOG.md:258:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:259:https://github.com/rcd27/blockcheckw/commit/a8240e3affeb480d63aee35fdd523f0ef47c23d6
+/tmp/repos/blockcheckw/CHANGELOG.md:261:https://github.com/rcd27/blockcheckw/compare/v0.8.2...v0.8.3
+/tmp/repos/blockcheckw/CHANGELOG.md:266:https://github.com/rcd27/blockcheckw/commit/bd401ff731eb891f6b3043c85e3218e98ed269b6
+/tmp/repos/blockcheckw/CHANGELOG.md:268:https://github.com/rcd27/blockcheckw/compare/v0.8.1...v0.8.2
+/tmp/repos/blockcheckw/CHANGELOG.md:273:https://github.com/rcd27/blockcheckw/commit/4c17cb1fb8ee9483e22175e165f02a421c7770ff
+/tmp/repos/blockcheckw/CHANGELOG.md:275:https://github.com/rcd27/blockcheckw/compare/v0.8.0...v0.8.1
+/tmp/repos/blockcheckw/CHANGELOG.md:280:https://github.com/rcd27/blockcheckw/commit/706c7e452557c8e663f5fdcc32039410da3d583e
+/tmp/repos/blockcheckw/CHANGELOG.md:280:https://github.com/rcd27/blockcheckw/i
+/tmp/repos/blockcheckw/CHANGELOG.md:282:https://github.com/rcd27/blockcheckw/compare/v0.7.1...v0.8.0
+/tmp/repos/blockcheckw/CHANGELOG.md:298:https://github.com/rcd27/blockcheckw/commit/9c877da8352caaaba5c58fb12a5982be5ff38968
+/tmp/repos/blockcheckw/CHANGELOG.md:299:https://github.com/rcd27/blockcheckw/commit/a9dd5ab7344aa7e1744eb5dd7058b7342c649f0b
+/tmp/repos/blockcheckw/CHANGELOG.md:300:https://github.com/rcd27/blockcheckw/commit/b69643083fc663588f67458234cbcbfb160c80be
+/tmp/repos/blockcheckw/CHANGELOG.md:301:https://github.com/rcd27/blockcheckw/commit/84732e076a47a8b75f7c3759974973bca826d0a2
+/tmp/repos/blockcheckw/CHANGELOG.md:302:https://github.com/rcd27/blockcheckw/commit/0969b45dae774f8c9f2fd1a58af333b15fe9209e
+/tmp/repos/blockcheckw/CHANGELOG.md:303:https://github.com/rcd27/blockcheckw/commit/f0b5be999bbeb9ed6fa5709895aa9b2bc09847fd
+/tmp/repos/blockcheckw/CHANGELOG.md:304:https://github.com/rcd27/blockcheckw/commit/c1cca73f5de41d050e74937fcc6e941d307098bc
+/tmp/repos/blockcheckw/CHANGELOG.md:305:https://github.com/rcd27/blockcheckw/commit/efaad40420835e9a19b15d09a4e7fc512fae0b58
+/tmp/repos/blockcheckw/CHANGELOG.md:306:https://github.com/rcd27/blockcheckw/commit/f9fd623c1bbce0d81724d7fa6e579733117b073a
+/tmp/repos/blockcheckw/CHANGELOG.md:307:https://github.com/rcd27/blockcheckw/commit/c04ea7caec73a69fdbede83afeac24189ad4c655
+/tmp/repos/blockcheckw/CHANGELOG.md:308:https://github.com/rcd27/blockcheckw/commit/0e43a7a3c7c3084884f7756de27926086501ceb1
+/tmp/repos/blockcheckw/CHANGELOG.md:309:https://github.com/rcd27/blockcheckw/commit/55647e0c3eff847d5c17fe82f2ef4e697bf0bf7d
+/tmp/repos/blockcheckw/CHANGELOG.md:310:https://github.com/rcd27/blockcheckw/commit/9bab1764226c976536f04e063f8aa30a986d0de6
+/tmp/repos/blockcheckw/CHANGELOG.md:311:https://github.com/rcd27/blockcheckw/commit/d2b260cd205e1c7a159bd2e365f6eb6cff1a73cb
+/tmp/repos/blockcheckw/CHANGELOG.md:312:https://github.com/rcd27/blockcheckw/commit/c643c83c2de245405a8cba43d783c04e515725a1
+/tmp/repos/blockcheckw/CHANGELOG.md:313:https://github.com/rcd27/blockcheckw/commit/e9a7c07bd103f0ae760b16f2135ac33ca8f243e2
+/tmp/repos/blockcheckw/CHANGELOG.md:314:https://github.com/rcd27/blockcheckw/commit/3a38d58fda236473f3b3e294a2a24cd332486e17
+/tmp/repos/blockcheckw/CHANGELOG.md:315:https://github.com/rcd27/blockcheckw/commit/46f6e0eed8f8ce8c3e4b2a280d81c6bbd6ef65ba
+/tmp/repos/blockcheckw/CHANGELOG.md:316:https://github.com/rcd27/blockcheckw/commit/d4e907c26f25222a00c82cfd60aefe309b667225
+/tmp/repos/blockcheckw/CHANGELOG.md:317:https://github.com/rcd27/blockcheckw/commit/df83bbb412eacf31f0693878c45f350ebfcc6664
+/tmp/repos/blockcheckw/CHANGELOG.md:318:https://github.com/rcd27/blockcheckw/commit/370aacf3df32a25391e60da30184f3762b97fd86
+/tmp/repos/blockcheckw/CHANGELOG.md:323:https://github.com/rcd27/blockcheckw/commit/97ee04d4c6dbf30994e927750b8f921e37582933
+/tmp/repos/blockcheckw/CHANGELOG.md:324:https://github.com/rcd27/blockcheckw/commit/0122d9d109e35df2b64509d590de3c4d5f7356dd
+/tmp/repos/blockcheckw/CHANGELOG.md:325:https://github.com/rcd27/blockcheckw/commit/21a385673a4d9e2f5de8ef05450e35e046f66fa5
+/tmp/repos/blockcheckw/CHANGELOG.md:326:https://github.com/rcd27/blockcheckw/commit/0f393184d4096518fde3f44c54b93c0167014445
+/tmp/repos/blockcheckw/CHANGELOG.md:327:https://github.com/rcd27/blockcheckw/commit/7cbc7182bdc70495cb6c06d85372baf8234461f5
+/tmp/repos/blockcheckw/CHANGELOG.md:328:https://github.com/rcd27/blockcheckw/commit/3a12f3ea4d3fab97b380b265d0734720b5dc0ac6
+/tmp/repos/blockcheckw/CHANGELOG.md:329:https://github.com/rcd27/blockcheckw/commit/0dfc1fb499c671122debe97a38214a151b1e41e5
+/tmp/repos/blockcheckw/CHANGELOG.md:330:https://github.com/rcd27/blockcheckw/commit/4a914cc4dbe9c77b8f0dafc4f7f8aca2ee01cf83
+/tmp/repos/blockcheckw/CHANGELOG.md:331:https://github.com/rcd27/blockcheckw/commit/9c8bfa4ebf5445669ce5f3c761417468113889bd
+/tmp/repos/blockcheckw/CHANGELOG.md:332:https://github.com/rcd27/blockcheckw/commit/a6682bb96cb6215bb6863290f506f715d2c581dd
+/tmp/repos/blockcheckw/CHANGELOG.md:333:https://github.com/rcd27/blockcheckw/commit/df9f5689418e4543d288a5fc80fa5140ba1cf986
+/tmp/repos/blockcheckw/CHANGELOG.md:334:https://github.com/rcd27/blockcheckw/commit/5b7bd48a547d97d442ed6912d71b3bd5c1803b32
+/tmp/repos/blockcheckw/CHANGELOG.md:335:https://github.com/rcd27/blockcheckw/commit/fa9374b259a82132e788f0c0c00e67a0eaaf1b5e
+/tmp/repos/blockcheckw/CHANGELOG.md:336:https://github.com/rcd27/blockcheckw/commit/c86204f450e3092bea6845f8e1a34ddcf77e3c4c
+/tmp/repos/blockcheckw/CHANGELOG.md:337:https://github.com/rcd27/blockcheckw/commit/a1f98f58485c3ab82e1e4687d181256bc354c7d8
+/tmp/repos/blockcheckw/CHANGELOG.md:338:https://github.com/rcd27/blockcheckw/commit/a0ad7d9b1c22c3fed2a54f5bd43c3cea62ce30dc
+/tmp/repos/blockcheckw/CHANGELOG.md:339:https://github.com/rcd27/blockcheckw/commit/3844654df10e6b076441ad450098311942a68a4a
+/tmp/repos/blockcheckw/CHANGELOG.md:340:https://github.com/rcd27/blockcheckw/commit/57f6e4a999d9fa4c39898abc7d1e41049068fda6
+/tmp/repos/blockcheckw/CHANGELOG.md:341:https://github.com/rcd27/blockcheckw/commit/57345f680ac16bdfcfdca85cdaba383c39b04deb
+/tmp/repos/blockcheckw/CHANGELOG.md:342:https://github.com/rcd27/blockcheckw/commit/7ac478ee89054a2dd8293abb8bcab6043eae8f92
+/tmp/repos/blockcheckw/CHANGELOG.md:343:https://github.com/rcd27/blockcheckw/commit/09d573599c1524066f7c86e4b6f4f6d0679fcfd1
+/tmp/repos/blockcheckw/CHANGELOG.md:344:https://github.com/rcd27/blockcheckw/commit/868fe6b6e3dd27d9257e5f86416ca05e59e09442
+/tmp/repos/blockcheckw/CHANGELOG.md:345:https://github.com/rcd27/blockcheckw/commit/e776fb8be4421ba767a359c0f2d71748278a6c08
+/tmp/repos/blockcheckw/CHANGELOG.md:346:https://github.com/rcd27/blockcheckw/commit/0ea9a809bb9037aeee9f2d39069c30d4f7c81e77
+/tmp/repos/blockcheckw/CHANGELOG.md:347:https://github.com/rcd27/blockcheckw/commit/18f02678b191d0f35c08ce4bf55e83fb3c19cb82
+/tmp/repos/blockcheckw/CHANGELOG.md:348:https://github.com/rcd27/blockcheckw/commit/c61e6f8f36c28d5cba739aab4d0dd8dbc0d9640c
+/tmp/repos/blockcheckw/CHANGELOG.md:349:https://github.com/rcd27/blockcheckw/commit/11eb4d92162f5b139bb81be462018fdb55a4ffd5
+/tmp/repos/blockcheckw/CHANGELOG.md:350:https://github.com/rcd27/blockcheckw/commit/9e92b56744f616acf0e0d19fe00dd3c7cb0bf997
+/tmp/repos/blockcheckw/CHANGELOG.md:351:https://github.com/rcd27/blockcheckw/commit/d8daf8d21655d4ddf91bde16c65ce607bd70e1de
+/tmp/repos/blockcheckw/CHANGELOG.md:353:https://github.com/rcd27/blockcheckw/compare/v0.7.0...v0.7.1
+/tmp/repos/blockcheckw/CHANGELOG.md:358:https://github.com/rcd27/blockcheckw/commit/9bab1764226c976536f04e063f8aa30a986d0de6
+/tmp/repos/blockcheckw/CHANGELOG.md:363:https://github.com/rcd27/blockcheckw/commit/7cbc7182bdc70495cb6c06d85372baf8234461f5
+/tmp/repos/blockcheckw/CHANGELOG.md:364:https://github.com/rcd27/blockcheckw/commit/3a12f3ea4d3fab97b380b265d0734720b5dc0ac6
+/tmp/repos/blockcheckw/CHANGELOG.md:365:https://github.com/rcd27/blockcheckw/commit/3844654df10e6b076441ad450098311942a68a4a
+/tmp/repos/blockcheckw/CHANGELOG.md:366:https://github.com/rcd27/blockcheckw/commit/57345f680ac16bdfcfdca85cdaba383c39b04deb
+/tmp/repos/blockcheckw/CHANGELOG.md:368:https://github.com/rcd27/blockcheckw/compare/v0.6.0...v0.7.0
+/tmp/repos/blockcheckw/CHANGELOG.md:377:https://github.com/rcd27/blockcheckw/commit/3a38d58fda236473f3b3e294a2a24cd332486e17
+/tmp/repos/blockcheckw/CHANGELOG.md:382:https://github.com/rcd27/blockcheckw/commit/97ee04d4c6dbf30994e927750b8f921e37582933
+/tmp/repos/blockcheckw/CHANGELOG.md:384:https://github.com/rcd27/blockcheckw/compare/v0.5.0...v0.6.0
+/tmp/repos/blockcheckw/CHANGELOG.md:393:https://github.com/rcd27/blockcheckw/commit/18f02678b191d0f35c08ce4bf55e83fb3c19cb82
+/tmp/repos/blockcheckw/CHANGELOG.md:395:https://github.com/rcd27/blockcheckw/compare/v0.4.0...v0.5.0
+/tmp/repos/blockcheckw/CHANGELOG.md:404:https://github.com/rcd27/blockcheckw/commit/a9dd5ab7344aa7e1744eb5dd7058b7342c649f0b
+/tmp/repos/blockcheckw/CHANGELOG.md:405:https://github.com/rcd27/blockcheckw/commit/370aacf3df32a25391e60da30184f3762b97fd86
+/tmp/repos/blockcheckw/CHANGELOG.md:410:https://github.com/rcd27/blockcheckw/commit/09d573599c1524066f7c86e4b6f4f6d0679fcfd1
+/tmp/repos/blockcheckw/CHANGELOG.md:411:https://github.com/rcd27/blockcheckw/commit/9e92b56744f616acf0e0d19fe00dd3c7cb0bf997
+/tmp/repos/blockcheckw/CHANGELOG.md:413:https://github.com/rcd27/blockcheckw/compare/v0.3.2...v0.4.0
+/tmp/repos/blockcheckw/CHANGELOG.md:422:https://github.com/rcd27/blockcheckw/commit/c61e6f8f36c28d5cba739aab4d0dd8dbc0d9640c
+/tmp/repos/blockcheckw/CHANGELOG.md:423:https://github.com/rcd27/blockcheckw/commit/11eb4d92162f5b139bb81be462018fdb55a4ffd5
+/tmp/repos/blockcheckw/CHANGELOG.md:425:https://github.com/rcd27/blockcheckw/compare/v0.3.1...v0.3.2
+/tmp/repos/blockcheckw/CHANGELOG.md:430:https://github.com/rcd27/blockcheckw/commit/46f6e0eed8f8ce8c3e4b2a280d81c6bbd6ef65ba
+/tmp/repos/blockcheckw/CHANGELOG.md:431:https://github.com/rcd27/blockcheckw/commit/df83bbb412eacf31f0693878c45f350ebfcc6664
+/tmp/repos/blockcheckw/CHANGELOG.md:433:https://github.com/rcd27/blockcheckw/compare/v0.3.0...v0.3.1
+/tmp/repos/blockcheckw/CHANGELOG.md:438:https://github.com/rcd27/blockcheckw/commit/efaad40420835e9a19b15d09a4e7fc512fae0b58
+/tmp/repos/blockcheckw/CHANGELOG.md:443:https://github.com/rcd27/blockcheckw/commit/df9f5689418e4543d288a5fc80fa5140ba1cf986
+/tmp/repos/blockcheckw/CHANGELOG.md:444:https://github.com/rcd27/blockcheckw/commit/fa9374b259a82132e788f0c0c00e67a0eaaf1b5e
+/tmp/repos/blockcheckw/CHANGELOG.md:445:https://github.com/rcd27/blockcheckw/commit/a0ad7d9b1c22c3fed2a54f5bd43c3cea62ce30dc
+/tmp/repos/blockcheckw/CHANGELOG.md:447:https://github.com/rcd27/blockcheckw/compare/v0.2.2...v0.3.0
+/tmp/repos/blockcheckw/CHANGELOG.md:458:https://github.com/rcd27/blockcheckw/commit/f9fd623c1bbce0d81724d7fa6e579733117b073a
+/tmp/repos/blockcheckw/CHANGELOG.md:459:https://github.com/rcd27/blockcheckw/commit/c04ea7caec73a69fdbede83afeac24189ad4c655
+/tmp/repos/blockcheckw/CHANGELOG.md:460:https://github.com/rcd27/blockcheckw/commit/0e43a7a3c7c3084884f7756de27926086501ceb1
+/tmp/repos/blockcheckw/CHANGELOG.md:461:https://github.com/rcd27/blockcheckw/commit/55647e0c3eff847d5c17fe82f2ef4e697bf0bf7d
+/tmp/repos/blockcheckw/CHANGELOG.md:462:https://github.com/rcd27/blockcheckw/commit/e9a7c07bd103f0ae760b16f2135ac33ca8f243e2
+/tmp/repos/blockcheckw/CHANGELOG.md:463:https://github.com/rcd27/blockcheckw/commit/d4e907c26f25222a00c82cfd60aefe309b667225
+/tmp/repos/blockcheckw/CHANGELOG.md:468:https://github.com/rcd27/blockcheckw/commit/0dfc1fb499c671122debe97a38214a151b1e41e5
+/tmp/repos/blockcheckw/CHANGELOG.md:469:https://github.com/rcd27/blockcheckw/commit/4a914cc4dbe9c77b8f0dafc4f7f8aca2ee01cf83
+/tmp/repos/blockcheckw/CHANGELOG.md:470:https://github.com/rcd27/blockcheckw/commit/9c8bfa4ebf5445669ce5f3c761417468113889bd
+/tmp/repos/blockcheckw/CHANGELOG.md:471:https://github.com/rcd27/blockcheckw/commit/a1f98f58485c3ab82e1e4687d181256bc354c7d8
+/tmp/repos/blockcheckw/CHANGELOG.md:472:https://github.com/rcd27/blockcheckw/commit/d8daf8d21655d4ddf91bde16c65ce607bd70e1de
+/tmp/repos/blockcheckw/CHANGELOG.md:474:https://github.com/rcd27/blockcheckw/compare/v0.2.1...v0.2.2
+/tmp/repos/blockcheckw/CHANGELOG.md:479:https://github.com/rcd27/blockcheckw/commit/0f393184d4096518fde3f44c54b93c0167014445
+/tmp/repos/blockcheckw/CHANGELOG.md:480:https://github.com/rcd27/blockcheckw/commit/c86204f450e3092bea6845f8e1a34ddcf77e3c4c
+/tmp/repos/blockcheckw/CHANGELOG.md:482:https://github.com/rcd27/blockcheckw/compare/v0.2.0...v0.2.1
+/tmp/repos/blockcheckw/CHANGELOG.md:487:https://github.com/rcd27/blockcheckw/commit/0122d9d109e35df2b64509d590de3c4d5f7356dd
+/tmp/repos/blockcheckw/CHANGELOG.md:488:https://github.com/rcd27/blockcheckw/commit/21a385673a4d9e2f5de8ef05450e35e046f66fa5
+/tmp/repos/blockcheckw/CHANGELOG.md:490:https://github.com/rcd27/blockcheckw/compare/v0.1.9...v0.2.0
+/tmp/repos/blockcheckw/CHANGELOG.md:499:https://github.com/rcd27/blockcheckw/commit/9c877da8352caaaba5c58fb12a5982be5ff38968
+/tmp/repos/blockcheckw/CHANGELOG.md:500:https://github.com/rcd27/blockcheckw/commit/b69643083fc663588f67458234cbcbfb160c80be
+/tmp/repos/blockcheckw/CHANGELOG.md:501:https://github.com/rcd27/blockcheckw/commit/84732e076a47a8b75f7c3759974973bca826d0a2
+/tmp/repos/blockcheckw/CHANGELOG.md:502:https://github.com/rcd27/blockcheckw/commit/0969b45dae774f8c9f2fd1a58af333b15fe9209e
+/tmp/repos/blockcheckw/CHANGELOG.md:503:https://github.com/rcd27/blockcheckw/commit/f0b5be999bbeb9ed6fa5709895aa9b2bc09847fd
+/tmp/repos/blockcheckw/CHANGELOG.md:504:https://github.com/rcd27/blockcheckw/commit/c1cca73f5de41d050e74937fcc6e941d307098bc
+/tmp/repos/blockcheckw/CHANGELOG.md:505:https://github.com/rcd27/blockcheckw/commit/d2b260cd205e1c7a159bd2e365f6eb6cff1a73cb
+/tmp/repos/blockcheckw/CHANGELOG.md:506:https://github.com/rcd27/blockcheckw/commit/c643c83c2de245405a8cba43d783c04e515725a1
+/tmp/repos/blockcheckw/CHANGELOG.md:511:https://github.com/rcd27/blockcheckw/commit/57f6e4a999d9fa4c39898abc7d1e41049068fda6
+/tmp/repos/blockcheckw/CHANGELOG.md:512:https://github.com/rcd27/blockcheckw/commit/7ac478ee89054a2dd8293abb8bcab6043eae8f92
+/tmp/repos/blockcheckw/CHANGELOG.md:513:https://github.com/rcd27/blockcheckw/commit/868fe6b6e3dd27d9257e5f86416ca05e59e09442
+/tmp/repos/blockcheckw/CHANGELOG.md:514:https://github.com/rcd27/blockcheckw/commit/e776fb8be4421ba767a359c0f2d71748278a6c08
+/tmp/repos/blockcheckw/CHANGELOG.md:515:https://github.com/rcd27/blockcheckw/commit/0ea9a809bb9037aeee9f2d39069c30d4f7c81e77
+/tmp/repos/blockcheckw/CHANGELOG.md:517:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:522:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:524:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:529:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:531:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:536:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:538:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:543:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:545:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:550:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:552:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:557:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:559:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:564:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:566:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:571:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:572:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:573:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:574:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:575:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:576:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:577:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:578:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:579:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:580:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:581:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:582:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:587:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:588:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:589:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:590:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:591:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:593:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:598:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:599:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:600:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:601:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:602:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:603:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:604:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:605:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:606:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:607:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:608:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:609:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:614:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:615:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:616:https://github.com/greynet-
+/tmp/repos/blockcheckw/CHANGELOG.md:617:https://github.com/greynet-
+
+--- [3] ОПЕРАЦИИ ОТПРАВКИ / ПРИЕМА ДАННЫХ И DNS ---
+/tmp/repos/blockcheckw/tests/repro/nfq-throughput-ab.sh:98:        s.bind(("127.0.0.1", p)); s.listen(256)
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:6:use std::net::SocketAddr;
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:144:    let addr: SocketAddr = "1.1.1.1:80".parse().unwrap();
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:169:    let addr: SocketAddr = "1.1.1.1:80".parse().unwrap();
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:338:    let addr: SocketAddr = "1.1.1.1:80".parse().unwrap();
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:421:    let addr: SocketAddr = "1.1.1.1:443".parse().unwrap();
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:622:    let addr: SocketAddr = format!("{TARGET_IP}:443").parse().unwrap();
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:854:            .write_all(b"HTTP/1.1 200 OK\r\nContent-Length: 100000\r\n\r\n")
+/tmp/repos/blockcheckw/tests/e2e_infra.rs:857:        stream.write_all(&vec![b'x'; 5000]).await.unwrap();
+/tmp/repos/blockcheckw/src/network/dns.rs:60:    s.parse::<std::net::Ipv4Addr>().is_ok()
+/tmp/repos/blockcheckw/src/network/http_client.rs:3:use std::net::SocketAddr;
+/tmp/repos/blockcheckw/src/network/http_client.rs:217:pub async fn marked_tcp_connect(addr: SocketAddr, fwmark: u32) -> io::Result<TcpStream> {
+/tmp/repos/blockcheckw/src/network/http_client.rs:234:    tokio_socket.connect(addr).await
+/tmp/repos/blockcheckw/src/network/http_client.rs:472:    let addr: SocketAddr = match format!("{ip}:{port}").parse() {
+/tmp/repos/blockcheckw/src/network/http_client.rs:551:            let tls_stream = match connector.connect(server_name, tcp_stream).await {
+/tmp/repos/blockcheckw/src/network/http_client.rs:1445:        let addr: SocketAddr = format!("{ip}:443")
+/tmp/repos/blockcheckw/src/network/http_client.rs:1456:            .connect(server_name, tcp)
+/tmp/repos/blockcheckw/src/network/via.rs:4:use std::net::SocketAddr;
+/tmp/repos/blockcheckw/src/network/via.rs:193:    pub async fn tcp_connect(&self, target: SocketAddr) -> io::Result<TcpStream> {
+/tmp/repos/blockcheckw/src/network/via.rs:218:    target: SocketAddr,
+/tmp/repos/blockcheckw/src/network/via.rs:224:    stream.write_all(request.as_bytes()).await?;
+/tmp/repos/blockcheckw/src/network/via.rs:261:    target: SocketAddr,
+/tmp/repos/blockcheckw/src/network/via.rs:264:        SocketAddr::V4(a) => a,
+/tmp/repos/blockcheckw/src/network/via.rs:265:        SocketAddr::V6(_) => {
+/tmp/repos/blockcheckw/src/network/via.rs:277:    stream.write_all(&[0x05, 0x01, 0x00]).await?;
+/tmp/repos/blockcheckw/src/network/via.rs:297:    stream.write_all(&connect_req).await?;
+/tmp/repos/blockcheckw/src/network/via.rs:566:        let target: SocketAddr = "93.184.216.34:443".parse().unwrap();
+/tmp/repos/blockcheckw/src/network/via.rs:580:            sock.write_all(b"HTTP/1.1 200 Connection established\r\n\r\n")
+/tmp/repos/blockcheckw/src/network/via.rs:604:        let target: SocketAddr = "93.184.216.34:443".parse().unwrap();
+/tmp/repos/blockcheckw/src/network/via.rs:618:            sock.write_all(b"HTTP/1.1 403 Forbidden\r\n\r\n")
+/tmp/repos/blockcheckw/src/network/via.rs:636:        let target: SocketAddr = "93.184.216.34:443".parse().unwrap();
+/tmp/repos/blockcheckw/src/network/via.rs:647:            sock.write_all(&[0x05, 0x00]).await.unwrap();
+/tmp/repos/blockcheckw/src/network/via.rs:660:            sock.write_all(&[0x05, 0x00, 0x00, 0x01, 0, 0, 0, 0, 0, 0])
+/tmp/repos/blockcheckw/src/firewall/nft.rs:324:            let _ = stdin.write_all(batch.script().as_bytes());
+/tmp/repos/blockcheckw/src/cmd/mod.rs:24:        .write_all(data.as_bytes())
+/tmp/repos/blockcheckw/src/cmd/mod.rs:25:        .and_then(|_| out.write_all(b"\n"))
+/tmp/repos/blockcheckw/src/system/process.rs:74:        let _ = stdin.write_all(data.as_bytes()).await;
+/tmp/repos/blockcheckw/src/system/atomic.rs:31:        file.write_all(content.as_bytes())?;
+/tmp/repos/blockcheckw/src/pipeline/verify.rs:183:            let _ = file.write_all(line.as_bytes());
+
+--- [4] ПОДОЗРИТЕЛЬНАЯ ОБФУСКАЦИЯ (длинный Base64 или байтовые массивы) ---
+/tmp/repos/blockcheckw/Cargo.lock:9:checksum = "c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba"
+/tmp/repos/blockcheckw/Cargo.lock:18:checksum = "85c097ce94629611e0a15ef1078a2fe2ce3b4a0f4b44708e85eeb09dd5f188eb"
+/tmp/repos/blockcheckw/Cargo.lock:33:checksum = "6c7a9e344b352bef7873e51ff425c2f90d5aa2a252db2b84289c93ff30beb3d7"
+/tmp/repos/blockcheckw/Cargo.lock:39:checksum = "a0571a23d2188b4aae7adc1df454cc81d6232cf37674fa717ac119f6c74d0dc1"
+/tmp/repos/blockcheckw/Cargo.lock:48:checksum = "76a5cf9d05ffa9c878c447b33b069605e890ebcd36d2761f86367873c2ecaa7f"
+/tmp/repos/blockcheckw/Cargo.lock:57:checksum = "2c2d00c1b2d84cef823d89d4da02ad8ff1e76c969e029da990b40f16dc834221"
+/tmp/repos/blockcheckw/Cargo.lock:68:checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
+/tmp/repos/blockcheckw/Cargo.lock:74:checksum = "0b5a71a6f37880a80d1d7f19efd781e4b5de42c88f0722cc13bcb6cc2cfe8476"
+/tmp/repos/blockcheckw/Cargo.lock:85:checksum = "c7c24de15d275a1ecfd47a380fb4d5ec9bfe0933f309ed5e705b775596a3574d"
+/tmp/repos/blockcheckw/Cargo.lock:96:checksum = "82f6aeea286b8eb4dd3431a1be1b59d290ace00f5bfd8e2a159bc2a05e2c1667"
+/tmp/repos/blockcheckw/Cargo.lock:107:checksum = "1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0"
+/tmp/repos/blockcheckw/Cargo.lock:113:checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
+/tmp/repos/blockcheckw/Cargo.lock:119:checksum = "048006790404103c488e6c5616b3e7e702a71292aadda08e8f7698a9e0d2eb53"
+/tmp/repos/blockcheckw/Cargo.lock:129:checksum = "8bfbe32ac36b3c428696ce315464181bc4029d689fd58e3f2a4e58c252242f52"
+/tmp/repos/blockcheckw/Cargo.lock:142:checksum = "edca88bc138befd0323b20752846e6587272d3b03b0343c8ea28a6f819e6e71f"
+/tmp/repos/blockcheckw/Cargo.lock:169:checksum = "09f2bd6146b97ae3359fa0cc6d6b376d9539582c7b4220f041a33ec24c226199"
+/tmp/repos/blockcheckw/Cargo.lock:189:checksum = "72b3254f16251a8381aa12e40e3c4d2f0199f8c6508fbecb9d91f575e0fbb8c6"
+/tmp/repos/blockcheckw/Cargo.lock:195:checksum = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
+/tmp/repos/blockcheckw/Cargo.lock:233:checksum = "87a0cf66fd1eb2fb7b822cb78370d82303750809bc6ba855f3f58e517d3238db"
+/tmp/repos/blockcheckw/Cargo.lock:239:checksum = "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c"
+/tmp/repos/blockcheckw/Cargo.lock:245:checksum = "95e45cf2980b2d467be49a9ed942c9179b701063a7ca3d037de7ee9bd67f8d66"
+/tmp/repos/blockcheckw/Cargo.lock:257:checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
+/tmp/repos/blockcheckw/Cargo.lock:263:checksum = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
+/tmp/repos/blockcheckw/Cargo.lock:269:checksum = "65c35e4b699c7e15ccbe7ee35c005e4fc0a278d22238a2857e6ce2dadeda1b06"
+/tmp/repos/blockcheckw/Cargo.lock:280:checksum = "50066ca966813ca8957ee15361752f19424a8ff620dbe9c8993d9f99d99b04b3"
+/tmp/repos/blockcheckw/Cargo.lock:290:checksum = "a0ed97c96ef4efb3cc84e09fa388df4463e7cc3224ec38d7b1d9e45749333590"
+/tmp/repos/blockcheckw/Cargo.lock:302:checksum = "6a35200383f20018d41c14d1ab19c1727c697f544492143f7d93aa39f0187848"
+/tmp/repos/blockcheckw/Cargo.lock:311:checksum = "b4c174f11f949b9ca8c60580925e282b9cbd5454750e506f08648b2038080cd7"
+/tmp/repos/blockcheckw/Cargo.lock:323:checksum = "e0921b3876b3a1df8a1c9f912e7f94342458022c2e84288015893d83c4d62a79"
+/tmp/repos/blockcheckw/Cargo.lock:329:checksum = "c0f78a02292a74a88ac736019ab962ece0bc380e3f977bf72e376c5d78ff0678"
+/tmp/repos/blockcheckw/Cargo.lock:338:checksum = "8f7f11958434c85b6efac08f8299dc08bd263184ce080232e2168940cda4368e"
+/tmp/repos/blockcheckw/Cargo.lock:344:checksum = "054ccb5b10f9f2cbf51eb355ca1d05c2d279ce1804688d0db74b4733a5aeafd8"
+/tmp/repos/blockcheckw/Cargo.lock:357:checksum = "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566"
+/tmp/repos/blockcheckw/Cargo.lock:366:checksum = "92773504d58c093f6de2459af4af33faa518c13451eb8f2b5698ed3d36e7c813"
+/tmp/repos/blockcheckw/Cargo.lock:372:checksum = "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be"
+/tmp/repos/blockcheckw/Cargo.lock:378:checksum = "34aa73646ffb006b8f5147f3dc182bd4bcb190227ce861fc4a4844bf8e3cb2c0"
+/tmp/repos/blockcheckw/Cargo.lock:384:checksum = "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826"
+/tmp/repos/blockcheckw/Cargo.lock:390:checksum = "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776"
+/tmp/repos/blockcheckw/Cargo.lock:400:checksum = "3e44f110d1777dc6559a51e7d45083945ded4f1bf3305494350f693b6d20b9c8"
+/tmp/repos/blockcheckw/Cargo.lock:406:checksum = "3f9eec918d3f24069decb9af1554cad7c880e2da24a9afd88aca000531ab82c1"
+/tmp/repos/blockcheckw/Cargo.lock:412:checksum = "42703706b716c37f96a77aea830392ad231f44c9e9a67872fa5548707e11b11c"
+/tmp/repos/blockcheckw/Cargo.lock:418:checksum = "9a31d2a3fbaaeb2af2368bbdd904aa8e812d3c04a1ee10d3171f52d556e5d0a3"
+/tmp/repos/blockcheckw/Cargo.lock:433:checksum = "b1f9e3d69d39e4862ffed03ed071a76f9a13ba1d9109d355b0f0aa6b15e393c4"
+/tmp/repos/blockcheckw/Cargo.lock:443:checksum = "92d699e522242e69e3003b94ecc1f960f3a5e015aa7c5d7486e65ad01dd94f5e"
+/tmp/repos/blockcheckw/Cargo.lock:449:checksum = "031b47cf1a3c6cc8bc2fc76cd437f521619387907d469316e7c0bc278f1f5432"
+/tmp/repos/blockcheckw/Cargo.lock:460:checksum = "53c0fa8157de1303bfffdaa1cc2a673bfffb60102f76b0ef4441659124373fed"
+/tmp/repos/blockcheckw/Cargo.lock:466:checksum = "9fb9654ba8355388abeb8dcb4fc62f511300867002afc858860463bdd9fe0c44"
+/tmp/repos/blockcheckw/Cargo.lock:477:checksum = "1944426bf7d03f1d14f708785e4b33efd750b36d48a157b836b3efc15ede8e1d"
+/tmp/repos/blockcheckw/Cargo.lock:483:checksum = "cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd"
+/tmp/repos/blockcheckw/Cargo.lock:489:checksum = "0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc"
+/tmp/repos/blockcheckw/Cargo.lock:506:checksum = "ff2abc00be7fca6ebc474524697ae276ad847ad0a6b3faa4bcb027e9a4614ad0"
+/tmp/repos/blockcheckw/Cargo.lock:517:checksum = "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099"
+/tmp/repos/blockcheckw/Cargo.lock:529:checksum = "e4eba85ea1d0a966a983acd07deee566e67395d2d96b6fb39e62b5a833f1eb0b"
+/tmp/repos/blockcheckw/Cargo.lock:535:checksum = "b634322c4924093fe6a6e05ecbe5717cd3c6014934455f4ae8e5cf14ba3264a8"
+/tmp/repos/blockcheckw/Cargo.lock:554:checksum = "8a9ee70c43aaf417c914396645a0fa852624801b24ebb7ae78fe8272889ac888"
+/tmp/repos/blockcheckw/Cargo.lock:560:checksum = "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc"
+/tmp/repos/blockcheckw/Cargo.lock:566:checksum = "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
+/tmp/repos/blockcheckw/Cargo.lock:572:checksum = "a07dc2d082802d1782faa5b3c8ac252f3a4fc89f51e76c3f37dc2d1a5b857c05"
+/tmp/repos/blockcheckw/Cargo.lock:582:checksum = "ca2a8f2913ee65f60facd6a5905613afaa448497a0230cc41ce022d93290bc2c"
+/tmp/repos/blockcheckw/Cargo.lock:592:checksum = "23169fe34a5fbcdd3f3862e78fb9b6fccd5f02a6dc6f732547005d45631ce71c"
+/tmp/repos/blockcheckw/Cargo.lock:605:checksum = "6dbf3de79e51f3d586ab4cb9d5c3e2c14aa28ed23d180cf89b4df0454a69cc87"
+/tmp/repos/blockcheckw/Cargo.lock:611:checksum = "df3b46402a9d5adb4c86a0cf463f42e19994e3ee891101b1841f30a545cb49a9"
+/tmp/repos/blockcheckw/Cargo.lock:617:checksum = "229c6ff5584df4c6becbfe00567128bac768c8cd32ebc8a8366bd81ed072e8f3"
+/tmp/repos/blockcheckw/Cargo.lock:639:checksum = "2b90d566bffbce6a75bd8b09a05aa8c2cb1fabb6cb348f8840c9e4c90a0d83b0"
+/tmp/repos/blockcheckw/Cargo.lock:652:checksum = "ddc03d96684f9226b8a787cdb71488417b53ab5ea8fdb1dac946cb9431cc8bff"
+/tmp/repos/blockcheckw/Cargo.lock:673:checksum = "bd070e393353796e801d209ad339e89596eb4c8d430d18ede6a1cced8fafbd99"
+/tmp/repos/blockcheckw/Cargo.lock:683:checksum = "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855"
+/tmp/repos/blockcheckw/Cargo.lock:693:checksum = "183b3088984b400f4cfac3620d5e076c84da5364016b4f49473de574b2586235"
+/tmp/repos/blockcheckw/Cargo.lock:706:checksum = "a6cb138bb79a146c1bd460005623e142ef0181e3d0219cb493e02f7d08a35695"
+/tmp/repos/blockcheckw/Cargo.lock:712:checksum = "2b192c782037fadd9cfa75548310488aabdbf3d2da73885b31bd0abd03351285"
+/tmp/repos/blockcheckw/Cargo.lock:721:checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
+/tmp/repos/blockcheckw/Cargo.lock:727:checksum = "1c00acbd29eabad4a2392fa0e921c874934dbbf4194312ad20f04a0ed67a3cb3"
+/tmp/repos/blockcheckw/Cargo.lock:737:checksum = "8dc09d2154098bbf4ef54eab6b117a3c24cbbffe94046b16ee6d6d4510584d3a"
+/tmp/repos/blockcheckw/Cargo.lock:748:checksum = "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb"
+/tmp/repos/blockcheckw/Cargo.lock:754:checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+/tmp/repos/blockcheckw/Cargo.lock:760:checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
+/tmp/repos/blockcheckw/Cargo.lock:766:checksum = "d1525a2a28c7f4fa0fc98bb91ae755d1e2d1505079e05539e35bc876b5d65ae9"
+/tmp/repos/blockcheckw/Cargo.lock:775:checksum = "0e7465ac9959cc2b1404e8e2367b43684a6d13790fe23056cc8c6c5a6b7bcb94"
+/tmp/repos/blockcheckw/Cargo.lock:781:checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
+/tmp/repos/blockcheckw/Cargo.lock:787:checksum = "d5848f5a9e8117cf94f2f90faac24a87ff81600ff8628c1e3deaab572e76bfa1"
+/tmp/repos/blockcheckw/Cargo.lock:793:checksum = "20521a903f02b0a573cd6840e9d0a5a0cc043d361fe924092cd70f8556cc9c4a"
+/tmp/repos/blockcheckw/Cargo.lock:804:checksum = "71e2746dc3a24dd78b3cfcb7be93368c6de9963d30f43a6a73998a9cf4b17b46"
+/tmp/repos/blockcheckw/Cargo.lock:816:checksum = "7957b9740744892f114936ab4a57b3f487491bbeafaf8083688b16841a4240e5"
+/tmp/repos/blockcheckw/Cargo.lock:825:checksum = "830b246a0e5f20af87141b25c173cd1b609bd7779a4617d6ec582abaf90870f3"
+/tmp/repos/blockcheckw/Cargo.lock:831:checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
+/tmp/repos/blockcheckw/Cargo.lock:837:checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
+/tmp/repos/blockcheckw/Cargo.lock:843:checksum = "ab70038c28ed37b97d8ed414b6429d343a8bbf44c9f79ec854f3a643029ba6d7"
+/tmp/repos/blockcheckw/Cargo.lock:857:checksum = "91cf61a1868dacc576bf2b2a1c3e9ab150af7272909e80085c3173384fe11f76"
+/tmp/repos/blockcheckw/Cargo.lock:876:checksum = "a6e05acbfada5ec79023c85368af14abd0b307c015e9064d249b2a950ef459a6"
+/tmp/repos/blockcheckw/Cargo.lock:888:checksum = "231e9d6ceef9b0b2546ddf52335785ce41252bc7474ee8ba05bfad277be13ab8"
+/tmp/repos/blockcheckw/Cargo.lock:909:checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
+/tmp/repos/blockcheckw/Cargo.lock:915:checksum = "a6c2123f4708bbd422630a6dae7c03f678b1ce1f1c99e4c4b3beac69c8174cc9"
+/tmp/repos/blockcheckw/Cargo.lock:924:checksum = "358938fd6df944c1e44bb328b60fb275f13c804aac47ba26a1165d45a3f87756"
+/tmp/repos/blockcheckw/Cargo.lock:935:checksum = "f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe"
+/tmp/repos/blockcheckw/Cargo.lock:941:checksum = "f6b464fbc74e149a392436b17d523f769e057cb6877f6a5c4618bc6f11800548"
+/tmp/repos/blockcheckw/Cargo.lock:947:checksum = "05c8b63e8d9609db387f0324918f81d68fe27748f084ef092fb35954d0539a85"
+/tmp/repos/blockcheckw/Cargo.lock:953:checksum = "85eae3c4ed2f50dcfe72643da4befc30deadb458a9b590d720cde2f2b1e97da9"
+/tmp/repos/blockcheckw/Cargo.lock:962:checksum = "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9"
+/tmp/repos/blockcheckw/Cargo.lock:971:checksum = "2796faa41db3ec313a31f7624d9286acf277b52de526150b7e69f3debf891ee5"
+/tmp/repos/blockcheckw/Cargo.lock:981:checksum = "8a56d757972c98b346a9b766e3f02746cde6dd1cd1d1d563472929fdd74bec4d"
+/tmp/repos/blockcheckw/Cargo.lock:994:checksum = "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001"
+/tmp/repos/blockcheckw/Cargo.lock:1003:checksum = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
+/tmp/repos/blockcheckw/Cargo.lock:1009:checksum = "e058c7de0b26af77780c769414d6257830bb240f3c38477dbc2c16e5f54d6d4c"
+/tmp/repos/blockcheckw/Cargo.lock:1020:checksum = "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11"
+/tmp/repos/blockcheckw/Cargo.lock:1031:checksum = "e6c10a63a0fa32252be49d21e7709d4d4baf8d231c2dbce1eaa8141b9b127d88"
+/tmp/repos/blockcheckw/Cargo.lock:1041:checksum = "ec0be4795e2f6a28069bec0b5ff3e2ac9bafc99e6a9a7dc3547996c5c816922c"
+/tmp/repos/blockcheckw/Cargo.lock:1050:checksum = "63b8176103e19a2643978565ca18b50549f6101881c443590420e4dc998a3c69"
+/tmp/repos/blockcheckw/Cargo.lock:1055:source = "git+https://github.com/rcd27/reflex?rev=08bc0b4#08bc0b44aa4df4bf08d697c0a4c6450d44d96833"
+/tmp/repos/blockcheckw/Cargo.lock:1067:source = "git+https://github.com/rcd27/reflex?rev=08bc0b4#08bc0b44aa4df4bf08d697c0a4c6450d44d96833"
+/tmp/repos/blockcheckw/Cargo.lock:1077:checksum = "9807af0e638c12e753aa1b4e601791bf2a8f71274023c8bbeec12fc149950857"
+/tmp/repos/blockcheckw/Cargo.lock:1089:checksum = "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158"
+/tmp/repos/blockcheckw/Cargo.lock:1100:checksum = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6"
+/tmp/repos/blockcheckw/Cargo.lock:1106:checksum = "a4689e6c2294d81e88dc6261c768b63bc4fcdb852be6d1352498b114f61383b7"
+/tmp/repos/blockcheckw/Cargo.lock:1120:checksum = "4ac0e747c10d93d873fd4c50b26ef47ad92d1bfb48f6922003bb514070f6e88c"
+/tmp/repos/blockcheckw/Cargo.lock:1135:checksum = "102f35f7de7b06d8c61f1cff6592f5253e0dea431c74867aad5dfd70f44663fb"
+/tmp/repos/blockcheckw/Cargo.lock:1144:checksum = "e3a0760a887c14823fca5a1c970b01d47c328c696c0c64829d1df50e8f853fd5"
+/tmp/repos/blockcheckw/Cargo.lock:1156:checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
+/tmp/repos/blockcheckw/Cargo.lock:1162:checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+/tmp/repos/blockcheckw/Cargo.lock:1172:checksum = "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+/tmp/repos/blockcheckw/Cargo.lock:1181:checksum = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+/tmp/repos/blockcheckw/Cargo.lock:1192:checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+/tmp/repos/blockcheckw/Cargo.lock:1205:checksum = "f40ca3c46823713e0d4209592e8d6e826aa57e928f09752619fc696c499637f6"
+/tmp/repos/blockcheckw/Cargo.lock:1214:checksum = "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
+/tmp/repos/blockcheckw/Cargo.lock:1220:checksum = "c4db69cba1110affc0e9f7bcd48bbf87b3f4fc7c61fc9155afd4c469eb3d6c1b"
+/tmp/repos/blockcheckw/Cargo.lock:1230:checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
+/tmp/repos/blockcheckw/Cargo.lock:1236:checksum = "3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59"
+/tmp/repos/blockcheckw/Cargo.lock:1242:checksum = "e22376abed350d73dd1cd119b57ffccad95b4e585a7cda43e286245ce23c0678"
+/tmp/repos/blockcheckw/Cargo.lock:1252:checksum = "c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4"
+/tmp/repos/blockcheckw/Cargo.lock:1262:checksum = "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
+/tmp/repos/blockcheckw/Cargo.lock:1268:checksum = "13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292"
+/tmp/repos/blockcheckw/Cargo.lock:1274:checksum = "872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297"
+/tmp/repos/blockcheckw/Cargo.lock:1285:checksum = "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79"
+/tmp/repos/blockcheckw/Cargo.lock:1296:checksum = "0bf256ce5efdfa370213c1dabab5935a12e49f2c58d15e9eac2870d3b4f27263"
+/tmp/repos/blockcheckw/Cargo.lock:1302:checksum = "b6aaf5339b578ea85b50e080feb250a3e8ae8cfcdff9a461c9ec2904bc923f52"
+/tmp/repos/blockcheckw/Cargo.lock:1311:checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+/tmp/repos/blockcheckw/Cargo.lock:1320:checksum = "4fee6c4efc90059e10f81e6d42c60a18f76588c3d74cb83a0b242a2b6c7504c1"
+/tmp/repos/blockcheckw/Cargo.lock:1331:checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+/tmp/repos/blockcheckw/Cargo.lock:1342:checksum = "1ad99c4c6d32803332c548b1af0540b357b3f5fc0be8f6c6bfe8b2e6ae784070"
+/tmp/repos/blockcheckw/Cargo.lock:1351:checksum = "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3"
+/tmp/repos/blockcheckw/Cargo.lock:1367:checksum = "78773a2a397f451582ce068015985c33193cf6dea8b74d2a639fe457b2f07b0e"
+/tmp/repos/blockcheckw/Cargo.lock:1378:checksum = "c9cc2678c2cdd569ef8215e2afd7954ada2ae20b4fdd2c5fe6139a3b02d105db"
+/tmp/repos/blockcheckw/Cargo.lock:1388:checksum = "a3d06f0b082ba57c26b79407372e57cf2a1e28124f78e9479fe80322cf53420b"
+/tmp/repos/blockcheckw/Cargo.lock:1399:checksum = "e464cf451ba96ebfc6f9b6542f17ee8b8956e33f1e40d9690624e59d7a7f8a4b"
+/tmp/repos/blockcheckw/Cargo.lock:1413:checksum = "877c5b330756d856ffcc4553ab34a5684481ade925ecc54bcd1bf02b1d0d4d52"
+/tmp/repos/blockcheckw/Cargo.lock:1443:checksum = "b8fa9be0de6cf49e536ce1851f987bd21a43b771b09473c3549a6c853db37c1c"
+/tmp/repos/blockcheckw/Cargo.lock:1463:checksum = "ebe5ef63511595f1344e2d5cfa636d973292adc0eec1f0ad45fae9f0851ab1d4"
+/tmp/repos/blockcheckw/Cargo.lock:1477:checksum = "121c2a6cda46980bb0fcd1647ffaf6cd3fc79a013de288782836f6df9c48780e"
+/tmp/repos/blockcheckw/Cargo.lock:1483:checksum = "8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3"
+/tmp/repos/blockcheckw/Cargo.lock:1489:checksum = "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100"
+/tmp/repos/blockcheckw/Cargo.lock:1500:checksum = "7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da"
+/tmp/repos/blockcheckw/Cargo.lock:1511:checksum = "db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a"
+/tmp/repos/blockcheckw/Cargo.lock:1521:checksum = "ee855f1f400bd0e5c02d150ae5de3840039a3f54b025156404e34c23c03f47c3"
+/tmp/repos/blockcheckw/Cargo.lock:1532:checksum = "97a971f6058498b5c0f1affa23e7ea202057a7301dbff68e968b2d578bcbd053"
+/tmp/repos/blockcheckw/Cargo.lock:1550:checksum = "cb7f578e5945fb242538965c2d0b04418d38ec25c79d160cd279bf0731c8d319"
+/tmp/repos/blockcheckw/Cargo.lock:1568:checksum = "e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b"
+/tmp/repos/blockcheckw/Cargo.lock:1574:checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
+/tmp/repos/blockcheckw/Cargo.lock:1580:checksum = "ca718471876992059f251e33aafc334346ada08042b7661dd1fe313a9bced557"
+/tmp/repos/blockcheckw/Cargo.lock:1586:checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
+/tmp/repos/blockcheckw/Cargo.lock:1592:checksum = "06abde3611657adf66d383f00b093d7faecc7fa57071cce2578660c9f1010821"
+/tmp/repos/blockcheckw/Cargo.lock:1598:checksum = "ba73ea9cf16a25df0c8caa16c51acb937d5712a8429db78a3ee29d5dcacd3a65"
+/tmp/repos/blockcheckw/Cargo.lock:1604:checksum = "ec4cdd0dd910afe868b7ef477227d8d538b46b3075031afee8a9f2acb0a2ed0b"
+/tmp/repos/blockcheckw/Cargo.lock:1613:checksum = "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b"
+/tmp/repos/blockcheckw/Cargo.lock:1619:checksum = "a0181c14ddd6c7b8b0b0132a5f1ea2f32be0d893cd3ea97b6e3b28886b8a3d1c"
+/tmp/repos/blockcheckw/Cargo.lock:1631:checksum = "6e931a02a39abdbf66966fc35902b5ed58344750a70885bed4ebb3d8eaf28ed9"
+/tmp/repos/blockcheckw/Cargo.lock:1641:checksum = "2ca4b54280e455bd831e33a6b8e734baf432fe63fbc35c42ac14ce67a043a53a"
+/tmp/repos/blockcheckw/Cargo.lock:1654:checksum = "3b1f9c3798725016c6ee5f2f57869ec0831e8bbc0ab0310a86e787e97f41389e"
+/tmp/repos/blockcheckw/Cargo.lock:1663:checksum = "5a6580f308b1fad9207618087a65c04e7a10bc77e02c8e84e9b00dd4b12fa0bb"
+/tmp/repos/blockcheckw/Cargo.lock:1673:checksum = "7265c9301c16a8711c992c2d8da90ee77ef54b1ed51482d6dfeb00dc756b1297"
+/tmp/repos/blockcheckw/Cargo.lock:1682:checksum = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
+/tmp/repos/blockcheckw/Cargo.lock:1688:checksum = "f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4"
+/tmp/repos/blockcheckw/Cargo.lock:1694:checksum = "282be5f36a8ce781fad8c8ae18fa3f9beff57ec1b52cb3de0789201425d9a33d"
+/tmp/repos/blockcheckw/Cargo.lock:1703:checksum = "1e38bc4d79ed67fd075bcc251a1c39b32a1776bbe92e5bef1f0bf1f8c531853b"
+/tmp/repos/blockcheckw/Cargo.lock:1712:checksum = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
+/tmp/repos/blockcheckw/Cargo.lock:1721:checksum = "eed2df9f5f458664c87437f6758f0d93085b06433bf66b2b84c23c19f3d2012c"
+/tmp/repos/blockcheckw/Cargo.lock:1730:checksum = "9b724f72796e036ab90c1021d4780d4d3d648aca59e491e6b98e725b84e99973"
+/tmp/repos/blockcheckw/Cargo.lock:1746:checksum = "32a4622180e7a0ec044bb555404c800bc9fd9ec262ec147edd5989ccd0c02cd3"
+/tmp/repos/blockcheckw/Cargo.lock:1752:checksum = "09ec2a7bb152e2252b53fa7803150007879548bc709c039df7627cabbd05d469"
+/tmp/repos/blockcheckw/Cargo.lock:1758:checksum = "8e9b5ad5ab802e97eb8e295ac6720e509ee4c243f69d781394014ebfe8bbfa0b"
+/tmp/repos/blockcheckw/Cargo.lock:1764:checksum = "0eee52d38c090b3caa76c563b86c3a4bd71ef1a819287c19d586d7334ae8ed66"
+/tmp/repos/blockcheckw/Cargo.lock:1770:checksum = "240948bc05c5e7c6dabba28bf89d89ffce3e303022809e73deaefe4f6ec56c66"
+/tmp/repos/blockcheckw/Cargo.lock:1776:checksum = "147a5c80aabfbf0c7d901cb5895d1de30ef2907eb21fbbab29ca94c5b08b1a78"
+/tmp/repos/blockcheckw/Cargo.lock:1782:checksum = "24d5b23dc417412679681396f2b49f3de8c1473deb516bd34410872eff51ed0d"
+/tmp/repos/blockcheckw/Cargo.lock:1788:checksum = "589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec"
+/tmp/repos/blockcheckw/Cargo.lock:1794:checksum = "cba8a86aee14fc8cc6c208af60854b3d4ab7185a9a369a12c648faa2716ff42a"
+/tmp/repos/blockcheckw/Cargo.lock:1803:checksum = "f89bca3b96ceb3cfcb4572790402f977442270d252b9a8504ebc258760c55f94"
+/tmp/repos/blockcheckw/Cargo.lock:1814:checksum = "85ccff8a4805aba1eaa4cd4afcd49f7557dd2cf5fd79ffc37f8959466effc5aa"
+/tmp/repos/blockcheckw/Cargo.lock:1820:checksum = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
+/tmp/repos/blockcheckw/src/main.rs:1005:    "https://raw.githubusercontent.com/rcd27/blockcheckw/main/scripts/install.sh";
+/tmp/repos/blockcheckw/src/network/update_check.rs:3:const GITHUB_API_URL: &str = "https://api.github.com/repos/rcd27/blockcheckw/releases/latest";
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:40:curl -fsSL https://raw.githubusercontent.com/rcd27/blockcheckw/main/scripts/install.sh | sudo bash
+/tmp/repos/blockcheckw/docs/QUICKSTART.md:46:wget https://raw.githubusercontent.com/rcd27/blockcheckw/main/scripts/install.sh &&
+/tmp/repos/blockcheckw/README.md:3:[![CI](https://github.com/rcd27/blockcheckw/actions/workflows/ci.yml/badge.svg)](https://github.com/rcd27/blockcheckw/actions/workflows/ci.yml)
+/tmp/repos/blockcheckw/README.md:6:[![Downloads](https://img.shields.io/github/downloads/rcd27/blockcheckw/total)](https://github.com/rcd27/blockcheckw/releases)
+/tmp/repos/blockcheckw/README.md:503:BTC  `bc1qnry3qcl34qhf33469j7aaes4kp9e89v729s2x2`
+/tmp/repos/blockcheckw/CHANGELOG.md:8:* **clippy:** цикл из одного элемента - линт stable 1.99 (CI) ([0db1f45](https://github.com/rcd27/blockcheckw/commit/0db1f4514339807c309ab2cee46d76d24cd059f9))
+/tmp/repos/blockcheckw/CHANGELOG.md:9:* **nfqws2:** stderr движка на боевом пути перехватывается хвостом ([#95](https://github.com/rcd27/blockcheckw/issues/95)) ([4135ef9](https://github.com/rcd27/blockcheckw/commit/4135ef9bcd195c04596c316372a801704d627300))
+/tmp/repos/blockcheckw/CHANGELOG.md:21:* **check:** подтверждённые стратегии отдаются потоком, прогресс машиночитаем ([1529c06](https://github.com/rcd27/blockcheckw/commit/1529c06cabba8d3afa8a0398e0398af6057616e2))
+/tmp/repos/blockcheckw/CHANGELOG.md:22:* **embedded:** наблюдение отделено от вмешательства, синтаксис args версионирован ([8e7e9ab](https://github.com/rcd27/blockcheckw/commit/8e7e9abdab6cf6a8ddb1c6ace83ad749174a2cb0))
+/tmp/repos/blockcheckw/CHANGELOG.md:23:* **embedded:** подборщик умирает вместе с заказчиком и снимает свои остатки при входе ([bc7403d](https://github.com/rcd27/blockcheckw/commit/bc7403d3b52b5333ee9ab7a071a2c25fc894e903))
+/tmp/repos/blockcheckw/CHANGELOG.md:24:* **embedded:** пространства имён ядра задаются ключами, встроенный режим — своим флагом ([1e23502](https://github.com/rcd27/blockcheckw/commit/1e235022192b99ef1168a2cb8fd37d0bc2c63677))
+/tmp/repos/blockcheckw/CHANGELOG.md:25:* **report:** исход прогона — алгебра вместо inconclusive, отчёт версионирован и атомарен ([f7c8aad](https://github.com/rcd27/blockcheckw/commit/f7c8aad63894671f3e96643c9b26e0a1b98cc7f3))
+/tmp/repos/blockcheckw/CHANGELOG.md:30:* **check:** контроль без десинка несёт марку процесса — типом, а не соглашением ([3c8ee82](https://github.com/rcd27/blockcheckw/commit/3c8ee824ca3b7710bc2447cc19c6410468696810))
+/tmp/repos/blockcheckw/CHANGELOG.md:31:* **cli:** отказ по раскладке и потолку профиля — до запроса пароля, а не после ([094102b](https://github.com/rcd27/blockcheckw/commit/094102b041cdcbd04f0896af3c4dd2a93e0a0c01))
+/tmp/repos/blockcheckw/CHANGELOG.md:32:* **dns:** резолв идёт своим помеченным сокетом, а не внешним curl ([09e48bc](https://github.com/rcd27/blockcheckw/commit/09e48bce0e91d5a1db830aa4e5255fcd012d7250))
+/tmp/repos/blockcheckw/CHANGELOG.md:33:* **space:** потолок профиля выводится из полосы соседа, а не совпадает с ней числом ([43c0e42](https://github.com/rcd27/blockcheckw/commit/43c0e42857587a47836fc17a6186254cde8dc647))
+/tmp/repos/blockcheckw/CHANGELOG.md:34:* **space:** раскладка марки — по факту машины, план не заезжает в приборную полосу соседа ([9e2e96d](https://github.com/rcd27/blockcheckw/commit/9e2e96d6c34583a128a57dd038b789b15dbe9fb1))
+/tmp/repos/blockcheckw/CHANGELOG.md:35:* во встроенном режиме контроль и эталон несут собственную марку процесса ([3f5a001](https://github.com/rcd27/blockcheckw/commit/3f5a001ccb6c2f210ee10846476a4c921475ba54))
+/tmp/repos/blockcheckw/CHANGELOG.md:42:* **check:** терпение пробы — оператором сроков reflex: тишина 1 с вместо слепых 6 с на запрос ([02ef875](https://github.com/rcd27/blockcheckw/commit/02ef875c12db650f699b02ffaeb4627cc38c104d))
+/tmp/repos/blockcheckw/CHANGELOG.md:47:* **test:** скрипт-заглушку nfqws2 пишет отдельный процесс — гонка ETXTBSY с fork соседнего теста ([9cf72f6](https://github.com/rcd27/blockcheckw/commit/9cf72f6b593343b48b4437b8abb8c265d0b3f762))
+/tmp/repos/blockcheckw/CHANGELOG.md:54:* **check:** итог рабочих стратегий на экран — JSON в терминал не льётся ([8997e30](https://github.com/rcd27/blockcheckw/commit/8997e302b6e634ea72b060c57d5cdaa1921ee70f))
+/tmp/repos/blockcheckw/CHANGELOG.md:59:* **check:** working без --reference-via — полноту тела свидетельствует сервер, эталон HTTP снимается по HTTP ([69e7193](https://github.com/rcd27/blockcheckw/commit/69e7193fa6ad4663eb293610f54c0f22648fc826))
+/tmp/repos/blockcheckw/CHANGELOG.md:66:* **nfqws2:** бинарь из nfq2/, а не из binaries/linux-* — самосборка и не-релизные установки не находились ([c03d96f](https://github.com/rcd27/blockcheckw/commit/c03d96fd607e97851a2721affb8c09f804371ea1))
+/tmp/repos/blockcheckw/CHANGELOG.md:71:* **nft:** в очередь только первые 10 исходящих пакетов соединения — ct original packets ([881abe1](https://github.com/rcd27/blockcheckw/commit/881abe12259ae8dee22e7f8b60fce51740a283b9))
+/tmp/repos/blockcheckw/CHANGELOG.md:78:* **deps:** пин reflex на 08bc0b4 — AtomicU64 в тестовых часах уносил mips, mipsel и ppc ([ebf597e](https://github.com/rcd27/blockcheckw/commit/ebf597eb6260c865c70408c3f2e33161a45a46c5))
+/tmp/repos/blockcheckw/CHANGELOG.md:93:* **check:** --passes устарел — голосовать по булеву больше не по чему ([1857fa7](https://github.com/rcd27/blockcheckw/commit/1857fa7b5400b032312b8fd4334b6a4daad57cb7))
+/tmp/repos/blockcheckw/CHANGELOG.md:94:* **check:** мера байтов вместо одной пробы — две оси, M повторов ([abfbade](https://github.com/rcd27/blockcheckw/commit/abfbade4288f3ce98fca03da959b9223d73b33d0))
+/tmp/repos/blockcheckw/CHANGELOG.md:95:* **diagnostics:** причина провала пробы с фазой, на которой он случился ([3b39eec](https://github.com/rcd27/blockcheckw/commit/3b39eec3a91dac5d53ce794f8829c225534e9221))
+/tmp/repos/blockcheckw/CHANGELOG.md:96:* **verdict:** check ранжирует по судьбе цели, а не по длине аргументов ([89c7d94](https://github.com/rcd27/blockcheckw/commit/89c7d94c61be584c162e5be91c8395b7cc61ca3a))
+/tmp/repos/blockcheckw/CHANGELOG.md:97:* **verdict:** контроль без десинка и темп сервировки в отчёте check ([77f50a1](https://github.com/rcd27/blockcheckw/commit/77f50a1e0bfc003600cca8d8f6f7eb6050506304))
+/tmp/repos/blockcheckw/CHANGELOG.md:98:* **verdict:** просадка канала прибором вместо эвристики 16КБ ([da9fbcb](https://github.com/rcd27/blockcheckw/commit/da9fbcb3e065e6831fb68f3dfdd8d9337e66f870))
+/tmp/repos/blockcheckw/CHANGELOG.md:99:* **verdict:** словарь судьбы цели из парка reflex ([38e1c21](https://github.com/rcd27/blockcheckw/commit/38e1c2160af58fe815dd19da8e179860a2b5aae5))
+/tmp/repos/blockcheckw/CHANGELOG.md:100:* **verdict:** сокет отличает молчание цели от нашего нетерпения ([e0df328](https://github.com/rcd27/blockcheckw/commit/e0df328fce819b87fb1c4884c21d83413c9413ca))
+/tmp/repos/blockcheckw/CHANGELOG.md:101:* **verdict:** сужение круга судеб активной пробой ([f400837](https://github.com/rcd27/blockcheckw/commit/f4008372e76e6702ed22dd484c7c8fe495db6771))
+/tmp/repos/blockcheckw/CHANGELOG.md:102:* **verdict:** эталон ответа через чистый egress для отделения Mirage ([8a36b1c](https://github.com/rcd27/blockcheckw/commit/8a36b1cc84654e934e5ad8dc8bd3dce7f33accbb))
+/tmp/repos/blockcheckw/CHANGELOG.md:107:* **check:** вердикт о канале отделён от вердикта о подлинности ([8c3e460](https://github.com/rcd27/blockcheckw/commit/8c3e4605dca20a35f85ef94a3078d412880ffbf9))
+/tmp/repos/blockcheckw/CHANGELOG.md:108:* **check:** рабочая стратегия не может отсутствовать в выдаче ([f5dd02a](https://github.com/rcd27/blockcheckw/commit/f5dd02aaf7d463b8b4bd7a67063ff351572dad90))
+/tmp/repos/blockcheckw/CHANGELOG.md:109:* **check:** труба от сокета до экрана подключена до конца ([9737913](https://github.com/rcd27/blockcheckw/commit/97379138c2ed54aca500422bd2bc9f653a610387))
+/tmp/repos/blockcheckw/CHANGELOG.md:120:* **performance:** один инстанс nfqws2 с профилями вместо процесса на стратегию ([3df1f68](https://github.com/rcd27/blockcheckw/commit/3df1f68c7a5fa6fc4f229d7ae15499433bb7bbbc))
+/tmp/repos/blockcheckw/CHANGELOG.md:127:* **environment:** снос чужих таблиц и рулсетов FIXES [#66](https://github.com/rcd27/blockcheckw/issues/66) ([d9692e3](https://github.com/rcd27/blockcheckw/commit/d9692e328cd0844108f38d57860c02bf8fae4654))
+/tmp/repos/blockcheckw/CHANGELOG.md:134:* **cleanup:** восстановлено сетевое состояние при повторном Ctrl+C ([#82](https://github.com/rcd27/blockcheckw/issues/82)) ([4caabb7](https://github.com/rcd27/blockcheckw/commit/4caabb77121e967d8214f761101e96f51a482c46))
+/tmp/repos/blockcheckw/CHANGELOG.md:135:* **compat:** исправлен поиск nfqws2 через BusyBox pgrep ([#77](https://github.com/rcd27/blockcheckw/issues/77)) ([52bef70](https://github.com/rcd27/blockcheckw/commit/52bef70acd3a208e6555c1aee34ce6e219715191))
+/tmp/repos/blockcheckw/CHANGELOG.md:136:* **installer:** добавлена совместимая с BusyBox проверка SHA256 ([#84](https://github.com/rcd27/blockcheckw/issues/84)) ([6eb1d92](https://github.com/rcd27/blockcheckw/commit/6eb1d92ad8916606ddd6f618cd38c39099c1d25c))
+/tmp/repos/blockcheckw/CHANGELOG.md:137:* **installer:** исправлен выбор MIPS-архитектуры ([#83](https://github.com/rcd27/blockcheckw/issues/83)) ([dc16c60](https://github.com/rcd27/blockcheckw/commit/dc16c6064e236424e45fbc64ef74681f01c3cfc6))
+/tmp/repos/blockcheckw/CHANGELOG.md:138:* **report:** унифицирован формат timestamp в check ([#79](https://github.com/rcd27/blockcheckw/issues/79)) ([b4208a1](https://github.com/rcd27/blockcheckw/commit/b4208a16ca9c7b96de2e8fe54fc98aba9846fea9))
+/tmp/repos/blockcheckw/CHANGELOG.md:139:* **system:** сохранено значение tcp_tw_reuse ([#81](https://github.com/rcd27/blockcheckw/issues/81)) ([9add2d4](https://github.com/rcd27/blockcheckw/commit/9add2d4970e3308ddf4cb454b0753d68ca67d9a5))
+/tmp/repos/blockcheckw/CHANGELOG.md:140:* **upgrade:** добавлено обновление через POSIX sh ([#78](https://github.com/rcd27/blockcheckw/issues/78)) ([2633467](https://github.com/rcd27/blockcheckw/commit/263346709ebcda408f746d627c80c9f0e25b7fc7))
+/tmp/repos/blockcheckw/CHANGELOG.md:145:* **dns:** исключены повторные запуски отсутствующего getent ([#80](https://github.com/rcd27/blockcheckw/issues/80)) ([9a74f94](https://github.com/rcd27/blockcheckw/commit/9a74f949a02724fc1d0eef09d583b6296e3d47d5))
+/tmp/repos/blockcheckw/CHANGELOG.md:152:* **config:** добавлены проверки архитектур, FIXES [#66](https://github.com/rcd27/blockcheckw/issues/66) ([168ef31](https://github.com/rcd27/blockcheckw/commit/168ef312d1dc31d2b6f8c17a0629429b3a404733))
+/tmp/repos/blockcheckw/CHANGELOG.md:153:* **config:** нэйминг для `bcw` правил, исключающий конфликты ([6ef57dc](https://github.com/rcd27/blockcheckw/commit/6ef57dc6c8c926f52d8dba29f52ea52cd068e7a7))
+/tmp/repos/blockcheckw/CHANGELOG.md:154:* **config:** проверки на конфликтующие nft правила ([482d46d](https://github.com/rcd27/blockcheckw/commit/482d46d83d48c55c9caf3e4d6769d1190a509e20))
+/tmp/repos/blockcheckw/CHANGELOG.md:161:* завершать nfqws2 при прерывании через Ctrl+C ([#62](https://github.com/rcd27/blockcheckw/issues/62)) ([5fcd746](https://github.com/rcd27/blockcheckw/commit/5fcd746bc0e7153dad7b6001d066a38fa3a7ef26))
+/tmp/repos/blockcheckw/CHANGELOG.md:168:* dev-контейнер для e2e (bcw + zapret2) ([60bd91d](https://github.com/rcd27/blockcheckw/commit/60bd91d01a98676a710761b14b58d50a7d135473))
+/tmp/repos/blockcheckw/CHANGELOG.md:173:* baseline HTTPS проверяет передачу данных, а не только хендшейк ([#60](https://github.com/rcd27/blockcheckw/issues/60)) ([1837357](https://github.com/rcd27/blockcheckw/commit/18373573c3f8d55bdc1feb79cf8964d3560bab6e))
+/tmp/repos/blockcheckw/CHANGELOG.md:174:* baseline пишет «DPI data limit» вместо timeout при троттлинге ([#60](https://github.com/rcd27/blockcheckw/issues/60)) ([d0e5e8a](https://github.com/rcd27/blockcheckw/commit/d0e5e8af9d0a46d7de9b06b3abf1da13c3f3c55a))
+/tmp/repos/blockcheckw/CHANGELOG.md:185:* **scan:** block_type + dns_spoofed в ScanReport — сетевой вердикт блокировки ([7060ca5](https://github.com/rcd27/blockcheckw/commit/7060ca5165067ffd392a0b55d0b0bc5593c38fad))
+/tmp/repos/blockcheckw/CHANGELOG.md:192:* --no-conflict-cleanup — embedded-режим, чужие nft-таблицы/nfqws2 не трогать ([7cfacf3](https://github.com/rcd27/blockcheckw/commit/7cfacf3228926c20b938889333b712ea5458275c))
+/tmp/repos/blockcheckw/CHANGELOG.md:197:* восстановить сборку main — проброс blocked в write_scan_reports ([#49](https://github.com/rcd27/blockcheckw/issues/49)) ([87e1aff](https://github.com/rcd27/blockcheckw/commit/87e1aff6b3ba802ba70731422788a4dbc01dd504))
+/tmp/repos/blockcheckw/CHANGELOG.md:198:* сборка main — проброс blocked в write_scan_reports ([#49](https://github.com/rcd27/blockcheckw/issues/49)) ([8376984](https://github.com/rcd27/blockcheckw/commit/8376984fd0741bd708d8998bcd8b39484a0c07e4))
+/tmp/repos/blockcheckw/CHANGELOG.md:205:* **check:** warn что --workers не влияет на check — последовательная верификация by design ([#33](https://github.com/rcd27/blockcheckw/issues/33)) ([aae465e](https://github.com/rcd27/blockcheckw/commit/aae465e9d457912a469cb2d71aa086acf3f74b68))
+/tmp/repos/blockcheckw/CHANGELOG.md:206:* **check:** which ищет по $PATH сам — на busybox/OpenWrt внешней which нет ([#44](https://github.com/rcd27/blockcheckw/issues/44)) ([567cdae](https://github.com/rcd27/blockcheckw/commit/567cdaebe8374db78e4b4f3194afeb4eee9230fd))
+/tmp/repos/blockcheckw/CHANGELOG.md:207:* **scan:** не терять стратегии при Ctrl+C/таймауте — sink + snapshot в отчёт ([#41](https://github.com/rcd27/blockcheckw/issues/41), [#2](https://github.com/rcd27/blockcheckw/issues/2)) ([d1f9e94](https://github.com/rcd27/blockcheckw/commit/d1f9e94c2fc2af0f856e74878f7fadbc2cb8563e))
+/tmp/repos/blockcheckw/CHANGELOG.md:208:* which/$PATH ([#44](https://github.com/rcd27/blockcheckw/issues/44)), resilience скана ([#41](https://github.com/rcd27/blockcheckw/issues/41),[#2](https://github.com/rcd27/blockcheckw/issues/2)), --workers warn ([#33](https://github.com/rcd27/blockcheckw/issues/33)) + node24 actions ([4817671](https://github.com/rcd27/blockcheckw/commit/4817671179c4364cd944bd768bda6d4f02690805))
+/tmp/repos/blockcheckw/CHANGELOG.md:215:* **build:** OTEL за опциональной feature otel — чинит release под -Zbuild-std (tonic/tower не тянутся на mips/ppc/riscv) ([e94b10e](https://github.com/rcd27/blockcheckw/commit/e94b10e8dc3c9b19d4c31dec8a75f67c66742b72))
+/tmp/repos/blockcheckw/CHANGELOG.md:222:* layered tracing init (stderr-fmt + OTLP env-gated) ([68332fe](https://github.com/rcd27/blockcheckw/commit/68332fea0d9ada925e483cad3cc70a3b6a4dcb8e))
+/tmp/repos/blockcheckw/CHANGELOG.md:223:* span'ы bcw.check + bcw.check.strategy (status/reason) ([ea5c216](https://github.com/rcd27/blockcheckw/commit/ea5c21675dd3eae79041ec805150d27aae7e8a0d))
+/tmp/repos/blockcheckw/CHANGELOG.md:224:* span'ы bcw.scan / bcw.baseline / bcw.scan.protocol с исходами ([308b539](https://github.com/rcd27/blockcheckw/commit/308b539f20c60d63d2733a45ce17e805b9b90172))
+/tmp/repos/blockcheckw/CHANGELOG.md:225:* tracing_otel — OTLP init (env-gated) + parent из TRACEPARENT ([5bb821c](https://github.com/rcd27/blockcheckw/commit/5bb821cce6896baf2a92919b1c82c870739e0bb3))
+/tmp/repos/blockcheckw/CHANGELOG.md:226:* корневой span bcw.root под TRACEPARENT демона ([5617494](https://github.com/rcd27/blockcheckw/commit/56174945d7aca4409b21b48d0597b5e5f7b56309))
+/tmp/repos/blockcheckw/CHANGELOG.md:231:* **clippy:** sort_by → sort_by_key(Reverse) — unnecessary_sort_by ([26f8c00](https://github.com/rcd27/blockcheckw/commit/26f8c00ce5491d6dc1aac08913eca3107b4d2834))
+/tmp/repos/blockcheckw/CHANGELOG.md:232:* **clippy:** sort_by → sort_by_key(Reverse) — unnecessary_sort_by ([ee76900](https://github.com/rcd27/blockcheckw/commit/ee769005aa3c59b03a90b2260818bd7f54cfc4ee))
+/tmp/repos/blockcheckw/CHANGELOG.md:233:* code-review — graceful OTLP, единый стежок, found на early-return ([70c8e38](https://github.com/rcd27/blockcheckw/commit/70c8e381fa15246e938c36a21b891df57fbc35b5))
+/tmp/repos/blockcheckw/CHANGELOG.md:234:* force_flush OTLP-буфера до выхода blockcheckw ([69665f4](https://github.com/rcd27/blockcheckw/commit/69665f4bfb46a7d774e6dc982e13825106c99837))
+/tmp/repos/blockcheckw/CHANGELOG.md:235:* единый trace в standalone — conditional set_parent от env ([d2451ac](https://github.com/rcd27/blockcheckw/commit/d2451ac8df895a5716d4d649a10d70052d2a1ba5))
+/tmp/repos/blockcheckw/CHANGELOG.md:236:* форс blockcheckw=info в EnvFilter — span'ы не зависят от RUST_LOG демона ([08189aa](https://github.com/rcd27/blockcheckw/commit/08189aa79b5d9c8ed0f1736296875720e4a62f02))
+/tmp/repos/blockcheckw/CHANGELOG.md:243:* **via:** обработка --via флага теперь включает в себя http+socks5 IPV4 ([df13615](https://github.com/rcd27/blockcheckw/commit/df13615e04d4455dfe70e35684aa01b7e4a4ee1a))
+/tmp/repos/blockcheckw/CHANGELOG.md:250:* **status:** добавлен --via ([6c4fe36](https://github.com/rcd27/blockcheckw/commit/6c4fe364ba4cc05f43e98d14b850553625649501))
+/tmp/repos/blockcheckw/CHANGELOG.md:251:* **status:** переработан UI ([a803ea6](https://github.com/rcd27/blockcheckw/commit/a803ea69cee790bd771054219377c6cb77b8a567))
+/tmp/repos/blockcheckw/CHANGELOG.md:258:* **benchmark:** невернеая рекомендация по количеству воркеров ([0cba1d0](https://github.com/rcd27/blockcheckw/commit/0cba1d06e63d4a4df53b7fe75b66174097db8479)), closes [#27](https://github.com/rcd27/blockcheckw/issues/27)
+/tmp/repos/blockcheckw/CHANGELOG.md:259:* **core:** обработка SIGTERM ([a8240e3](https://github.com/rcd27/blockcheckw/commit/a8240e3affeb480d63aee35fdd523f0ef47c23d6))
+/tmp/repos/blockcheckw/CHANGELOG.md:266:* **versioning:** --upgrade для скачивания новой версии ([bd401ff](https://github.com/rcd27/blockcheckw/commit/bd401ff731eb891f6b3043c85e3218e98ed269b6))
+/tmp/repos/blockcheckw/CHANGELOG.md:273:* **status:** диагностика доступности доменов (SNI/IP/DNS) ([4c17cb1](https://github.com/rcd27/blockcheckw/commit/4c17cb1fb8ee9483e22175e165f02a421c7770ff))
+/tmp/repos/blockcheckw/CHANGELOG.md:280:* **check:** проверка на 16+ КБ при прогоне стратегий ([706c7e4](https://github.com/rcd27/blockcheckw/commit/706c7e452557c8e663f5fdcc32039410da3d583e)), closes [#19](https://github.com/rcd27/blockcheckw/issues/19)
+/tmp/repos/blockcheckw/CHANGELOG.md:298:* **check:** добавлен entry-point в приложение, проверка vanilla списков "рабочих" стратегий на предмет РЕАЛЬНОЙ передачи данных ([9c877da](https://github.com/rcd27/blockcheckw/commit/9c877da8352caaaba5c58fb12a5982be5ff38968))
+/tmp/repos/blockcheckw/CHANGELOG.md:299:* **check:** радикальное упрощение фичи. Без сканов. early-exit ([a9dd5ab](https://github.com/rcd27/blockcheckw/commit/a9dd5ab7344aa7e1744eb5dd7058b7342c649f0b))
+/tmp/repos/blockcheckw/CHANGELOG.md:300:* **completions:** добавление автокомплит зависимостей ([b696430](https://github.com/rcd27/blockcheckw/commit/b69643083fc663588f67458234cbcbfb160c80be))
+/tmp/repos/blockcheckw/CHANGELOG.md:301:* **completions:** реализация CLI completions ([84732e0](https://github.com/rcd27/blockcheckw/commit/84732e076a47a8b75f7c3759974973bca826d0a2))
+/tmp/repos/blockcheckw/CHANGELOG.md:302:* **completions:** увеличено кол-во портов для воркера ([0969b45](https://github.com/rcd27/blockcheckw/commit/0969b45dae774f8c9f2fd1a58af333b15fe9209e))
+/tmp/repos/blockcheckw/CHANGELOG.md:303:* **completions:** цветная схема для completeioins ([f0b5be9](https://github.com/rcd27/blockcheckw/commit/f0b5be999bbeb9ed6fa5709895aa9b2bc09847fd))
+/tmp/repos/blockcheckw/CHANGELOG.md:304:* data-transfer проверка на реальную передачу данных, а не просто HANDSHAKE ([c1cca73](https://github.com/rcd27/blockcheckw/commit/c1cca73f5de41d050e74937fcc6e941d307098bc))
+/tmp/repos/blockcheckw/CHANGELOG.md:305:* **docs:** QUICKSTART.md, версия утилиты ([efaad40](https://github.com/rcd27/blockcheckw/commit/efaad40420835e9a19b15d09a4e7fc512fae0b58))
+/tmp/repos/blockcheckw/CHANGELOG.md:306:* **error-prone:** валидация CLI аргументов ([f9fd623](https://github.com/rcd27/blockcheckw/commit/f9fd623c1bbce0d81724d7fa6e579733117b073a))
+/tmp/repos/blockcheckw/CHANGELOG.md:307:* **error-prone:** проверка жизни nfqws2 при старте, если упал, то отображаем это соответственно, без магических sleep(100) ([c04ea7c](https://github.com/rcd27/blockcheckw/commit/c04ea7caec73a69fdbede83afeac24189ad4c655))
+/tmp/repos/blockcheckw/CHANGELOG.md:308:* **error-prone:** проверка на наличие запущенного процесса `blockcheckw` ([0e43a7a](https://github.com/rcd27/blockcheckw/commit/0e43a7a3c7c3084884f7756de27926086501ceb1))
+/tmp/repos/blockcheckw/CHANGELOG.md:309:* **nfqws2:** killall nfqws2 заменён на sertvice stop/start (systemd / init.d), fallback без сервиса + gracefull exit с восстановлением ([55647e0](https://github.com/rcd27/blockcheckw/commit/55647e0c3eff847d5c17fe82f2ef4e697bf0bf7d))
+/tmp/repos/blockcheckw/CHANGELOG.md:310:* **proxy:** глобальный флаг --via: возможность сканирования через прокси ([9bab176](https://github.com/rcd27/blockcheckw/commit/9bab1764226c976536f04e063f8aa30a986d0de6))
+/tmp/repos/blockcheckw/CHANGELOG.md:311:* **report:** blockcheckw_report.txt по окончании прогона ([d2b260c](https://github.com/rcd27/blockcheckw/commit/d2b260cd205e1c7a159bd2e365f6eb6cff1a73cb))
+/tmp/repos/blockcheckw/CHANGELOG.md:312:* **test:** тестовый режим прогона blockcheckw ([c643c83](https://github.com/rcd27/blockcheckw/commit/c643c83c2de245405a8cba43d783c04e515725a1))
+/tmp/repos/blockcheckw/CHANGELOG.md:313:* **ux:** check_prerequisites на наличие необходимого окружения ([e9a7c07](https://github.com/rcd27/blockcheckw/commit/e9a7c07bd103f0ae760b16f2135ac33ca8f243e2))
+/tmp/repos/blockcheckw/CHANGELOG.md:314:* **ux:** pipe/TTL режим для всего приложения ([3a38d58](https://github.com/rcd27/blockcheckw/commit/3a38d58fda236473f3b3e294a2a24cd332486e17))
+/tmp/repos/blockcheckw/CHANGELOG.md:315:* **ux:** второй прогон, правки по UI ([46f6e0e](https://github.com/rcd27/blockcheckw/commit/46f6e0eed8f8ce8c3e4b2a280d81c6bbd6ef65ba))
+/tmp/repos/blockcheckw/CHANGELOG.md:316:* **ux:** добавлена обработка повторного CTRL+C для force quit ([d4e907c](https://github.com/rcd27/blockcheckw/commit/d4e907c26f25222a00c82cfd60aefe309b667225))
+/tmp/repos/blockcheckw/CHANGELOG.md:317:* **ux:** путь обывателя + правки - улучшение UX ([df83bbb](https://github.com/rcd27/blockcheckw/commit/df83bbb412eacf31f0693878c45f350ebfcc6664))
+/tmp/repos/blockcheckw/CHANGELOG.md:318:* **ux:** сохранение/восстановление nft таблиц между прогонами blockcheckw ([370aacf](https://github.com/rcd27/blockcheckw/commit/370aacf3df32a25391e60da30184f3762b97fd86))
+/tmp/repos/blockcheckw/CHANGELOG.md:323:* **build:** недостающие файлы ([97ee04d](https://github.com/rcd27/blockcheckw/commit/97ee04d4c6dbf30994e927750b8f921e37582933))
+/tmp/repos/blockcheckw/CHANGELOG.md:324:* **check:** немного свой пайплайн для CHECK, отличающийся от SCAN ([0122d9d](https://github.com/rcd27/blockcheckw/commit/0122d9d109e35df2b64509d590de3c4d5f7356dd))
+/tmp/repos/blockcheckw/CHANGELOG.md:325:* **ci-cd:** локальная проверка CI ([21a3856](https://github.com/rcd27/blockcheckw/commit/21a385673a4d9e2f5de8ef05450e35e046f66fa5))
+/tmp/repos/blockcheckw/CHANGELOG.md:326:* **ci-cd:** прикрепление бинарей к релизу ([0f39318](https://github.com/rcd27/blockcheckw/commit/0f393184d4096518fde3f44c54b93c0167014445))
+/tmp/repos/blockcheckw/CHANGELOG.md:327:* **ci-cd:** прогон e2e в контейнере на CI ([7cbc718](https://github.com/rcd27/blockcheckw/commit/7cbc7182bdc70495cb6c06d85372baf8234461f5))
+/tmp/repos/blockcheckw/CHANGELOG.md:328:* **completions:** определение BusyBox + автоустановка completions в install.sh ([3a12f3e](https://github.com/rcd27/blockcheckw/commit/3a12f3ea4d3fab97b380b265d0734720b5dc0ac6))
+/tmp/repos/blockcheckw/CHANGELOG.md:329:* **core:** дублирование RegEx вызовов ([0dfc1fb](https://github.com/rcd27/blockcheckw/commit/0dfc1fb499c671122debe97a38214a151b1e41e5))
+/tmp/repos/blockcheckw/CHANGELOG.md:330:* **core:** обработка "неудачного" setrlimit, chowm ([4a914cc](https://github.com/rcd27/blockcheckw/commit/4a914cc4dbe9c77b8f0dafc4f7f8aca2ee01cf83))
+/tmp/repos/blockcheckw/CHANGELOG.md:331:* **dns:** кэширование DNS ([9c8bfa4](https://github.com/rcd27/blockcheckw/commit/9c8bfa4ebf5445669ce5f3c761417468113889bd))
+/tmp/repos/blockcheckw/CHANGELOG.md:332:* **docs:** правки QUICKSTART и READMDE ([a6682bb](https://github.com/rcd27/blockcheckw/commit/a6682bb96cb6215bb6863290f506f715d2c581dd))
+/tmp/repos/blockcheckw/CHANGELOG.md:333:* **docs:** разделение readme и quickstart ([df9f568](https://github.com/rcd27/blockcheckw/commit/df9f5689418e4543d288a5fc80fa5140ba1cf986))
+/tmp/repos/blockcheckw/CHANGELOG.md:334:* **e2e:** интеграционный тест в контейнере ([5b7bd48](https://github.com/rcd27/blockcheckw/commit/5b7bd48a547d97d442ed6912d71b3bd5c1803b32))
+/tmp/repos/blockcheckw/CHANGELOG.md:335:* **fp:** вынос сайд-эффекта ([fa9374b](https://github.com/rcd27/blockcheckw/commit/fa9374b259a82132e788f0c0c00e67a0eaaf1b5e))
+/tmp/repos/blockcheckw/CHANGELOG.md:336:* **multiplatform:** AtomicU64 -&gt; AtomicUSize для поддержки 32-битных платформ ([c86204f](https://github.com/rcd27/blockcheckw/commit/c86204f450e3092bea6845f8e1a34ddcf77e3c4c))
+/tmp/repos/blockcheckw/CHANGELOG.md:337:* panic hook без timeout мог уводить роутеры в reboot ([a1f98f5](https://github.com/rcd27/blockcheckw/commit/a1f98f58485c3ab82e1e4687d181256bc354c7d8))
+/tmp/repos/blockcheckw/CHANGELOG.md:338:* **performance:** ненужные копирования строк между воркерами ([a0ad7d9](https://github.com/rcd27/blockcheckw/commit/a0ad7d9b1c22c3fed2a54f5bd43c3cea62ce30dc))
+/tmp/repos/blockcheckw/CHANGELOG.md:339:* **pipe:** отчёты - до падения ([3844654](https://github.com/rcd27/blockcheckw/commit/3844654df10e6b076441ad450098311942a68a4a))
+/tmp/repos/blockcheckw/CHANGELOG.md:340:* **ranking:** переделана система ранжирования, теперь производительность + простота ([57f6e4a](https://github.com/rcd27/blockcheckw/commit/57f6e4a999d9fa4c39898abc7d1e41049068fda6))
+/tmp/repos/blockcheckw/CHANGELOG.md:341:* **review:** праввки по ревью: убраны unsafe и unwrap везде, где можно ([57345f6](https://github.com/rcd27/blockcheckw/commit/57345f680ac16bdfcfdca85cdaba383c39b04deb))
+/tmp/repos/blockcheckw/CHANGELOG.md:342:* **scan:** verify и data-scan убраны из pipeline, как ломающие нахождение стратегий: TIME_WAIT на порту приводил к false negative ([7ac478e](https://github.com/rcd27/blockcheckw/commit/7ac478ee89054a2dd8293abb8bcab6043eae8f92))
+/tmp/repos/blockcheckw/CHANGELOG.md:343:* **scan:** форматированный отчёт после SCAN ([09d5735](https://github.com/rcd27/blockcheckw/commit/09d573599c1524066f7c86e4b6f4f6d0679fcfd1))
+/tmp/repos/blockcheckw/CHANGELOG.md:344:* **strategies:** оптимизация генерации стратегий, приведение к vanilla-style ([868fe6b](https://github.com/rcd27/blockcheckw/commit/868fe6b6e3dd27d9257e5f86416ca05e59e09442))
+/tmp/repos/blockcheckw/CHANGELOG.md:345:* **strategy:** генерация стратегий tls12 1:1 с ваниллой ([e776fb8](https://github.com/rcd27/blockcheckw/commit/e776fb8be4421ba767a359c0f2d71748278a6c08))
+/tmp/repos/blockcheckw/CHANGELOG.md:346:* **ui:** более информативный progress-bar ([0ea9a80](https://github.com/rcd27/blockcheckw/commit/0ea9a809bb9037aeee9f2d39069c30d4f7c81e77))
+/tmp/repos/blockcheckw/CHANGELOG.md:347:* **universal:** новый брут-форс для N доменов ([18f0267](https://github.com/rcd27/blockcheckw/commit/18f02678b191d0f35c08ce4bf55e83fb3c19cb82))
+/tmp/repos/blockcheckw/CHANGELOG.md:348:* **ux:** ещё одна попытка написать ранжирование для страт, но это туфта ([c61e6f8](https://github.com/rcd27/blockcheckw/commit/c61e6f8f36c28d5cba739aab4d0dd8dbc0d9640c))
+/tmp/repos/blockcheckw/CHANGELOG.md:349:* **ux:** отказ от интерпретации/ранжирования стратегий ([11eb4d9](https://github.com/rcd27/blockcheckw/commit/11eb4d92162f5b139bb81be462018fdb55a4ffd5))
+/tmp/repos/blockcheckw/CHANGELOG.md:350:* **zapret2:** перезапуск сервиса при panic! ([9e92b56](https://github.com/rcd27/blockcheckw/commit/9e92b56744f616acf0e0d19fe00dd3c7cb0bf997))
+/tmp/repos/blockcheckw/CHANGELOG.md:351:* авто-определение `nobody uid/gid`, убран хардкод ([d8daf8d](https://github.com/rcd27/blockcheckw/commit/d8daf8d21655d4ddf91bde16c65ce607bd70e1de))
+/tmp/repos/blockcheckw/CHANGELOG.md:358:* **proxy:** глобальный флаг --via: возможность сканирования через прокси ([9bab176](https://github.com/rcd27/blockcheckw/commit/9bab1764226c976536f04e063f8aa30a986d0de6))
+/tmp/repos/blockcheckw/CHANGELOG.md:363:* **ci-cd:** прогон e2e в контейнере на CI ([7cbc718](https://github.com/rcd27/blockcheckw/commit/7cbc7182bdc70495cb6c06d85372baf8234461f5))
+/tmp/repos/blockcheckw/CHANGELOG.md:364:* **completions:** определение BusyBox + автоустановка completions в install.sh ([3a12f3e](https://github.com/rcd27/blockcheckw/commit/3a12f3ea4d3fab97b380b265d0734720b5dc0ac6))
+/tmp/repos/blockcheckw/CHANGELOG.md:365:* **pipe:** отчёты - до падения ([3844654](https://github.com/rcd27/blockcheckw/commit/3844654df10e6b076441ad450098311942a68a4a))
+/tmp/repos/blockcheckw/CHANGELOG.md:366:* **review:** праввки по ревью: убраны unsafe и unwrap везде, где можно ([57345f6](https://github.com/rcd27/blockcheckw/commit/57345f680ac16bdfcfdca85cdaba383c39b04deb))
+/tmp/repos/blockcheckw/CHANGELOG.md:377:* **ux:** pipe/TTL режим для всего приложения ([3a38d58](https://github.com/rcd27/blockcheckw/commit/3a38d58fda236473f3b3e294a2a24cd332486e17))
+/tmp/repos/blockcheckw/CHANGELOG.md:382:* **build:** недостающие файлы ([97ee04d](https://github.com/rcd27/blockcheckw/commit/97ee04d4c6dbf30994e927750b8f921e37582933))
+/tmp/repos/blockcheckw/CHANGELOG.md:393:* **universal:** новый брут-форс для N доменов ([18f0267](https://github.com/rcd27/blockcheckw/commit/18f02678b191d0f35c08ce4bf55e83fb3c19cb82))
+/tmp/repos/blockcheckw/CHANGELOG.md:404:* **check:** радикальное упрощение фичи. Без сканов. early-exit ([a9dd5ab](https://github.com/rcd27/blockcheckw/commit/a9dd5ab7344aa7e1744eb5dd7058b7342c649f0b))
+/tmp/repos/blockcheckw/CHANGELOG.md:405:* **ux:** сохранение/восстановление nft таблиц между прогонами blockcheckw ([370aacf](https://github.com/rcd27/blockcheckw/commit/370aacf3df32a25391e60da30184f3762b97fd86))
+/tmp/repos/blockcheckw/CHANGELOG.md:410:* **scan:** форматированный отчёт после SCAN ([09d5735](https://github.com/rcd27/blockcheckw/commit/09d573599c1524066f7c86e4b6f4f6d0679fcfd1))
+/tmp/repos/blockcheckw/CHANGELOG.md:411:* **zapret2:** перезапуск сервиса при panic! ([9e92b56](https://github.com/rcd27/blockcheckw/commit/9e92b56744f616acf0e0d19fe00dd3c7cb0bf997))
+/tmp/repos/blockcheckw/CHANGELOG.md:422:* **ux:** ещё одна попытка написать ранжирование для страт, но это туфта ([c61e6f8](https://github.com/rcd27/blockcheckw/commit/c61e6f8f36c28d5cba739aab4d0dd8dbc0d9640c))
+/tmp/repos/blockcheckw/CHANGELOG.md:423:* **ux:** отказ от интерпретации/ранжирования стратегий ([11eb4d9](https://github.com/rcd27/blockcheckw/commit/11eb4d92162f5b139bb81be462018fdb55a4ffd5))
+/tmp/repos/blockcheckw/CHANGELOG.md:430:* **ux:** второй прогон, правки по UI ([46f6e0e](https://github.com/rcd27/blockcheckw/commit/46f6e0eed8f8ce8c3e4b2a280d81c6bbd6ef65ba))
+/tmp/repos/blockcheckw/CHANGELOG.md:431:* **ux:** путь обывателя + правки - улучшение UX ([df83bbb](https://github.com/rcd27/blockcheckw/commit/df83bbb412eacf31f0693878c45f350ebfcc6664))
+/tmp/repos/blockcheckw/CHANGELOG.md:438:* **docs:** QUICKSTART.md, версия утилиты ([efaad40](https://github.com/rcd27/blockcheckw/commit/efaad40420835e9a19b15d09a4e7fc512fae0b58))
+/tmp/repos/blockcheckw/CHANGELOG.md:443:* **docs:** разделение readme и quickstart ([df9f568](https://github.com/rcd27/blockcheckw/commit/df9f5689418e4543d288a5fc80fa5140ba1cf986))
+/tmp/repos/blockcheckw/CHANGELOG.md:444:* **fp:** вынос сайд-эффекта ([fa9374b](https://github.com/rcd27/blockcheckw/commit/fa9374b259a82132e788f0c0c00e67a0eaaf1b5e))
+/tmp/repos/blockcheckw/CHANGELOG.md:445:* **performance:** ненужные копирования строк между воркерами ([a0ad7d9](https://github.com/rcd27/blockcheckw/commit/a0ad7d9b1c22c3fed2a54f5bd43c3cea62ce30dc))
+/tmp/repos/blockcheckw/CHANGELOG.md:458:* **error-prone:** валидация CLI аргументов ([f9fd623](https://github.com/rcd27/blockcheckw/commit/f9fd623c1bbce0d81724d7fa6e579733117b073a))
+/tmp/repos/blockcheckw/CHANGELOG.md:459:* **error-prone:** проверка жизни nfqws2 при старте, если упал, то отображаем это соответственно, без магических sleep(100) ([c04ea7c](https://github.com/rcd27/blockcheckw/commit/c04ea7caec73a69fdbede83afeac24189ad4c655))
+/tmp/repos/blockcheckw/CHANGELOG.md:460:* **error-prone:** проверка на наличие запущенного процесса `blockcheckw` ([0e43a7a](https://github.com/rcd27/blockcheckw/commit/0e43a7a3c7c3084884f7756de27926086501ceb1))
+/tmp/repos/blockcheckw/CHANGELOG.md:461:* **nfqws2:** killall nfqws2 заменён на sertvice stop/start (systemd / init.d), fallback без сервиса + gracefull exit с восстановлением ([55647e0](https://github.com/rcd27/blockcheckw/commit/55647e0c3eff847d5c17fe82f2ef4e697bf0bf7d))
+/tmp/repos/blockcheckw/CHANGELOG.md:462:* **ux:** check_prerequisites на наличие необходимого окружения ([e9a7c07](https://github.com/rcd27/blockcheckw/commit/e9a7c07bd103f0ae760b16f2135ac33ca8f243e2))
+/tmp/repos/blockcheckw/CHANGELOG.md:463:* **ux:** добавлена обработка повторного CTRL+C для force quit ([d4e907c](https://github.com/rcd27/blockcheckw/commit/d4e907c26f25222a00c82cfd60aefe309b667225))
+/tmp/repos/blockcheckw/CHANGELOG.md:468:* **core:** дублирование RegEx вызовов ([0dfc1fb](https://github.com/rcd27/blockcheckw/commit/0dfc1fb499c671122debe97a38214a151b1e41e5))
+/tmp/repos/blockcheckw/CHANGELOG.md:469:* **core:** обработка "неудачного" setrlimit, chowm ([4a914cc](https://github.com/rcd27/blockcheckw/commit/4a914cc4dbe9c77b8f0dafc4f7f8aca2ee01cf83))
+/tmp/repos/blockcheckw/CHANGELOG.md:470:* **dns:** кэширование DNS ([9c8bfa4](https://github.com/rcd27/blockcheckw/commit/9c8bfa4ebf5445669ce5f3c761417468113889bd))
+/tmp/repos/blockcheckw/CHANGELOG.md:471:* panic hook без timeout мог уводить роутеры в reboot ([a1f98f5](https://github.com/rcd27/blockcheckw/commit/a1f98f58485c3ab82e1e4687d181256bc354c7d8))
+/tmp/repos/blockcheckw/CHANGELOG.md:472:* авто-определение `nobody uid/gid`, убран хардкод ([d8daf8d](https://github.com/rcd27/blockcheckw/commit/d8daf8d21655d4ddf91bde16c65ce607bd70e1de))
+/tmp/repos/blockcheckw/CHANGELOG.md:479:* **ci-cd:** прикрепление бинарей к релизу ([0f39318](https://github.com/rcd27/blockcheckw/commit/0f393184d4096518fde3f44c54b93c0167014445))
+/tmp/repos/blockcheckw/CHANGELOG.md:480:* **multiplatform:** AtomicU64 -&gt; AtomicUSize для поддержки 32-битных платформ ([c86204f](https://github.com/rcd27/blockcheckw/commit/c86204f450e3092bea6845f8e1a34ddcf77e3c4c))
+/tmp/repos/blockcheckw/CHANGELOG.md:487:* **check:** немного свой пайплайн для CHECK, отличающийся от SCAN ([0122d9d](https://github.com/rcd27/blockcheckw/commit/0122d9d109e35df2b64509d590de3c4d5f7356dd))
+/tmp/repos/blockcheckw/CHANGELOG.md:488:* **ci-cd:** локальная проверка CI ([21a3856](https://github.com/rcd27/blockcheckw/commit/21a385673a4d9e2f5de8ef05450e35e046f66fa5))
+/tmp/repos/blockcheckw/CHANGELOG.md:499:* **check:** добавлен entry-point в приложение, проверка vanilla списков "рабочих" стратегий на предмет РЕАЛЬНОЙ передачи данных ([9c877da](https://github.com/rcd27/blockcheckw/commit/9c877da8352caaaba5c58fb12a5982be5ff38968))
+/tmp/repos/blockcheckw/CHANGELOG.md:500:* **completions:** добавление автокомплит зависимостей ([b696430](https://github.com/rcd27/blockcheckw/commit/b69643083fc663588f67458234cbcbfb160c80be))
+/tmp/repos/blockcheckw/CHANGELOG.md:501:* **completions:** реализация CLI completions ([84732e0](https://github.com/rcd27/blockcheckw/commit/84732e076a47a8b75f7c3759974973bca826d0a2))
+/tmp/repos/blockcheckw/CHANGELOG.md:502:* **completions:** увеличено кол-во портов для воркера ([0969b45](https://github.com/rcd27/blockcheckw/commit/0969b45dae774f8c9f2fd1a58af333b15fe9209e))
+/tmp/repos/blockcheckw/CHANGELOG.md:503:* **completions:** цветная схема для completeioins ([f0b5be9](https://github.com/rcd27/blockcheckw/commit/f0b5be999bbeb9ed6fa5709895aa9b2bc09847fd))
+/tmp/repos/blockcheckw/CHANGELOG.md:504:* data-transfer проверка на реальную передачу данных, а не просто HANDSHAKE ([c1cca73](https://github.com/rcd27/blockcheckw/commit/c1cca73f5de41d050e74937fcc6e941d307098bc))
+/tmp/repos/blockcheckw/CHANGELOG.md:505:* **report:** blockcheckw_report.txt по окончании прогона ([d2b260c](https://github.com/rcd27/blockcheckw/commit/d2b260cd205e1c7a159bd2e365f6eb6cff1a73cb))
+/tmp/repos/blockcheckw/CHANGELOG.md:506:* **test:** тестовый режим прогона blockcheckw ([c643c83](https://github.com/rcd27/blockcheckw/commit/c643c83c2de245405a8cba43d783c04e515725a1))
+/tmp/repos/blockcheckw/CHANGELOG.md:511:* **ranking:** переделана система ранжирования, теперь производительность + простота ([57f6e4a](https://github.com/rcd27/blockcheckw/commit/57f6e4a999d9fa4c39898abc7d1e41049068fda6))
+/tmp/repos/blockcheckw/CHANGELOG.md:512:* **scan:** verify и data-scan убраны из pipeline, как ломающие нахождение стратегий: TIME_WAIT на порту приводил к false negative ([7ac478e](https://github.com/rcd27/blockcheckw/commit/7ac478ee89054a2dd8293abb8bcab6043eae8f92))
+/tmp/repos/blockcheckw/CHANGELOG.md:513:* **strategies:** оптимизация генерации стратегий, приведение к vanilla-style ([868fe6b](https://github.com/rcd27/blockcheckw/commit/868fe6b6e3dd27d9257e5f86416ca05e59e09442))
+/tmp/repos/blockcheckw/CHANGELOG.md:514:* **strategy:** генерация стратегий tls12 1:1 с ваниллой ([e776fb8](https://github.com/rcd27/blockcheckw/commit/e776fb8be4421ba767a359c0f2d71748278a6c08))
+/tmp/repos/blockcheckw/CHANGELOG.md:515:* **ui:** более информативный progress-bar ([0ea9a80](https://github.com/rcd27/blockcheckw/commit/0ea9a809bb9037aeee9f2d39069c30d4f7c81e77))
+/tmp/repos/blockcheckw/CHANGELOG.md:522:* **ci/cd:** замена зеркал для musl-тулчейнов ([224ed7d](https://github.com/greynet-systems/blockcheckw/commit/224ed7d0d79222ad12cf3792001e60a561fddca7))
+/tmp/repos/blockcheckw/CHANGELOG.md:529:* **ci/cd:** ошибка скачивания musl-toolchain ([5dc0ef3](https://github.com/greynet-systems/blockcheckw/commit/5dc0ef3efe468deb49e71b330aaa854fc41a68a8))
+/tmp/repos/blockcheckw/CHANGELOG.md:536:* **ci/cd:** вынос отдельного билда `build-musl-cross` для ppc, riscv64 платформ ([17f3d2f](https://github.com/greynet-systems/blockcheckw/commit/17f3d2f35cca59c0ae7621206448d2a608f3ea13))
+/tmp/repos/blockcheckw/CHANGELOG.md:543:* **ci/cd:** переход обратно к cross-билду, разделённому на две части ([48dca73](https://github.com/greynet-systems/blockcheckw/commit/48dca7303a359a2c6dc93da9a3bc9db456f8138e))
+/tmp/repos/blockcheckw/CHANGELOG.md:550:* **ci/cd:** отказ от Cross.toml, добавление build-no-docker для двух платформ ([c4cb004](https://github.com/greynet-systems/blockcheckw/commit/c4cb004dd031dcf52b9804f78e93509e90da9ca9))
+/tmp/repos/blockcheckw/CHANGELOG.md:557:* **ci/cd:** build-std - это булевый флаг ([dfd46ef](https://github.com/greynet-systems/blockcheckw/commit/dfd46ef26d8191ea82b17a22bf8a7079447f02a8))
+/tmp/repos/blockcheckw/CHANGELOG.md:564:* **ci/cd:** добавление `nightly` тулчейна для архитектур без дефолтного std ([e40871e](https://github.com/greynet-systems/blockcheckw/commit/e40871ea9eb31eff711f111743032e69241ba3f7))
+/tmp/repos/blockcheckw/CHANGELOG.md:571:* **benchmark:** US-benchmark ([1f0ecad](https://github.com/greynet-systems/blockcheckw/commit/1f0ecadd636552c63defcc4ade0e8f2fa492157b))
+/tmp/repos/blockcheckw/CHANGELOG.md:572:* **benchmark:** вынос бэнчмарка в отдельное место ([a837277](https://github.com/greynet-systems/blockcheckw/commit/a837277728310e42091e31f47ce582a1889b4b21))
+/tmp/repos/blockcheckw/CHANGELOG.md:573:* **benchmark:** нагрузочный тест для определения оптимального количества воркеров ([2976cc6](https://github.com/greynet-systems/blockcheckw/commit/2976cc6c36a78436ebb1984f4f109270f808016f))
+/tmp/repos/blockcheckw/CHANGELOG.md:574:* **doh:** проверка DNS spoofing перед прогоном + верификация(дополнительные прогоны) для найденных стратегий ([739479a](https://github.com/greynet-systems/blockcheckw/commit/739479aae82ae730b460ef04f4dd917fe7824801))
+/tmp/repos/blockcheckw/CHANGELOG.md:575:* **panic:** graceful откат nft таблиц, если что-то пошло не так ([89408a3](https://github.com/greynet-systems/blockcheckw/commit/89408a3c640ba6278a871c33a9d9f86178ae815c))
+/tmp/repos/blockcheckw/CHANGELOG.md:576:* **port:** базовое решение портировано из прототипа ([2382843](https://github.com/greynet-systems/blockcheckw/commit/23828437f61be3cfd797a5d6e8c90d3e561ed6a2))
+/tmp/repos/blockcheckw/CHANGELOG.md:577:* **rank:** оценка стратегий после верификации ([41d1740](https://github.com/greynet-systems/blockcheckw/commit/41d1740c0c7b8e09b11abc0fd541973eef438695))
+/tmp/repos/blockcheckw/CHANGELOG.md:578:* **runner:** ProgressBar для отображения состояния проверки ([dbe8444](https://github.com/greynet-systems/blockcheckw/commit/dbe8444b9bc6e2da441271a46093f3dfd9c0dbcc))
+/tmp/repos/blockcheckw/CHANGELOG.md:579:* **scan:** запуск сканирования, prod режим ([b1357b1](https://github.com/greynet-systems/blockcheckw/commit/b1357b1eaa0d49380a8a0d98ec93b0a7d5619a70))
+/tmp/repos/blockcheckw/CHANGELOG.md:580:* **scan:** симпатичный вывод с цветами и прочей мишурой ([5b88a26](https://github.com/greynet-systems/blockcheckw/commit/5b88a26bac261fbb496b681bb4d824220391552f))
+/tmp/repos/blockcheckw/CHANGELOG.md:581:* **strategy:** генерация стратегий ([4a65dc6](https://github.com/greynet-systems/blockcheckw/commit/4a65dc69821517fcee564ede2ce8ddb7adc1bde3))
+/tmp/repos/blockcheckw/CHANGELOG.md:582:* **ui:** абстракция для UI ([12da7bf](https://github.com/greynet-systems/blockcheckw/commit/12da7bf405b9b112c097ef0fb544fde756ac12e0))
+/tmp/repos/blockcheckw/CHANGELOG.md:587:* **ci/cd:** изменение workflow для корректной сборки бинарей ([494f8fb](https://github.com/greynet-systems/blockcheckw/commit/494f8fb85d835e63e836028ef99a96d2264d3c1b))
+/tmp/repos/blockcheckw/CHANGELOG.md:588:* **ci/cd:** конфиг-файлы release-please ([fd1cfff](https://github.com/greynet-systems/blockcheckw/commit/fd1cfffbae7fd3f82184b18672152c8c29652929))
+/tmp/repos/blockcheckw/CHANGELOG.md:589:* **feat:** ISP парсинг ([f67183a](https://github.com/greynet-systems/blockcheckw/commit/f67183a2d9bdb57aba6fbc3d66495e3734c6034e))
+/tmp/repos/blockcheckw/CHANGELOG.md:590:* **ui:** info-bar с данными по ISP ([a7e8d33](https://github.com/greynet-systems/blockcheckw/commit/a7e8d332b3fd7a72060082b6e08a7b910fde681e))
+/tmp/repos/blockcheckw/CHANGELOG.md:591:* **ui:** разделитель между vanilla output и прогресс баром ([2fb4941](https://github.com/greynet-systems/blockcheckw/commit/2fb4941e5e0ead655793bac0cf2b87d1c40eaa99))
+/tmp/repos/blockcheckw/CHANGELOG.md:598:* **benchmark:** US-benchmark ([1f0ecad](https://github.com/greynet-systems/blockcheckw/commit/1f0ecadd636552c63defcc4ade0e8f2fa492157b))
+/tmp/repos/blockcheckw/CHANGELOG.md:599:* **benchmark:** вынос бэнчмарка в отдельное место ([a837277](https://github.com/greynet-systems/blockcheckw/commit/a837277728310e42091e31f47ce582a1889b4b21))
+/tmp/repos/blockcheckw/CHANGELOG.md:600:* **benchmark:** нагрузочный тест для определения оптимального количества воркеров ([2976cc6](https://github.com/greynet-systems/blockcheckw/commit/2976cc6c36a78436ebb1984f4f109270f808016f))
+/tmp/repos/blockcheckw/CHANGELOG.md:601:* **doh:** проверка DNS spoofing перед прогоном + верификация(дополнительные прогоны) для найденных стратегий ([739479a](https://github.com/greynet-systems/blockcheckw/commit/739479aae82ae730b460ef04f4dd917fe7824801))
+/tmp/repos/blockcheckw/CHANGELOG.md:602:* **panic:** graceful откат nft таблиц, если что-то пошло не так ([89408a3](https://github.com/greynet-systems/blockcheckw/commit/89408a3c640ba6278a871c33a9d9f86178ae815c))
+/tmp/repos/blockcheckw/CHANGELOG.md:603:* **port:** базовое решение портировано из прототипа ([2382843](https://github.com/greynet-systems/blockcheckw/commit/23828437f61be3cfd797a5d6e8c90d3e561ed6a2))
+/tmp/repos/blockcheckw/CHANGELOG.md:604:* **rank:** оценка стратегий после верификации ([41d1740](https://github.com/greynet-systems/blockcheckw/commit/41d1740c0c7b8e09b11abc0fd541973eef438695))
+/tmp/repos/blockcheckw/CHANGELOG.md:605:* **runner:** ProgressBar для отображения состояния проверки ([dbe8444](https://github.com/greynet-systems/blockcheckw/commit/dbe8444b9bc6e2da441271a46093f3dfd9c0dbcc))
+/tmp/repos/blockcheckw/CHANGELOG.md:606:* **scan:** запуск сканирования, prod режим ([b1357b1](https://github.com/greynet-systems/blockcheckw/commit/b1357b1eaa0d49380a8a0d98ec93b0a7d5619a70))
+/tmp/repos/blockcheckw/CHANGELOG.md:607:* **scan:** симпатичный вывод с цветами и прочей мишурой ([5b88a26](https://github.com/greynet-systems/blockcheckw/commit/5b88a26bac261fbb496b681bb4d824220391552f))
+/tmp/repos/blockcheckw/CHANGELOG.md:608:* **strategy:** генерация стратегий ([4a65dc6](https://github.com/greynet-systems/blockcheckw/commit/4a65dc69821517fcee564ede2ce8ddb7adc1bde3))
+/tmp/repos/blockcheckw/CHANGELOG.md:609:* **ui:** абстракция для UI ([12da7bf](https://github.com/greynet-systems/blockcheckw/commit/12da7bf405b9b112c097ef0fb544fde756ac12e0))
+/tmp/repos/blockcheckw/CHANGELOG.md:614:* **ci/cd:** конфиг-файлы release-please ([fd1cfff](https://github.com/greynet-systems/blockcheckw/commit/fd1cfffbae7fd3f82184b18672152c8c29652929))
+/tmp/repos/blockcheckw/CHANGELOG.md:615:* **feat:** ISP парсинг ([f67183a](https://github.com/greynet-systems/blockcheckw/commit/f67183a2d9bdb57aba6fbc3d66495e3734c6034e))
+/tmp/repos/blockcheckw/CHANGELOG.md:616:* **ui:** info-bar с данными по ISP ([a7e8d33](https://github.com/greynet-systems/blockcheckw/commit/a7e8d332b3fd7a72060082b6e08a7b910fde681e))
+/tmp/repos/blockcheckw/CHANGELOG.md:617:* **ui:** разделитель между vanilla output и прогресс баром ([2fb4941](https://github.com/greynet-systems/blockcheckw/commit/2fb4941e5e0ead655793bac0cf2b87d1c40eaa99))
+
+########################################################
+РЕПОЗИТОРИЙ: reflex
+########################################################
+
+--- [1] ВСЕ IPv4-АДРЕСА В КОДЕ И КОНФИГАХ ---
+/tmp/repos/reflex/instrument/src/detect.rs:154:1.2.3.4
+/tmp/repos/reflex/instrument/src/detect.rs:444:1.2.3.4
+/tmp/repos/reflex/instrument/src/detect.rs:684:1.2.3.4
+/tmp/repos/reflex/instrument/src/detect.rs:1535:149.154.167.50
+/tmp/repos/reflex/instrument/src/pace.rs:83:1.2.3.4
+/tmp/repos/reflex/instrument/src/trust.rs:129:104.21.32.39
+/tmp/repos/reflex/instrument/src/fate.rs:192:1.2.3.4
+/tmp/repos/reflex/instrument/src/fate.rs:194:1.2.3.4
+/tmp/repos/reflex/instrument/src/fate.rs:195:1.2.3.4
+/tmp/repos/reflex/instrument/src/resolve.rs:119:8.8.8.8
+/tmp/repos/reflex/instrument/src/resolve.rs:267:10.77.0.99
+/tmp/repos/reflex/instrument/src/resolve.rs:410:8.8.8.8
+/tmp/repos/reflex/instrument/src/swallow.rs:256:1.2.3.4
+/tmp/repos/reflex/engine/tests/row.rs:120:188.114.96.1
+/tmp/repos/reflex/engine/src/talk.rs:294:192.168.1.10
+/tmp/repos/reflex/engine/src/talk.rs:294:1.2.3.4
+/tmp/repos/reflex/engine/src/row.rs:23:91.108.56.0
+/tmp/repos/reflex/engine/src/lib.rs:601:1.2.3.4
+/tmp/repos/reflex/engine/src/lib.rs:602:1.2.3.4
+/tmp/repos/reflex/engine/src/lib.rs:777:142.250.1.1
+/tmp/repos/reflex/examples/detect-dns-poisoning/lab/engine/run.sh:6:8.8.8.8
+/tmp/repos/reflex/examples/detect-dns-poisoning/lab/engine/run.sh:8:8.8.8.8
+/tmp/repos/reflex/examples/detect-dns-poisoning/lab/compose.yml:19:8.8.8.8
+/tmp/repos/reflex/examples/detect-dns-poisoning/lab/README.md:14:8.8.8.8
+/tmp/repos/reflex/examples/detect-dns-poisoning/lab/README.md:14:1.1.1.1
+/tmp/repos/reflex/examples/detect-name-erasure/src/main.rs:27:8.8.8.8
+/tmp/repos/reflex/examples/detect-syn-drop/lab/engine/run.sh:6:149.154.167.50
+/tmp/repos/reflex/examples/detect-syn-drop/lab/compose.yml:17:149.154.167.50
+/tmp/repos/reflex/examples/detect-syn-drop/lab/README.md:10:149.154.167.50
+/tmp/repos/reflex/examples/detect-syn-drop/lab/README.md:11:149.154.167.50
+/tmp/repos/reflex/examples/detect-silent-drop/lab/ab/run.sh:63:149.154.167.50
+/tmp/repos/reflex/reflex/tests/recording.rs:49:10.0.0.5
+/tmp/repos/reflex/reflex/tests/recording.rs:50:93.184.216.34
+/tmp/repos/reflex/reflex/tests/telling.rs:209:93.184.216.34
+/tmp/repos/reflex/reflex/tests/telling.rs:333:93.184.216.34
+/tmp/repos/reflex/reflex/tests/telling.rs:335:93.184.216.34
+/tmp/repos/reflex/reflex/tests/telling.rs:338:93.184.216.34
+/tmp/repos/reflex/reflex/tests/telling.rs:341:93.184.216.34
+/tmp/repos/reflex/reflex/tests/telling.rs:349:104.18.32.47
+/tmp/repos/reflex/reflex/tests/telling.rs:351:104.18.32.47
+/tmp/repos/reflex/reflex/tests/telling.rs:354:104.18.32.47
+/tmp/repos/reflex/reflex/tests/telling.rs:355:104.18.32.47
+/tmp/repos/reflex/reflex/tests/telling.rs:362:93.184.216.34
+/tmp/repos/reflex/reflex/tests/telling.rs:363:93.184.216.34
+/tmp/repos/reflex/reflex/tests/telling.rs:364:93.184.216.34
+/tmp/repos/reflex/reflex/tests/hello_muted.rs:5:128.75.236.15
+/tmp/repos/reflex/reflex/tests/bench_throughput.rs:47:10.0.0.5
+/tmp/repos/reflex/reflex/tests/bench_throughput.rs:50:93.184.216.34
+/tmp/repos/reflex/reflex/tests/quic.rs:105:10.0.0.5
+/tmp/repos/reflex/reflex/tests/quic.rs:106:142.251.156.119
+/tmp/repos/reflex/reflex/tests/quic.rs:323:10.0.0.5
+/tmp/repos/reflex/reflex/tests/quic.rs:324:142.251.156.119
+/tmp/repos/reflex/reflex/tests/quic.rs:387:10.0.0.5
+/tmp/repos/reflex/reflex/tests/quic.rs:388:142.251.156.119
+/tmp/repos/reflex/reflex/tests/quic.rs:397:10.0.0.5
+/tmp/repos/reflex/reflex/tests/quic.rs:398:142.251.156.119
+/tmp/repos/reflex/reflex/tests/quic.rs:455:10.0.0.5
+/tmp/repos/reflex/reflex/tests/quic.rs:456:142.251.156.119
+/tmp/repos/reflex/reflex/tests/quic.rs:462:142.251.156.119
+/tmp/repos/reflex/reflex/tests/quic.rs:465:10.0.0.5
+/tmp/repos/reflex/reflex/tests/quic.rs:469:10.0.0.5
+/tmp/repos/reflex/reflex/tests/quic.rs:470:142.251.156.119
+/tmp/repos/reflex/reflex/src/lib.rs:4571:10.0.0.1
+/tmp/repos/reflex/reflex/src/lib.rs:4582:10.0.0.1
+/tmp/repos/reflex/reflex/src/lib.rs:4612:10.0.0.1
+/tmp/repos/reflex/reflex/src/lib.rs:4624:10.0.0.1
+/tmp/repos/reflex/core/tests/connection_id_test.rs:19:10.0.0.1
+/tmp/repos/reflex/core/tests/connection_id_test.rs:19:104.21.32.39
+/tmp/repos/reflex/core/tests/connection_id_test.rs:20:104.21.32.39
+/tmp/repos/reflex/core/tests/connection_id_test.rs:20:10.0.0.1
+/tmp/repos/reflex/core/tests/connection_id_test.rs:26:10.0.0.1
+/tmp/repos/reflex/core/tests/connection_id_test.rs:26:104.21.32.39
+/tmp/repos/reflex/core/tests/connection_id_test.rs:27:10.0.0.1
+/tmp/repos/reflex/core/tests/connection_id_test.rs:27:104.21.32.39
+/tmp/repos/reflex/core/tests/connection_id_test.rs:34:10.0.0.1
+/tmp/repos/reflex/core/tests/connection_id_test.rs:34:104.21.32.39
+/tmp/repos/reflex/core/tests/connection_id_test.rs:42:10.0.0.1
+/tmp/repos/reflex/core/tests/connection_id_test.rs:42:104.21.32.39
+/tmp/repos/reflex/core/tests/connection_id_test.rs:50:10.0.0.1
+/tmp/repos/reflex/core/tests/connection_id_test.rs:50:104.21.32.39
+/tmp/repos/reflex/core/tests/connection_id_test.rs:61:104.21.32.39
+/tmp/repos/reflex/core/tests/connection_id_test.rs:61:10.0.0.1
+/tmp/repos/reflex/core/tests/builder.rs:10:10.0.0.1
+/tmp/repos/reflex/core/tests/builder.rs:11:93.184.216.34
+/tmp/repos/reflex/core/tests/dns_cache.rs:84:93.184.216.34
+/tmp/repos/reflex/core/tests/dns_cache.rs:118:93.184.216.34
+/tmp/repos/reflex/core/tests/dns_cache.rs:138:1.2.3.4
+/tmp/repos/reflex/core/tests/dns_cache.rs:163:1.1.1.1
+/tmp/repos/reflex/core/tests/dns_cache.rs:164:2.2.2.2
+/tmp/repos/reflex/core/tests/dns_cache.rs:165:3.3.3.3
+/tmp/repos/reflex/core/src/remedy.rs:176:128.75.236.12
+/tmp/repos/reflex/core/src/remedy.rs:190:173.194.163.149
+/tmp/repos/reflex/core/src/expiring_set.rs:149:87.245.200.1
+/tmp/repos/reflex/core/src/expiring_set.rs:153:87.245.200.1
+/tmp/repos/reflex/core/src/expiring_set.rs:156:87.245.200.1
+/tmp/repos/reflex/core/src/expiring_set.rs:157:87.245.200.1
+/tmp/repos/reflex/linux/examples/certify.rs:344:0.0.0.0
+/tmp/repos/reflex/linux/examples/certify.rs:349:255.255.255.255
+/tmp/repos/reflex/linux/examples/certify.rs:615:0.0.0.0
+/tmp/repos/reflex/linux/examples/certify.rs:721:0.0.0.0
+/tmp/repos/reflex/linux/tests/ct_events.rs:28:10.77.0.15
+/tmp/repos/reflex/linux/tests/ct_events.rs:28:87.245.220.78
+/tmp/repos/reflex/linux/tests/conntrack_wire.rs:282:0.0.0.0
+/tmp/repos/reflex/linux/tests/conntrack_wire.rs:282:0.0.0.0
+/tmp/repos/reflex/linux/tests/socks_tcp.rs:1:127.0.0.1
+/tmp/repos/reflex/linux/tests/socks_udp.rs:2:127.0.0.1
+/tmp/repos/reflex/linux/tests/socks_udp.rs:14:0.0.0.0
+/tmp/repos/reflex/linux/tests/socks_udp.rs:30:0.0.0.0
+/tmp/repos/reflex/linux/tests/socks_udp.rs:31:0.0.0.0
+/tmp/repos/reflex/linux/tests/socks_udp.rs:53:0.0.0.0
+/tmp/repos/reflex/linux/tests/socks_udp.rs:57:0.0.0.0
+/tmp/repos/reflex/linux/tests/socks_udp.rs:194:91.108.9.68
+/tmp/repos/reflex/linux/tests/socks_udp.rs:196:91.108.9.68
+/tmp/repos/reflex/linux/tests/steer_path.rs:65:192.168.77.1
+/tmp/repos/reflex/linux/src/tun_listen.rs:288:0.0.0.1
+/tmp/repos/reflex/linux/src/tun_listen.rs:657:93.184.216.34
+/tmp/repos/reflex/linux/src/tun_listen.rs:715:10.42.62.99
+/tmp/repos/reflex/linux/src/tun_listen.rs:720:93.184.216.34
+/tmp/repos/reflex/linux/src/tun_listen.rs:736:10.0.0.2
+/tmp/repos/reflex/linux/src/tun_listen.rs:736:10.0.0.1
+/tmp/repos/reflex/linux/src/tun_listen.rs:793:10.0.0.1
+/tmp/repos/reflex/linux/src/conntrack/wire.rs:401:0.0.0.0
+/tmp/repos/reflex/linux/src/conntrack/wire.rs:401:0.0.0.0
+/tmp/repos/reflex/linux/src/socks_udp.rs:20:0.0.0.0
+/tmp/repos/reflex/linux/src/socks_udp.rs:23:0.0.0.0
+/tmp/repos/reflex/linux/src/socks_udp.rs:24:0.0.0.0
+/tmp/repos/reflex/linux/src/socks_udp.rs:68:0.0.0.0
+/tmp/repos/reflex/linux/src/socks_udp.rs:69:0.0.0.0
+/tmp/repos/reflex/linux/src/socks_udp.rs:233:0.0.0.0
+/tmp/repos/reflex/linux/src/socks_udp.rs:279:0.0.0.0
+/tmp/repos/reflex/linux/src/socks_udp.rs:308:0.0.0.0
+/tmp/repos/reflex/linux/src/socks_udp.rs:308:0.0.0.0
+/tmp/repos/reflex/linux/src/socks_udp.rs:315:10.0.0.5
+/tmp/repos/reflex/linux/src/tc/loader.rs:252:91.108.0.0
+
+--- [2] ВСЕ URL (HTTP / HTTPS / WS / SOCKS) ---
+/tmp/repos/reflex/instrument/src/distress.rs:8:https://en
+/tmp/repos/reflex/instrument/src/distress.rs:18:https://habr.com/ru/article
+/tmp/repos/reflex/instrument/src/distress.rs:19:https://habr.com/ru/article
+/tmp/repos/reflex/engine/Cargo.lock:8:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:14:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:20:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:31:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:49:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:64:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:74:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:80:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:91:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:97:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:108:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:114:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:120:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:137:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:149:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:155:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:161:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:167:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:176:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:185:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:191:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:202:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:227:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:233:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:239:https://github.com/ru
+/tmp/repos/reflex/engine/Cargo.lock:250:https://github.com/ru
+/tmp/repos/reflex/LICENSE:4:https://f
+/tmp/repos/reflex/LICENSE:648:https://www.gnu.org/licen
+/tmp/repos/reflex/LICENSE:667:https://www.gnu.org/licen
+/tmp/repos/reflex/LICENSE:674:https://www.gnu.org/licen
+/tmp/repos/reflex/examples/detect-syn-drop/lab/engine/run.sh:31:https://$TARGET/
+/tmp/repos/reflex/examples/detect-syn-drop/lab/engine/run.sh:35:https://$CONTROL/
+/tmp/repos/reflex/examples/detect-silent-drop/lab/engine/run.sh:71:https://$TARGET/
+/tmp/repos/reflex/examples/detect-silent-drop/lab/engine/run.sh:75:https://$CONTROL/
+/tmp/repos/reflex/examples/detect-silent-drop/lab/certify/run.sh:27:https://$CONTROL/
+/tmp/repos/reflex/examples/detect-silent-drop/lab/edges/run.sh:59:https://$1/
+/tmp/repos/reflex/examples/detect-silent-drop/lab/ab/run.sh:15:https://$1/
+/tmp/repos/reflex/examples/detect-silent-drop/lab/ab/run.sh:67:https://$BH_TARGET/
+/tmp/repos/reflex/examples/certify-replays/lab/engine/run.sh:39:https://$TARGET/
+/tmp/repos/reflex/examples/certify-replays/lab/engine/run.sh:40:https://$CONTROL/
+/tmp/repos/reflex/examples/sever-silent-drop/lab/engine/run.sh:30:https://$TARGET/
+/tmp/repos/reflex/examples/sever-silent-drop/lab/engine/run.sh:56:https://$TARGET/
+/tmp/repos/reflex/examples/bring-your-own-detector/lab/engine/run.sh:28:https://$TARGET/
+/tmp/repos/reflex/examples/bring-your-own-detector/lab/engine/run.sh:29:https://$CONTROL/
+/tmp/repos/reflex/Cargo.lock:8:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:14:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:29:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:35:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:44:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:53:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:64:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:70:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:87:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:101:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:107:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:123:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:129:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:135:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:152:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:158:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:168:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:180:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:192:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:198:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:204:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:213:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:222:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:231:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:241:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:253:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:294:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:300:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:310:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:316:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:322:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:337:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:347:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:353:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:364:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:370:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:381:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:387:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:393:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:410:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:421:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:430:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:441:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:447:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:457:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:463:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:473:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:486:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:492:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:498:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:504:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:513:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:519:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:525:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:531:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:542:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:554:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:563:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:575:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:581:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:587:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:593:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:602:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:716:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:730:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:743:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:757:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:767:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:776:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:794:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:803:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:809:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:819:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:825:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:831:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:845:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:855:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:864:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:870:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:876:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:887:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:898:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:907:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:916:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:927:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:938:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:947:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:963:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:974:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:985:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:996:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1007:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1017:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1028:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1042:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1048:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1054:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1060:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1066:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1072:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1085:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1091:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1097:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1106:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1115:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1124:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1140:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1146:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1152:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1158:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1164:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1170:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1176:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1182:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1188:https://github.com/ru
+/tmp/repos/reflex/Cargo.lock:1197:https://github.com/ru
+/tmp/repos/reflex/README.md:3:https://github.com/rcd27/reflex/action
+/tmp/repos/reflex/README.md:3:https://github.com/rcd27/reflex/action
+
+--- [3] ОПЕРАЦИИ ОТПРАВКИ / ПРИЕМА ДАННЫХ И DNS ---
+/tmp/repos/reflex/engine/tests/step.rs:746:    use std::net::{IpAddr, Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/engine/tests/step.rs:748:        src: SocketAddr::new(
+/tmp/repos/reflex/engine/tests/step.rs:749:            IpAddr::V4(Ipv4Addr::from(0x0A00_0000 | n)),
+/tmp/repos/reflex/engine/tests/step.rs:752:        dst: SocketAddr::new(IpAddr::V4(Ipv4Addr::from(0x5DB8_D822)), 443),
+/tmp/repos/reflex/engine/tests/target.rs:95:    use std::net::{IpAddr, Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/engine/tests/target.rs:97:        src: SocketAddr::new(
+/tmp/repos/reflex/engine/tests/target.rs:98:            IpAddr::V4(Ipv4Addr::from(0x0A00_0000 | n)),
+/tmp/repos/reflex/engine/tests/target.rs:101:        dst: SocketAddr::new(IpAddr::V4(Ipv4Addr::from(0x5DB8_D822)), 443),
+/tmp/repos/reflex/engine/tests/counting.rs:98:    use std::net::{IpAddr, Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/engine/tests/counting.rs:100:        src: SocketAddr::new(
+/tmp/repos/reflex/engine/tests/counting.rs:101:            IpAddr::V4(Ipv4Addr::from(0x0A00_0000 | n)),
+/tmp/repos/reflex/engine/tests/counting.rs:104:        dst: SocketAddr::new(IpAddr::V4(Ipv4Addr::from(0x5DB8_D822)), 443),
+/tmp/repos/reflex/engine/tests/lifting.rs:168:    use std::net::{IpAddr, Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/engine/tests/lifting.rs:170:        src: SocketAddr::new(
+/tmp/repos/reflex/engine/tests/lifting.rs:171:            IpAddr::V4(Ipv4Addr::from(0x0A00_0000 | n)),
+/tmp/repos/reflex/engine/tests/lifting.rs:174:        dst: SocketAddr::new(IpAddr::V4(Ipv4Addr::from(0x5DB8_D822)), 443),
+/tmp/repos/reflex/engine/src/parse.rs:3:use std::net::{IpAddr, Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/engine/src/parse.rs:423:        src: SocketAddr::new(IpAddr::V4(Ipv4Addr::from(client)), client_port),
+/tmp/repos/reflex/engine/src/parse.rs:424:        dst: SocketAddr::new(IpAddr::V4(Ipv4Addr::from(server)), server_port),
+/tmp/repos/reflex/engine/src/lib.rs:9:// оплачена двумя унаследованными типами: разбор провода строит `Flow` через `std::net::SocketAddr`
+/tmp/repos/reflex/examples/know-before-the-first-packet/src/main.rs:21:use std::net::Ipv4Addr;
+/tmp/repos/reflex/examples/know-before-the-first-packet/src/main.rs:43:                addrs.into_iter().map(Ipv4Addr::from).for_each(|addr| {
+/tmp/repos/reflex/examples/know-before-the-first-packet/src/main.rs:44:                    match answers.bind(addr.to_string(), name) {
+/tmp/repos/reflex/reflex/tests/recording.rs:8:use std::net::SocketAddr;
+/tmp/repos/reflex/reflex/tests/recording.rs:49:        src: "10.0.0.5:40000".parse::<SocketAddr>().unwrap(),
+/tmp/repos/reflex/reflex/tests/recording.rs:50:        dst: "93.184.216.34:443".parse::<SocketAddr>().unwrap(),
+/tmp/repos/reflex/reflex/tests/telling.rs:335:        priors.bind("93.184.216.34", "www.service.example"),
+/tmp/repos/reflex/reflex/tests/telling.rs:349:    assert_eq!(priors.bind("104.18.32.47", "chatgpt.com"), Some(CONTOUR));
+/tmp/repos/reflex/reflex/tests/telling.rs:351:        priors.bind("104.18.32.47", "service.example"),
+/tmp/repos/reflex/reflex/tests/telling.rs:354:    assert_eq!(priors.bind("104.18.32.47", "chatgpt.com"), Some(STRAIGHT));
+/tmp/repos/reflex/reflex/tests/telling.rs:362:    assert_eq!(priors.bind("93.184.216.34", "example.com"), None);
+/tmp/repos/reflex/reflex/tests/parse_state_cost.rs:71:            src: std::net::SocketAddr::new(
+/tmp/repos/reflex/reflex/tests/parse_state_cost.rs:72:                std::net::IpAddr::V4(std::net::Ipv4Addr::new(10, 0, 0, 1)),
+/tmp/repos/reflex/reflex/tests/parse_state_cost.rs:75:            dst: std::net::SocketAddr::new(
+/tmp/repos/reflex/reflex/tests/parse_state_cost.rs:76:                std::net::IpAddr::V4(std::net::Ipv4Addr::new(93, 184, 216, 34)),
+/tmp/repos/reflex/reflex/tests/target_word.rs:8:use std::net::{IpAddr, Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/reflex/tests/target_word.rs:17:        src: SocketAddr::new(
+/tmp/repos/reflex/reflex/tests/target_word.rs:18:            IpAddr::V4(Ipv4Addr::from(0x0A00_0000 | n)),
+/tmp/repos/reflex/reflex/tests/target_word.rs:21:        dst: SocketAddr::new(IpAddr::V4(Ipv4Addr::from(0x5DB8_D822)), 443),
+/tmp/repos/reflex/reflex/tests/bench_throughput.rs:20:    use std::net::SocketAddr;
+/tmp/repos/reflex/reflex/tests/bench_throughput.rs:48:                .parse::<SocketAddr>()
+/tmp/repos/reflex/reflex/tests/bench_throughput.rs:50:            dst: "93.184.216.34:443".parse::<SocketAddr>().unwrap(),
+/tmp/repos/reflex/reflex/tests/quic.rs:105:        src: "10.0.0.5:40000".parse::<std::net::SocketAddr>().unwrap(),
+/tmp/repos/reflex/reflex/tests/quic.rs:107:            .parse::<std::net::SocketAddr>()
+/tmp/repos/reflex/reflex/tests/quic.rs:323:        src: "10.0.0.5:40000".parse::<std::net::SocketAddr>().unwrap(),
+/tmp/repos/reflex/reflex/tests/quic.rs:325:            .parse::<std::net::SocketAddr>()
+/tmp/repos/reflex/reflex/tests/quic.rs:387:        src: "10.0.0.5:40000".parse::<std::net::SocketAddr>().unwrap(),
+/tmp/repos/reflex/reflex/tests/quic.rs:389:            .parse::<std::net::SocketAddr>()
+/tmp/repos/reflex/reflex/tests/quic.rs:397:        src: "10.0.0.5:40001".parse::<std::net::SocketAddr>().unwrap(),
+/tmp/repos/reflex/reflex/tests/quic.rs:399:            .parse::<std::net::SocketAddr>()
+/tmp/repos/reflex/reflex/tests/quic.rs:455:        src: "10.0.0.5:40000".parse::<std::net::SocketAddr>().unwrap(),
+/tmp/repos/reflex/reflex/tests/quic.rs:457:            .parse::<std::net::SocketAddr>()
+/tmp/repos/reflex/reflex/tests/quic.rs:463:            .parse::<std::net::SocketAddr>()
+/tmp/repos/reflex/reflex/tests/quic.rs:465:        dst: "10.0.0.5:40000".parse::<std::net::SocketAddr>().unwrap(),
+/tmp/repos/reflex/reflex/tests/quic.rs:469:        src: "10.0.0.5:40001".parse::<std::net::SocketAddr>().unwrap(),
+/tmp/repos/reflex/reflex/tests/quic.rs:471:            .parse::<std::net::SocketAddr>()
+/tmp/repos/reflex/reflex/tests/datagrams.rs:9:use std::net::SocketAddr;
+/tmp/repos/reflex/reflex/tests/datagrams.rs:92:        src: SocketAddr::from((PHONE, PHONE_PORT)),
+/tmp/repos/reflex/reflex/tests/datagrams.rs:93:        dst: SocketAddr::from((dst, dst_port)),
+/tmp/repos/reflex/reflex/src/record.rs:228:        self.out.write_all(bytes)?;
+/tmp/repos/reflex/reflex/src/lib.rs:4635:            src: std::net::SocketAddr::new(
+/tmp/repos/reflex/reflex/src/lib.rs:4636:                std::net::IpAddr::V4(std::net::Ipv4Addr::from(0x0A00_0000 | n)),
+/tmp/repos/reflex/reflex/src/lib.rs:4639:            dst: std::net::SocketAddr::new(
+/tmp/repos/reflex/reflex/src/lib.rs:4640:                std::net::IpAddr::V4(std::net::Ipv4Addr::from(0x5DB8_D822)),
+/tmp/repos/reflex/core/tests/types.rs:4:use std::net::{Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/core/tests/types.rs:47:    assert_eq!(pkt.src, Ipv4Addr::new(10, 0, 0, 1));
+/tmp/repos/reflex/core/tests/types.rs:48:    assert_eq!(pkt.dst, Ipv4Addr::new(10, 0, 0, 2));
+/tmp/repos/reflex/core/tests/types.rs:75:    assert_eq!(pkt.src, Ipv4Addr::new(192, 168, 1, 1));
+/tmp/repos/reflex/core/tests/types.rs:76:    assert_eq!(pkt.dst, Ipv4Addr::new(8, 8, 8, 8));
+/tmp/repos/reflex/core/tests/types.rs:98:    let src_ip = Ipv4Addr::new(10, 0, 0, 1);
+/tmp/repos/reflex/core/tests/types.rs:99:    let dst_ip = Ipv4Addr::new(10, 0, 0, 2);
+/tmp/repos/reflex/core/tests/types.rs:103:    assert_eq!(seg.flow.src, SocketAddr::new(src_ip.into(), 8080));
+/tmp/repos/reflex/core/tests/types.rs:104:    assert_eq!(seg.flow.dst, SocketAddr::new(dst_ip.into(), 443));
+/tmp/repos/reflex/core/tests/types.rs:117:    assert!(TcpSegment::parse(&raw, Ipv4Addr::UNSPECIFIED, Ipv4Addr::UNSPECIFIED, 0).is_none());
+/tmp/repos/reflex/core/tests/types.rs:128:        Ipv4Addr::new(1, 2, 3, 4),
+/tmp/repos/reflex/core/tests/types.rs:129:        Ipv4Addr::new(5, 6, 7, 8),
+/tmp/repos/reflex/core/tests/types.rs:142:        src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 1).into(), 8080),
+/tmp/repos/reflex/core/tests/types.rs:143:        dst: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 2).into(), 443),
+/tmp/repos/reflex/core/tests/types.rs:160:        Ipv4Addr::new(8, 8, 8, 8),
+/tmp/repos/reflex/core/tests/types.rs:161:        Ipv4Addr::new(10, 0, 0, 1),
+/tmp/repos/reflex/core/tests/types.rs:176:    assert!(UdpDatagram::parse(&raw, Ipv4Addr::UNSPECIFIED, Ipv4Addr::UNSPECIFIED, 0).is_none());
+/tmp/repos/reflex/core/tests/connection_id_test.rs:1:use std::net::SocketAddr;
+/tmp/repos/reflex/core/tests/connection_id_test.rs:5:fn addr(s: &str) -> SocketAddr {
+/tmp/repos/reflex/core/tests/dns_asked.rs:5:use std::net::Ipv4Addr;
+/tmp/repos/reflex/core/tests/dns_asked.rs:79:                address: Ipv4Addr::new(104, 16, 248, 249),
+/tmp/repos/reflex/core/tests/dns_asked.rs:83:                address: Ipv4Addr::new(104, 16, 249, 249),
+/tmp/repos/reflex/core/tests/colimit.rs:7:use std::net::{IpAddr, Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/core/tests/colimit.rs:16:        src: SocketAddr::new(
+/tmp/repos/reflex/core/tests/colimit.rs:17:            IpAddr::V4(Ipv4Addr::from(0x0A00_0000 | n)),
+/tmp/repos/reflex/core/tests/colimit.rs:20:        dst: SocketAddr::new(IpAddr::V4(Ipv4Addr::from(0x5DB8_D822)), 443),
+/tmp/repos/reflex/core/tests/flow_table.rs:8:use std::net::{Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/core/tests/flow_table.rs:57:            src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 1).into(), src_port),
+/tmp/repos/reflex/core/tests/flow_table.rs:58:            dst: SocketAddr::new(Ipv4Addr::new(93, 184, 216, 34).into(), dst_port),
+/tmp/repos/reflex/core/tests/flow_table.rs:110:            src: SocketAddr::new(Ipv4Addr::new(93, 184, 216, 34).into(), 443),
+/tmp/repos/reflex/core/tests/flow_table.rs:111:            dst: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 1).into(), 12345),
+/tmp/repos/reflex/core/tests/flow_table.rs:233:            src: SocketAddr::new(Ipv4Addr::new(93, 184, 216, 34).into(), 443),
+/tmp/repos/reflex/core/tests/flow_table.rs:234:            dst: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 1).into(), 12345),
+/tmp/repos/reflex/core/tests/builder.rs:5:use std::net::{Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/core/tests/builder.rs:10:        src: "10.0.0.1:12345".parse::<SocketAddr>().unwrap(),
+/tmp/repos/reflex/core/tests/builder.rs:11:        dst: "93.184.216.34:443".parse::<SocketAddr>().unwrap(),
+/tmp/repos/reflex/core/tests/builder.rs:42:        src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 1).into(), 443),
+/tmp/repos/reflex/core/tests/builder.rs:43:        dst: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 2).into(), 8080),
+/tmp/repos/reflex/core/tests/builder.rs:60:    assert_eq!(ip.src, Ipv4Addr::new(10, 0, 0, 1));
+/tmp/repos/reflex/core/tests/builder.rs:61:    assert_eq!(ip.dst, Ipv4Addr::new(10, 0, 0, 2));
+/tmp/repos/reflex/core/tests/builder.rs:76:        src: SocketAddr::new(Ipv4Addr::new(1, 2, 3, 4).into(), 80),
+/tmp/repos/reflex/core/tests/builder.rs:77:        dst: SocketAddr::new(Ipv4Addr::new(5, 6, 7, 8).into(), 12345),
+/tmp/repos/reflex/core/tests/builder.rs:103:        src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 1).into(), 443),
+/tmp/repos/reflex/core/tests/builder.rs:104:        dst: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 2).into(), 8080),
+/tmp/repos/reflex/core/tests/builder.rs:127:        src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 1).into(), 443),
+/tmp/repos/reflex/core/tests/builder.rs:128:        dst: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 2).into(), 8080),
+/tmp/repos/reflex/core/tests/builder.rs:155:        src: SocketAddr::new(Ipv4Addr::new(192, 168, 1, 10).into(), 443),
+/tmp/repos/reflex/core/tests/builder.rs:156:        dst: SocketAddr::new(Ipv4Addr::new(93, 184, 216, 34).into(), 80),
+/tmp/repos/reflex/core/tests/builder.rs:194:        src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 1).into(), 443),
+/tmp/repos/reflex/core/tests/builder.rs:195:        dst: SocketAddr::new(Ipv4Addr::new(93, 184, 216, 34).into(), 80),
+/tmp/repos/reflex/core/tests/builder.rs:243:        src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 1).into(), 53),
+/tmp/repos/reflex/core/tests/builder.rs:244:        dst: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 2).into(), 1234),
+/tmp/repos/reflex/core/tests/builder.rs:265:        src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 1).into(), 53),
+/tmp/repos/reflex/core/tests/builder.rs:266:        dst: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 2).into(), 1234),
+/tmp/repos/reflex/core/tests/socks_udp.rs:2:use std::net::{Ipv4Addr, Ipv6Addr, SocketAddr, SocketAddrV4, SocketAddrV6};
+/tmp/repos/reflex/core/tests/socks_udp.rs:4:fn target() -> SocketAddrV4 {
+/tmp/repos/reflex/core/tests/socks_udp.rs:5:    SocketAddrV4::new(Ipv4Addr::new(91, 108, 9, 68), 1400)
+/tmp/repos/reflex/core/tests/socks_udp.rs:15:            assert_eq!(from, SocketAddr::V4(target()));
+/tmp/repos/reflex/core/tests/socks_udp.rs:26:    let addr = Ipv6Addr::new(0x2001, 0xdb8, 0, 0, 0, 0, 0, 1);
+/tmp/repos/reflex/core/tests/socks_udp.rs:35:            assert_eq!(from, SocketAddr::V6(SocketAddrV6::new(addr, 443, 0, 0)));
+/tmp/repos/reflex/core/tests/local.rs:10:use std::net::{Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/core/tests/local.rs:133:        src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 2).into(), SRC_PORT),
+/tmp/repos/reflex/core/tests/local.rs:134:        dst: SocketAddr::new(Ipv4Addr::new(93, 184, 216, 34).into(), DST_PORT),
+/tmp/repos/reflex/core/tests/backend.rs:25:use std::net::{IpAddr, Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/core/tests/backend.rs:150:        src: SocketAddr::new(IpAddr::V4(Ipv4Addr::new(10, 0, 0, 1)), 51_000),
+/tmp/repos/reflex/core/tests/backend.rs:151:        dst: SocketAddr::new(IpAddr::V4(Ipv4Addr::new(10, 0, 0, 2)), 443),
+/tmp/repos/reflex/core/tests/dns_cache.rs:3:use std::net::Ipv4Addr;
+/tmp/repos/reflex/core/tests/dns_cache.rs:12:fn build_dns_response(domain: &str, ip: Ipv4Addr, ttl: u32) -> Vec<u8> {
+/tmp/repos/reflex/core/tests/dns_cache.rs:67:fn extract_a_records(msg: &DnsMessage) -> Vec<(Ipv4Addr, u32)> {
+/tmp/repos/reflex/core/tests/dns_cache.rs:72:            let ip = Ipv4Addr::new(a.rdata[0], a.rdata[1], a.rdata[2], a.rdata[3]);
+/tmp/repos/reflex/core/tests/dns_cache.rs:84:    let ip: Ipv4Addr = "93.184.216.34".parse().unwrap();
+/tmp/repos/reflex/core/tests/dns_cache.rs:118:    let ip: Ipv4Addr = "93.184.216.34".parse().unwrap();
+/tmp/repos/reflex/core/tests/dns_cache.rs:138:    let ip: Ipv4Addr = "1.2.3.4".parse().unwrap();
+/tmp/repos/reflex/core/tests/dns_cache.rs:163:    let ip1: Ipv4Addr = "1.1.1.1".parse().unwrap();
+/tmp/repos/reflex/core/tests/dns_cache.rs:164:    let ip2: Ipv4Addr = "2.2.2.2".parse().unwrap();
+/tmp/repos/reflex/core/tests/dns_cache.rs:165:    let ip3: Ipv4Addr = "3.3.3.3".parse().unwrap();
+/tmp/repos/reflex/core/src/dns/cache.rs:19:use std::net::Ipv4Addr;
+/tmp/repos/reflex/core/src/dns/cache.rs:29:    entries: HashMap<Ipv4Addr, Entry>,
+/tmp/repos/reflex/core/src/dns/cache.rs:48:    pub fn insert(&mut self, domain: &str, ips: &[Ipv4Addr], ttl: Duration, now: Instant) {
+/tmp/repos/reflex/core/src/dns/cache.rs:67:    pub fn lookup(&self, ip: Ipv4Addr, now: Instant) -> Option<&str> {
+/tmp/repos/reflex/core/src/dns/mod.rs:198:    pub address: std::net::Ipv4Addr,
+/tmp/repos/reflex/core/src/dns/mod.rs:219:                        address: std::net::Ipv4Addr::from(octets),
+/tmp/repos/reflex/core/src/flow_table.rs:319:    use std::net::{Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/core/src/flow_table.rs:363:                src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 2).into(), port),
+/tmp/repos/reflex/core/src/flow_table.rs:364:                dst: SocketAddr::new(Ipv4Addr::new(1, 2, 3, 4).into(), 443),
+/tmp/repos/reflex/core/src/flow_table.rs:406:                src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 2).into(), 55555),
+/tmp/repos/reflex/core/src/flow_table.rs:407:                dst: SocketAddr::new(Ipv4Addr::new(1, 2, 3, 4).into(), 443),
+/tmp/repos/reflex/core/src/socks_udp.rs:24://! цель [`SocketAddrV4`] в [`encapsulated`], и своим же видом адреса отвечает нам только тот, кого
+/tmp/repos/reflex/core/src/socks_udp.rs:28:use std::net::{Ipv4Addr, Ipv6Addr, SocketAddr, SocketAddrV4, SocketAddrV6};
+/tmp/repos/reflex/core/src/socks_udp.rs:34:pub fn encapsulated(target: SocketAddrV4, payload: &[u8]) -> Vec<u8> {
+/tmp/repos/reflex/core/src/socks_udp.rs:45:/// Три формы вместо `Option<(SocketAddr, &[u8])>` — см. докблок модуля: `Fragmented` и
+/tmp/repos/reflex/core/src/socks_udp.rs:52:    Datagram { from: SocketAddr, payload: &'a [u8] },
+/tmp/repos/reflex/core/src/socks_udp.rs:90:        from: SocketAddr::V4(SocketAddrV4::new(Ipv4Addr::from(octets), port)),
+/tmp/repos/reflex/core/src/socks_udp.rs:101:        from: SocketAddr::V6(SocketAddrV6::new(Ipv6Addr::from(octets), port, 0, 0)),
+/tmp/repos/reflex/core/src/parse/from_ip.rs:2:use std::net::{Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/core/src/parse/from_ip.rs:22:    let src_ip = Ipv4Addr::new(ip_data[12], ip_data[13], ip_data[14], ip_data[15]);
+/tmp/repos/reflex/core/src/parse/from_ip.rs:23:    let dst_ip = Ipv4Addr::new(ip_data[16], ip_data[17], ip_data[18], ip_data[19]);
+/tmp/repos/reflex/core/src/parse/from_ip.rs:46:            src: SocketAddr::new(src_ip.into(), src_port),
+/tmp/repos/reflex/core/src/parse/from_ip.rs:47:            dst: SocketAddr::new(dst_ip.into(), dst_port),
+/tmp/repos/reflex/core/src/types/udp.rs:3:use std::net::{Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/core/src/types/udp.rs:15:    pub fn parse(data: &[u8], src_ip: Ipv4Addr, dst_ip: Ipv4Addr, ttl: u8) -> Option<Self> {
+/tmp/repos/reflex/core/src/types/udp.rs:27:            src: SocketAddr::new(src_ip.into(), src_port),
+/tmp/repos/reflex/core/src/types/udp.rs:28:            dst: SocketAddr::new(dst_ip.into(), dst_port),
+/tmp/repos/reflex/core/src/types/ipv4.rs:2:use std::net::Ipv4Addr;
+/tmp/repos/reflex/core/src/types/ipv4.rs:6:    pub src: Ipv4Addr,
+/tmp/repos/reflex/core/src/types/ipv4.rs:7:    pub dst: Ipv4Addr,
+/tmp/repos/reflex/core/src/types/ipv4.rs:41:        let src = Ipv4Addr::new(data[12], data[13], data[14], data[15]);
+/tmp/repos/reflex/core/src/types/ipv4.rs:42:        let dst = Ipv4Addr::new(data[16], data[17], data[18], data[19]);
+/tmp/repos/reflex/core/src/types/connection_id.rs:1:use std::net::SocketAddr;
+/tmp/repos/reflex/core/src/types/connection_id.rs:8:/// Canonical ordering: a <= b (by SocketAddr Ord).
+/tmp/repos/reflex/core/src/types/connection_id.rs:12:    a: SocketAddr,
+/tmp/repos/reflex/core/src/types/connection_id.rs:13:    b: SocketAddr,
+/tmp/repos/reflex/core/src/types/connection_id.rs:18:    pub fn new(x: SocketAddr, y: SocketAddr, protocol: Protocol) -> Self {
+/tmp/repos/reflex/core/src/types/connection_id.rs:23:    pub fn endpoints(&self) -> (SocketAddr, SocketAddr) {
+/tmp/repos/reflex/core/src/types/tcp.rs:5:use std::net::{Ipv4Addr, SocketAddr};
+/tmp/repos/reflex/core/src/types/tcp.rs:22:    pub fn parse(data: &[u8], src_ip: Ipv4Addr, dst_ip: Ipv4Addr, ttl: u8) -> Option<Self> {
+/tmp/repos/reflex/core/src/types/tcp.rs:49:            src: SocketAddr::new(src_ip.into(), src_port),
+/tmp/repos/reflex/core/src/types/tcp.rs:50:            dst: SocketAddr::new(dst_ip.into(), dst_port),
+/tmp/repos/reflex/core/src/types/flow.rs:2:use std::net::SocketAddr;
+/tmp/repos/reflex/core/src/types/flow.rs:10:    pub src: SocketAddr,
+/tmp/repos/reflex/core/src/types/flow.rs:11:    pub dst: SocketAddr,
+/tmp/repos/reflex/core/src/builder/udp.rs:3:use std::net::Ipv4Addr;
+/tmp/repos/reflex/core/src/builder/udp.rs:7:    src_ip: Ipv4Addr,
+/tmp/repos/reflex/core/src/builder/udp.rs:8:    dst_ip: Ipv4Addr,
+/tmp/repos/reflex/core/src/builder/udp.rs:106:    src_ip: Option<Ipv4Addr>,
+/tmp/repos/reflex/core/src/builder/udp.rs:107:    dst_ip: Option<Ipv4Addr>,
+/tmp/repos/reflex/core/src/builder/udp.rs:185:    use std::net::SocketAddr;
+/tmp/repos/reflex/core/src/builder/udp.rs:189:            src: SocketAddr::new(Ipv4Addr::new(10, 0, 0, 2).into(), 55555),
+/tmp/repos/reflex/core/src/builder/udp.rs:190:            dst: SocketAddr::new(Ipv4Addr::new(1, 2, 3, 4).into(), 443),
+/tmp/repos/reflex/core/src/builder/tcp.rs:3:use std::net::Ipv4Addr;
+/tmp/repos/reflex/core/src/builder/tcp.rs:7:    src_ip: Ipv4Addr,
+/tmp/repos/reflex/core/src/builder/tcp.rs:8:    dst_ip: Ipv4Addr,
+/tmp/repos/reflex/core/src/builder/tcp.rs:137:    src_ip: Option<Ipv4Addr>,
+/tmp/repos/reflex/core/src/builder/tcp.rs:138:    dst_ip: Option<Ipv4Addr>,
+/tmp/repos/reflex/linux/examples/certify.rs:349:        .send_to(b"certify-beacon", "255.255.255.255:9")
+/tmp/repos/reflex/linux/examples/certify.rs:617:        .send_to(nonce, target)
+/tmp/repos/reflex/linux/examples/certify.rs:715:    let to: std::net::SocketAddr = target
+/tmp/repos/reflex/linux/examples/certify.rs:723:        .connect(to)
+/tmp/repos/reflex/linux/examples/ct-events.rs:4:use std::net::Ipv4Addr;
+/tmp/repos/reflex/linux/examples/ct-events.rs:27:                Ipv4Addr::from(event.entry.orig.src),
+/tmp/repos/reflex/linux/examples/ct-events.rs:29:                Ipv4Addr::from(event.entry.orig.dst),
+/tmp/repos/reflex/linux/tests/socks_tcp.rs:4:use std::net::{Ipv4Addr, SocketAddr, SocketAddrV4};
+/tmp/repos/reflex/linux/tests/socks_tcp.rs:11:async fn listener() -> (TcpListener, SocketAddrV4) {
+/tmp/repos/reflex/linux/tests/socks_tcp.rs:12:    let listener = TcpListener::bind((Ipv4Addr::LOCALHOST, 0))
+/tmp/repos/reflex/linux/tests/socks_tcp.rs:15:    let SocketAddr::V4(addr) = listener.local_addr().expect("addr") else {
+/tmp/repos/reflex/linux/tests/socks_tcp.rs:32:    stream.write_all(&[0x05, 0x00]).await.expect("method");
+/tmp/repos/reflex/linux/tests/socks_tcp.rs:36:        .write_all(&[0x05, rep, 0x00, 0x01, 10, 0, 0, 1, 0x30, 0x39])
+/tmp/repos/reflex/linux/tests/socks_tcp.rs:43:            stream.write_all(&echo).await.expect("echo");
+/tmp/repos/reflex/linux/tests/socks_tcp.rs:53:    let target = SocketAddrV4::new(Ipv4Addr::new(149, 154, 171, 255), 443);
+/tmp/repos/reflex/linux/tests/socks_tcp.rs:59:    stream.write_all(b"hello").await.expect("write");
+/tmp/repos/reflex/linux/tests/socks_tcp.rs:76:    let target = SocketAddrV4::new(Ipv4Addr::new(149, 154, 175, 211), 443);
+/tmp/repos/reflex/linux/tests/socks_udp.rs:6:use std::net::{Ipv4Addr, SocketAddr, SocketAddrV4};
+/tmp/repos/reflex/linux/tests/socks_udp.rs:16:async fn fake_server() -> (SocketAddrV4, UdpSocket, TcpListener) {
+/tmp/repos/reflex/linux/tests/socks_udp.rs:17:    let control = TcpListener::bind((Ipv4Addr::LOCALHOST, 0))
+/tmp/repos/reflex/linux/tests/socks_udp.rs:21:        SocketAddr::V4(v4) => v4,
+/tmp/repos/reflex/linux/tests/socks_udp.rs:22:        SocketAddr::V6(_) => panic!("тест поднимает control только на IPv4"),
+/tmp/repos/reflex/linux/tests/socks_udp.rs:24:    let relay = UdpSocket::bind((Ipv4Addr::LOCALHOST, 0))
+/tmp/repos/reflex/linux/tests/socks_udp.rs:41:        .write_all(&[0x05, 0x00])
+/tmp/repos/reflex/linux/tests/socks_udp.rs:57:    reply.extend_from_slice(&Ipv4Addr::UNSPECIFIED.octets()); // BND.ADDR = 0.0.0.0 — закон xray
+/tmp/repos/reflex/linux/tests/socks_udp.rs:59:    control.write_all(&reply).await.expect("associate reply");
+/tmp/repos/reflex/linux/tests/socks_udp.rs:79:    let target = SocketAddrV4::new(Ipv4Addr::new(91, 108, 9, 68), 1400);
+/tmp/repos/reflex/linux/tests/socks_udp.rs:90:    let (n, from_client) = tokio::time::timeout(Duration::from_secs(2), relay.recv_from(&mut buf))
+/tmp/repos/reflex/linux/tests/socks_udp.rs:121:        .send_to(&echo, from_client)
+/tmp/repos/reflex/linux/tests/socks_udp.rs:131:        SocketAddr::V4(target),
+/tmp/repos/reflex/linux/tests/socks_udp.rs:198:    let proxy = SocketAddrV4::new(Ipv4Addr::LOCALHOST, 10808);
+/tmp/repos/reflex/linux/tests/socks_udp.rs:204:    let target = SocketAddrV4::new(Ipv4Addr::new(91, 108, 9, 68), 1400);
+/tmp/repos/reflex/linux/tests/socks_udp.rs:216:        SocketAddr::V4(target),
+/tmp/repos/reflex/linux/src/tun_listen.rs:13://! вместо `socket.connect`. Прозрачный listen на ЛЮБОЙ dst: `set_any_ip(true)` + placeholder-адрес,
+/tmp/repos/reflex/linux/src/tun_listen.rs:32:use std::net::{Ipv4Addr, SocketAddrV4};
+/tmp/repos/reflex/linux/src/tun_listen.rs:266:    pub src: SocketAddrV4,
+/tmp/repos/reflex/linux/src/tun_listen.rs:268:    pub dst: SocketAddrV4,
+/tmp/repos/reflex/linux/src/tun_listen.rs:280:    // SocketAddrV4 (не SocketAddr): `From<SocketAddrV4> for IpListenEndpoint` доступен при одном
+/tmp/repos/reflex/linux/src/tun_listen.rs:281:    // proto-ipv4(SocketAddr-конверсия smoltcp требует ещё proto-ipv6 — не тянем, несущая IPv4-only).
+/tmp/repos/reflex/linux/src/tun_listen.rs:283:        src: SocketAddrV4::new(ip.src_addr(), tcp.src_port()),
+/tmp/repos/reflex/linux/src/tun_listen.rs:284:        dst: SocketAddrV4::new(ip.dst_addr(), tcp.dst_port()),
+/tmp/repos/reflex/linux/src/tun_listen.rs:300:        .add_default_ipv4_route(Ipv4Addr::new(0, 0, 0, 1));
+/tmp/repos/reflex/linux/src/tun_listen.rs:613:            IpProtocol, Ipv4Address, Ipv4Packet, Ipv4Repr, TcpControl, TcpPacket, TcpRepr,
+/tmp/repos/reflex/linux/src/tun_listen.rs:631:            let src = Ipv4Address::new(10, 0, 0, 9);
+/tmp/repos/reflex/linux/src/tun_listen.rs:632:            let dst = Ipv4Address::new(93, 184, 216, 34);
+/tmp/repos/reflex/linux/src/tun_listen.rs:675:            IpProtocol, Ipv4Address, Ipv4Packet, Ipv4Repr, TcpControl, TcpPacket, TcpRepr,
+/tmp/repos/reflex/linux/src/tun_listen.rs:692:        let src = Ipv4Address::new(10, 42, 62, 99);
+/tmp/repos/reflex/linux/src/tun_listen.rs:693:        let dst = Ipv4Address::new(93, 184, 216, 34);
+/tmp/repos/reflex/linux/src/tun_listen.rs:715:            "10.42.62.99:51000".parse::<SocketAddrV4>().unwrap(),
+/tmp/repos/reflex/linux/src/tun_listen.rs:720:            "93.184.216.34:443".parse::<SocketAddrV4>().unwrap(),
+/tmp/repos/reflex/linux/src/tun_listen.rs:737:        let (egress, wire) = EgressStack::spawn(Ipv4Addr::new(10, 0, 0, 2));
+/tmp/repos/reflex/linux/src/tun_listen.rs:763:            stream.write_all(b"PONG").await.expect("слушатель ответил");
+/tmp/repos/reflex/linux/src/tun_listen.rs:771:        let dst = std::net::SocketAddrV4::new(Ipv4Addr::new(10, 0, 0, 1), 80);
+/tmp/repos/reflex/linux/src/tun_listen.rs:772:        let mut stream = tokio::time::timeout(Duration::from_secs(5), egress.connect(dst, 40000))
+/tmp/repos/reflex/linux/src/tun_listen.rs:777:            .write_all(b"PING")
+/tmp/repos/reflex/linux/src/tun_listen.rs:811:            IpProtocol, Ipv4Address, Ipv4Packet, Ipv4Repr, TcpControl, TcpPacket, TcpRepr,
+/tmp/repos/reflex/linux/src/tun_listen.rs:829:            let src = Ipv4Address::new(10, 0, 0, 9);
+/tmp/repos/reflex/linux/src/tun_listen.rs:830:            let dst = Ipv4Address::new(93, 184, 216, 34);
+/tmp/repos/reflex/linux/src/tun_egress.rs:19:use std::net::{Ipv4Addr, SocketAddrV4};
+/tmp/repos/reflex/linux/src/tun_egress.rs:168:    local_ip: Ipv4Addr,
+/tmp/repos/reflex/linux/src/tun_egress.rs:175:    pub fn spawn(local_ip: Ipv4Addr) -> (Self, EgressWire) {
+/tmp/repos/reflex/linux/src/tun_egress.rs:205:    pub async fn connect(&self, dst: SocketAddrV4, src_port: u16) -> io::Result<EgressStream> {
+/tmp/repos/reflex/linux/src/tun_egress.rs:234:    pub fn local_ip(&self) -> Ipv4Addr {
+/tmp/repos/reflex/linux/src/tun_egress.rs:341:    local_ip: Ipv4Addr,
+/tmp/repos/reflex/linux/src/tun_egress.rs:391:fn build_iface(local_ip: Ipv4Addr, device: &mut ChannelDevice) -> Interface {
+/tmp/repos/reflex/linux/src/tun_egress.rs:414:    match socket.connect(iface.context(), req.remote, req.local_port) {
+/tmp/repos/reflex/linux/src/tun_egress.rs:556:    pub fn bind(dev: &str, local_ip: Ipv4Addr) -> io::Result<Self> {
+/tmp/repos/reflex/linux/src/tun_egress.rs:593:    pub async fn connect(&self, dst: SocketAddrV4, src_port: u16) -> io::Result<EgressStream> {
+/tmp/repos/reflex/linux/src/tun_egress.rs:594:        self.stack.connect(dst, src_port).await
+/tmp/repos/reflex/linux/src/tun_egress.rs:597:    pub fn local_ip(&self) -> Ipv4Addr {
+/tmp/repos/reflex/linux/src/nfqueue/backend.rs:94:            .bind(queue_num)
+/tmp/repos/reflex/linux/src/conntrack/dump.rs:170:            src: u32::from(std::net::Ipv4Addr::new(10, 77, 0, 15)),
+/tmp/repos/reflex/linux/src/conntrack/dump.rs:171:            dst: u32::from(std::net::Ipv4Addr::new(87, 245, 220, 78)),
+/tmp/repos/reflex/linux/src/socks_tcp.rs:13:use std::net::{SocketAddr, SocketAddrV4};
+/tmp/repos/reflex/linux/src/socks_tcp.rs:26:pub async fn connected(proxy: SocketAddrV4, target: SocketAddrV4) -> Result<TcpStream, String> {
+/tmp/repos/reflex/linux/src/socks_tcp.rs:27:    let mut stream = TcpStream::connect(SocketAddr::V4(proxy))
+/tmp/repos/reflex/linux/src/socks_tcp.rs:31:        .write_all(&greeting())
+/tmp/repos/reflex/linux/src/socks_tcp.rs:41:        .write_all(&connect_request(target))
+/tmp/repos/reflex/linux/src/socks_tcp.rs:49:fn connect_request(target: SocketAddrV4) -> Vec<u8> {
+/tmp/repos/reflex/linux/src/socks_tcp.rs:60:    use std::net::Ipv4Addr;
+/tmp/repos/reflex/linux/src/socks_tcp.rs:65:            connect_request(SocketAddrV4::new(Ipv4Addr::new(149, 154, 171, 255), 443)),
+/tmp/repos/reflex/linux/src/socks_udp.rs:35:use std::net::{Ipv4Addr, SocketAddr, SocketAddrV4};
+/tmp/repos/reflex/linux/src/socks_udp.rs:58:    relay: SocketAddrV4,
+/tmp/repos/reflex/linux/src/socks_udp.rs:72:    pub async fn opened(proxy: SocketAddrV4) -> Result<Association, String> {
+/tmp/repos/reflex/linux/src/socks_udp.rs:73:        let mut control = TcpStream::connect(SocketAddr::V4(proxy))
+/tmp/repos/reflex/linux/src/socks_udp.rs:78:            .write_all(&greeting())
+/tmp/repos/reflex/linux/src/socks_udp.rs:89:            .write_all(&associate_request())
+/tmp/repos/reflex/linux/src/socks_udp.rs:94:        let socket = UdpSocket::bind((Ipv4Addr::UNSPECIFIED, 0))
+/tmp/repos/reflex/linux/src/socks_udp.rs:98:            .connect(relay)
+/tmp/repos/reflex/linux/src/socks_udp.rs:116:    pub async fn sent(&self, target: SocketAddrV4, payload: &[u8]) -> Result<(), String> {
+/tmp/repos/reflex/linux/src/socks_udp.rs:140:    pub async fn received(&self) -> Result<(SocketAddr, Vec<u8>), String> {
+/tmp/repos/reflex/linux/src/socks_udp.rs:164:    fn read_ready(&self) -> Result<Option<(SocketAddr, Vec<u8>)>, String> {
+/tmp/repos/reflex/linux/src/socks_udp.rs:238:        .chain(Ipv4Addr::UNSPECIFIED.octets())
+/tmp/repos/reflex/linux/src/socks_udp.rs:249:    proxy: Ipv4Addr,
+/tmp/repos/reflex/linux/src/socks_udp.rs:251:) -> Result<SocketAddrV4, String> {
+/tmp/repos/reflex/linux/src/socks_udp.rs:280:fn granted_relay(body: [u8; 6], proxy: Ipv4Addr) -> SocketAddrV4 {
+/tmp/repos/reflex/linux/src/socks_udp.rs:281:    let addr = Ipv4Addr::new(body[0], body[1], body[2], body[3]);
+/tmp/repos/reflex/linux/src/socks_udp.rs:283:    let resolved = match addr == Ipv4Addr::UNSPECIFIED {
+/tmp/repos/reflex/linux/src/socks_udp.rs:287:    SocketAddrV4::new(resolved, port)
+/tmp/repos/reflex/linux/src/socks_udp.rs:299:        let proxy = Ipv4Addr::new(127, 0, 0, 1);
+/tmp/repos/reflex/linux/src/socks_udp.rs:307:            SocketAddrV4::new(proxy, 1080),
+/tmp/repos/reflex/linux/src/socks_udp.rs:314:        let proxy = Ipv4Addr::new(127, 0, 0, 1);
+/tmp/repos/reflex/linux/src/socks_udp.rs:318:            SocketAddrV4::new(Ipv4Addr::new(10, 0, 0, 5), 1080)
+/tmp/repos/reflex/linux/src/rawsend.rs:2:use std::net::Ipv4Addr;
+/tmp/repos/reflex/linux/src/rawsend.rs:79:        let dst_ip = Ipv4Addr::new(ip_packet[16], ip_packet[17], ip_packet[18], ip_packet[19]);
+/tmp/repos/reflex/linux/src/route/wire.rs:5:use std::net::Ipv4Addr;
+/tmp/repos/reflex/linux/src/route/wire.rs:57:pub(crate) fn neighbour_request(index: u32, hop: Ipv4Addr, mac: Mac, seq: u32) -> Vec<u8> {
+/tmp/repos/reflex/linux/src/route/wire.rs:71:pub(crate) fn neighbour_withdrawal(index: u32, hop: Ipv4Addr, seq: u32) -> Vec<u8> {
+/tmp/repos/reflex/linux/src/route/wire.rs:117:    dst: Ipv4Addr,
+/tmp/repos/reflex/linux/src/route/wire.rs:174:pub(crate) fn locals_of(reply: &[u8]) -> Portion<Ipv4Addr> {
+/tmp/repos/reflex/linux/src/route/wire.rs:180:fn address_of(body: &[u8]) -> Option<Ipv4Addr> {
+/tmp/repos/reflex/linux/src/route/wire.rs:190:        .map(Ipv4Addr::from)
+/tmp/repos/reflex/linux/src/route/wire.rs:247:            Ipv4Addr::new(198, 51, 100, 1),
+/tmp/repos/reflex/linux/src/route/wire.rs:272:            Ipv4Addr::new(169, 254, 34, 9),
+/tmp/repos/reflex/linux/src/route/wire.rs:294:        let withdrawn = neighbour_withdrawal(7, Ipv4Addr::new(169, 254, 34, 9), 4);
+/tmp/repos/reflex/linux/src/route/wire.rs:340:                Ipv4Addr::new(127, 0, 0, 1),
+/tmp/repos/reflex/linux/src/route/wire.rs:341:                Ipv4Addr::new(192, 168, 77, 1)
+/tmp/repos/reflex/linux/src/route/wire.rs:351:            Some(Ipv4Addr::new(10, 0, 0, 1)),
+/tmp/repos/reflex/linux/src/route/socket.rs:4:use std::net::Ipv4Addr;
+/tmp/repos/reflex/linux/src/route/socket.rs:38:        dst: Ipv4Addr,
+/tmp/repos/reflex/linux/src/route/socket.rs:55:    pub(crate) fn locals(&self) -> Result<Vec<Ipv4Addr>, i32> {
+/tmp/repos/reflex/linux/src/route/socket.rs:60:    fn drain(&self, so_far: Vec<Ipv4Addr>) -> Result<Vec<Ipv4Addr>, i32> {
+/tmp/repos/reflex/linux/src/route/mod.rs:31:use std::net::Ipv4Addr;
+/tmp/repos/reflex/linux/src/route/mod.rs:37:pub const PROBE: Ipv4Addr = Ipv4Addr::new(198, 51, 100, 1);
+/tmp/repos/reflex/linux/src/route/mod.rs:73:        local: Ipv4Addr,
+/tmp/repos/reflex/linux/src/route/mod.rs:117:    let ask = |dst: Ipv4Addr, l4: Protocol| router.route(dst, mark, l4, PORT);
+/tmp/repos/reflex/linux/src/route/mod.rs:139:    kept: &[(Ipv4Addr, Protocol, Went)],
+/tmp/repos/reflex/linux/src/route/mod.rs:157:    const HOME: Ipv4Addr = Ipv4Addr::new(192, 168, 77, 1);
+/tmp/repos/reflex/linux/src/route/mod.rs:163:    fn home(went: Went) -> Vec<(Ipv4Addr, Protocol, Went)> {
+/tmp/repos/reflex/linux/src/route/neighbour.rs:12:use std::net::Ipv4Addr;
+/tmp/repos/reflex/linux/src/route/neighbour.rs:58:pub fn settle(device: &str, hop: Ipv4Addr, mac: Mac) -> Result<(), Unsettled> {
+/tmp/repos/reflex/linux/src/route/neighbour.rs:63:pub fn unsettle(device: &str, hop: Ipv4Addr) -> Result<(), Unsettled> {
+/tmp/repos/reflex/linux/src/tc/loader.rs:201:    pub fn add_steer_target(&mut self, dst: std::net::Ipv4Addr) -> Result<(), String> {
+/tmp/repos/reflex/linux/src/tc/loader.rs:218:    pub fn has_steer_target(&self, dst: std::net::Ipv4Addr) -> Result<bool, String> {
+/tmp/repos/reflex/linux/src/tc/loader.rs:236:    pub fn remove_steer_target(&mut self, dst: std::net::Ipv4Addr) -> Result<(), String> {
+/tmp/repos/reflex/linux/src/tc/loader.rs:256:        net: std::net::Ipv4Addr,
+/tmp/repos/reflex/linux/src/tc/loader.rs:278:        net: std::net::Ipv4Addr,
+/tmp/repos/reflex/linux/src/tc/loader.rs:325:        net: std::net::Ipv4Addr,
+/tmp/repos/reflex/linux/src/tc/loader.rs:343:    pub fn add_steer_exclude(&mut self, dst: std::net::Ipv4Addr) -> Result<(), String> {
+
+--- [4] ПОДОЗРИТЕЛЬНАЯ ОБФУСКАЦИЯ (длинный Base64 или байтовые массивы) ---
+/tmp/repos/reflex/engine/Cargo.lock:9:checksum = "b588b76d00fde79687d7646a9b5bdf3cc0f655e0bbd080335a95d7e96f3587da"
+/tmp/repos/reflex/engine/Cargo.lock:15:checksum = "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
+/tmp/repos/reflex/engine/Cargo.lock:21:checksum = "65c35e4b699c7e15ccbe7ee35c005e4fc0a278d22238a2857e6ce2dadeda1b06"
+/tmp/repos/reflex/engine/Cargo.lock:32:checksum = "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566"
+/tmp/repos/reflex/engine/Cargo.lock:50:checksum = "9a31d2a3fbaaeb2af2368bbdd904aa8e812d3c04a1ee10d3171f52d556e5d0a3"
+/tmp/repos/reflex/engine/Cargo.lock:65:checksum = "b1f9e3d69d39e4862ffed03ed071a76f9a13ba1d9109d355b0f0aa6b15e393c4"
+/tmp/repos/reflex/engine/Cargo.lock:75:checksum = "92d699e522242e69e3003b94ecc1f960f3a5e015aa7c5d7486e65ad01dd94f5e"
+/tmp/repos/reflex/engine/Cargo.lock:81:checksum = "031b47cf1a3c6cc8bc2fc76cd437f521619387907d469316e7c0bc278f1f5432"
+/tmp/repos/reflex/engine/Cargo.lock:92:checksum = "53c0fa8157de1303bfffdaa1cc2a673bfffb60102f76b0ef4441659124373fed"
+/tmp/repos/reflex/engine/Cargo.lock:98:checksum = "9fb9654ba8355388abeb8dcb4fc62f511300867002afc858860463bdd9fe0c44"
+/tmp/repos/reflex/engine/Cargo.lock:109:checksum = "1944426bf7d03f1d14f708785e4b33efd750b36d48a157b836b3efc15ede8e1d"
+/tmp/repos/reflex/engine/Cargo.lock:115:checksum = "cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd"
+/tmp/repos/reflex/engine/Cargo.lock:121:checksum = "0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc"
+/tmp/repos/reflex/engine/Cargo.lock:138:checksum = "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099"
+/tmp/repos/reflex/engine/Cargo.lock:150:checksum = "3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2"
+/tmp/repos/reflex/engine/Cargo.lock:156:checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
+/tmp/repos/reflex/engine/Cargo.lock:162:checksum = "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd"
+/tmp/repos/reflex/engine/Cargo.lock:168:checksum = "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9"
+/tmp/repos/reflex/engine/Cargo.lock:177:checksum = "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001"
+/tmp/repos/reflex/engine/Cargo.lock:186:checksum = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
+/tmp/repos/reflex/engine/Cargo.lock:192:checksum = "c7f5fa3a058cd35567ef9bfa5e75732bee0f9e4c55fa90477bef2dfcdbc4be80"
+/tmp/repos/reflex/engine/Cargo.lock:203:checksum = "63b8176103e19a2643978565ca18b50549f6101881c443590420e4dc998a3c69"
+/tmp/repos/reflex/engine/Cargo.lock:228:checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
+/tmp/repos/reflex/engine/Cargo.lock:234:checksum = "b9be42f50aa861c555654aa3a37f52f4b1074bacf4e48fe0ef7fa584e80f1f0f"
+/tmp/repos/reflex/engine/Cargo.lock:240:checksum = "e6275cddf4610d1775e6d1fe9469b2e77d0f39fd98fb7450901b821e0c53649f"
+/tmp/repos/reflex/engine/Cargo.lock:251:checksum = "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
+/tmp/repos/reflex/Cargo.lock:9:checksum = "57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014"
+/tmp/repos/reflex/Cargo.lock:15:checksum = "85c097ce94629611e0a15ef1078a2fe2ce3b4a0f4b44708e85eeb09dd5f188eb"
+/tmp/repos/reflex/Cargo.lock:30:checksum = "6c7a9e344b352bef7873e51ff425c2f90d5aa2a252db2b84289c93ff30beb3d7"
+/tmp/repos/reflex/Cargo.lock:36:checksum = "a0571a23d2188b4aae7adc1df454cc81d6232cf37674fa717ac119f6c74d0dc1"
+/tmp/repos/reflex/Cargo.lock:45:checksum = "76a5cf9d05ffa9c878c447b33b069605e890ebcd36d2761f86367873c2ecaa7f"
+/tmp/repos/reflex/Cargo.lock:54:checksum = "2c2d00c1b2d84cef823d89d4da02ad8ff1e76c969e029da990b40f16dc834221"
+/tmp/repos/reflex/Cargo.lock:65:checksum = "9b34d609dfbaf33d6889b2b7106d3ca345eacad44200913df5ba02bfd31d2ba9"
+/tmp/repos/reflex/Cargo.lock:71:checksum = "d18bc4e506fbb85ab7392ed993a7db4d1a452c71b75a246af4a80ab8c9d2dd50"
+/tmp/repos/reflex/Cargo.lock:88:checksum = "c51b96c5a8ed8705b40d655273bc4212cbbf38d4e3be2788f36306f154523ec7"
+/tmp/repos/reflex/Cargo.lock:102:checksum = "bef38d45163c2f1dde094a7dfd33ccf595c92905c8f8f4fdc18d06fb1037718a"
+/tmp/repos/reflex/Cargo.lock:108:checksum = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
+/tmp/repos/reflex/Cargo.lock:124:checksum = "34fb07aac3b9f547c7af8dc897dfe73c10847b6c71130c364bdd7891d979c816"
+/tmp/repos/reflex/Cargo.lock:130:checksum = "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c"
+/tmp/repos/reflex/Cargo.lock:136:checksum = "95e45cf2980b2d467be49a9ed942c9179b701063a7ca3d037de7ee9bd67f8d66"
+/tmp/repos/reflex/Cargo.lock:153:checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
+/tmp/repos/reflex/Cargo.lock:159:checksum = "50066ca966813ca8957ee15361752f19424a8ff620dbe9c8993d9f99d99b04b3"
+/tmp/repos/reflex/Cargo.lock:169:checksum = "a0ed97c96ef4efb3cc84e09fa388df4463e7cc3224ec38d7b1d9e45749333590"
+/tmp/repos/reflex/Cargo.lock:181:checksum = "b4c174f11f949b9ca8c60580925e282b9cbd5454750e506f08648b2038080cd7"
+/tmp/repos/reflex/Cargo.lock:193:checksum = "e0921b3876b3a1df8a1c9f912e7f94342458022c2e84288015893d83c4d62a79"
+/tmp/repos/reflex/Cargo.lock:199:checksum = "8f7f11958434c85b6efac08f8299dc08bd263184ce080232e2168940cda4368e"
+/tmp/repos/reflex/Cargo.lock:205:checksum = "efcdb2972eb64230b4c50646d8498ff73f5128d196a90c7236eec4cbe8619b8f"
+/tmp/repos/reflex/Cargo.lock:214:checksum = "fd9ae8fcb3ea71b0b26338b4ffb13006bb175de8fd07921089a906ce7e5e6945"
+/tmp/repos/reflex/Cargo.lock:223:checksum = "4deef977660e373c458df605a913d4ab121db0ccd18d1ad6976dff7d37cddb53"
+/tmp/repos/reflex/Cargo.lock:232:checksum = "e4a0795ac740cb54d7b3775c9c17345f6aaecf884c01733b39d6017738e0e3e1"
+/tmp/repos/reflex/Cargo.lock:242:checksum = "840bb056bd99c495c9188198a258ab787c79f306d864db3e6e8451442d6d8366"
+/tmp/repos/reflex/Cargo.lock:254:checksum = "71958f69fb2de856c5dd51ac9377e986ca1aa5919f931bf5395a807277f889a0"
+/tmp/repos/reflex/Cargo.lock:295:checksum = "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826"
+/tmp/repos/reflex/Cargo.lock:301:checksum = "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776"
+/tmp/repos/reflex/Cargo.lock:311:checksum = "3e44f110d1777dc6559a51e7d45083945ded4f1bf3305494350f693b6d20b9c8"
+/tmp/repos/reflex/Cargo.lock:317:checksum = "d9c4f5dac5e15c24eb999c26181a6ca40b39fe946cbe4c263c7209467bc83af2"
+/tmp/repos/reflex/Cargo.lock:323:checksum = "9a31d2a3fbaaeb2af2368bbdd904aa8e812d3c04a1ee10d3171f52d556e5d0a3"
+/tmp/repos/reflex/Cargo.lock:338:checksum = "b1f9e3d69d39e4862ffed03ed071a76f9a13ba1d9109d355b0f0aa6b15e393c4"
+/tmp/repos/reflex/Cargo.lock:348:checksum = "92d699e522242e69e3003b94ecc1f960f3a5e015aa7c5d7486e65ad01dd94f5e"
+/tmp/repos/reflex/Cargo.lock:354:checksum = "031b47cf1a3c6cc8bc2fc76cd437f521619387907d469316e7c0bc278f1f5432"
+/tmp/repos/reflex/Cargo.lock:365:checksum = "53c0fa8157de1303bfffdaa1cc2a673bfffb60102f76b0ef4441659124373fed"
+/tmp/repos/reflex/Cargo.lock:371:checksum = "9fb9654ba8355388abeb8dcb4fc62f511300867002afc858860463bdd9fe0c44"
+/tmp/repos/reflex/Cargo.lock:382:checksum = "1944426bf7d03f1d14f708785e4b33efd750b36d48a157b836b3efc15ede8e1d"
+/tmp/repos/reflex/Cargo.lock:388:checksum = "cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd"
+/tmp/repos/reflex/Cargo.lock:394:checksum = "0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc"
+/tmp/repos/reflex/Cargo.lock:411:checksum = "ff2abc00be7fca6ebc474524697ae276ad847ad0a6b3faa4bcb027e9a4614ad0"
+/tmp/repos/reflex/Cargo.lock:422:checksum = "47d60b12902ba28e2730cd37e95b8c9223af2808df9e902d4df49588d1470606"
+/tmp/repos/reflex/Cargo.lock:431:checksum = "9229cfe53dfd69f0609a49f65461bd93001ea1ef889cd5529dd176593f5338a1"
+/tmp/repos/reflex/Cargo.lock:442:checksum = "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc"
+/tmp/repos/reflex/Cargo.lock:448:checksum = "0bfb9eb618601c89945a70e254898da93b13be0388091d42117462b265bb3fad"
+/tmp/repos/reflex/Cargo.lock:458:checksum = "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
+/tmp/repos/reflex/Cargo.lock:464:checksum = "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855"
+/tmp/repos/reflex/Cargo.lock:474:checksum = "a6cb138bb79a146c1bd460005623e142ef0181e3d0219cb493e02f7d08a35695"
+/tmp/repos/reflex/Cargo.lock:487:checksum = "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb"
+/tmp/repos/reflex/Cargo.lock:493:checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+/tmp/repos/reflex/Cargo.lock:499:checksum = "32a66949e030da00e8c7d4434b251670a91556f4144941d37452769c25d58a53"
+/tmp/repos/reflex/Cargo.lock:505:checksum = "224399e74b87b5f3557511d98dff8b14089b3dadafcab6bb93eab67d3aace965"
+/tmp/repos/reflex/Cargo.lock:514:checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
+/tmp/repos/reflex/Cargo.lock:520:checksum = "0ca88d725a0a943b096803bd34e73a4437208b6077654cc4ecb2947a5f91618d"
+/tmp/repos/reflex/Cargo.lock:526:checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
+/tmp/repos/reflex/Cargo.lock:532:checksum = "20521a903f02b0a573cd6840e9d0a5a0cc043d361fe924092cd70f8556cc9c4a"
+/tmp/repos/reflex/Cargo.lock:543:checksum = "b36d0d229b49eb06057d61a09d7bcba023e31920530ddd00031d6ce6d256ccfe"
+/tmp/repos/reflex/Cargo.lock:555:checksum = "7957b9740744892f114936ab4a57b3f487491bbeafaf8083688b16841a4240e5"
+/tmp/repos/reflex/Cargo.lock:564:checksum = "62948e14d923ea95ea2c7c86c71013138b66525b86bdc08d2dcc262bdb497b87"
+/tmp/repos/reflex/Cargo.lock:576:checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
+/tmp/repos/reflex/Cargo.lock:582:checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
+/tmp/repos/reflex/Cargo.lock:588:checksum = "f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe"
+/tmp/repos/reflex/Cargo.lock:594:checksum = "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9"
+/tmp/repos/reflex/Cargo.lock:603:checksum = "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001"
+/tmp/repos/reflex/Cargo.lock:717:checksum = "a4689e6c2294d81e88dc6261c768b63bc4fcdb852be6d1352498b114f61383b7"
+/tmp/repos/reflex/Cargo.lock:731:checksum = "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa"
+/tmp/repos/reflex/Cargo.lock:744:checksum = "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49"
+/tmp/repos/reflex/Cargo.lock:758:checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+/tmp/repos/reflex/Cargo.lock:768:checksum = "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+/tmp/repos/reflex/Cargo.lock:777:checksum = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+/tmp/repos/reflex/Cargo.lock:795:checksum = "f40ca3c46823713e0d4209592e8d6e826aa57e928f09752619fc696c499637f6"
+/tmp/repos/reflex/Cargo.lock:804:checksum = "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
+/tmp/repos/reflex/Cargo.lock:810:checksum = "c4db69cba1110affc0e9f7bcd48bbf87b3f4fc7c61fc9155afd4c469eb3d6c1b"
+/tmp/repos/reflex/Cargo.lock:820:checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
+/tmp/repos/reflex/Cargo.lock:826:checksum = "3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59"
+/tmp/repos/reflex/Cargo.lock:832:checksum = "dad095989c1533c1c266d9b1e8d70a1329dd3723c3edac6d03bbd67e7bf6f4bb"
+/tmp/repos/reflex/Cargo.lock:846:checksum = "c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4"
+/tmp/repos/reflex/Cargo.lock:856:checksum = "3763264f6b73151db08c50ff20d7d8a0b8796e021cdea7ceedad07b80155fa0e"
+/tmp/repos/reflex/Cargo.lock:865:checksum = "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596"
+/tmp/repos/reflex/Cargo.lock:871:checksum = "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
+/tmp/repos/reflex/Cargo.lock:877:checksum = "872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297"
+/tmp/repos/reflex/Cargo.lock:888:checksum = "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79"
+/tmp/repos/reflex/Cargo.lock:899:checksum = "b6aaf5339b578ea85b50e080feb250a3e8ae8cfcdff9a461c9ec2904bc923f52"
+/tmp/repos/reflex/Cargo.lock:908:checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+/tmp/repos/reflex/Cargo.lock:917:checksum = "4fee6c4efc90059e10f81e6d42c60a18f76588c3d74cb83a0b242a2b6c7504c1"
+/tmp/repos/reflex/Cargo.lock:928:checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+/tmp/repos/reflex/Cargo.lock:939:checksum = "1ad99c4c6d32803332c548b1af0540b357b3f5fc0be8f6c6bfe8b2e6ae784070"
+/tmp/repos/reflex/Cargo.lock:948:checksum = "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3"
+/tmp/repos/reflex/Cargo.lock:964:checksum = "78773a2a397f451582ce068015985c33193cf6dea8b74d2a639fe457b2f07b0e"
+/tmp/repos/reflex/Cargo.lock:975:checksum = "a3d06f0b082ba57c26b79407372e57cf2a1e28124f78e9479fe80322cf53420b"
+/tmp/repos/reflex/Cargo.lock:986:checksum = "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100"
+/tmp/repos/reflex/Cargo.lock:997:checksum = "7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da"
+/tmp/repos/reflex/Cargo.lock:1008:checksum = "db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a"
+/tmp/repos/reflex/Cargo.lock:1018:checksum = "ee855f1f400bd0e5c02d150ae5de3840039a3f54b025156404e34c23c03f47c3"
+/tmp/repos/reflex/Cargo.lock:1029:checksum = "cb7f578e5945fb242538965c2d0b04418d38ec25c79d160cd279bf0731c8d319"
+/tmp/repos/reflex/Cargo.lock:1043:checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
+/tmp/repos/reflex/Cargo.lock:1049:checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
+/tmp/repos/reflex/Cargo.lock:1055:checksum = "06abde3611657adf66d383f00b093d7faecc7fa57071cce2578660c9f1010821"
+/tmp/repos/reflex/Cargo.lock:1061:checksum = "ba73ea9cf16a25df0c8caa16c51acb937d5712a8429db78a3ee29d5dcacd3a65"
+/tmp/repos/reflex/Cargo.lock:1067:checksum = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
+/tmp/repos/reflex/Cargo.lock:1073:checksum = "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b"
+/tmp/repos/reflex/Cargo.lock:1086:checksum = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
+/tmp/repos/reflex/Cargo.lock:1092:checksum = "f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4"
+/tmp/repos/reflex/Cargo.lock:1098:checksum = "282be5f36a8ce781fad8c8ae18fa3f9beff57ec1b52cb3de0789201425d9a33d"
+/tmp/repos/reflex/Cargo.lock:1107:checksum = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
+/tmp/repos/reflex/Cargo.lock:1116:checksum = "eed2df9f5f458664c87437f6758f0d93085b06433bf66b2b84c23c19f3d2012c"
+/tmp/repos/reflex/Cargo.lock:1125:checksum = "9b724f72796e036ab90c1021d4780d4d3d648aca59e491e6b98e725b84e99973"
+/tmp/repos/reflex/Cargo.lock:1141:checksum = "32a4622180e7a0ec044bb555404c800bc9fd9ec262ec147edd5989ccd0c02cd3"
+/tmp/repos/reflex/Cargo.lock:1147:checksum = "09ec2a7bb152e2252b53fa7803150007879548bc709c039df7627cabbd05d469"
+/tmp/repos/reflex/Cargo.lock:1153:checksum = "8e9b5ad5ab802e97eb8e295ac6720e509ee4c243f69d781394014ebfe8bbfa0b"
+/tmp/repos/reflex/Cargo.lock:1159:checksum = "0eee52d38c090b3caa76c563b86c3a4bd71ef1a819287c19d586d7334ae8ed66"
+/tmp/repos/reflex/Cargo.lock:1165:checksum = "240948bc05c5e7c6dabba28bf89d89ffce3e303022809e73deaefe4f6ec56c66"
+/tmp/repos/reflex/Cargo.lock:1171:checksum = "147a5c80aabfbf0c7d901cb5895d1de30ef2907eb21fbbab29ca94c5b08b1a78"
+/tmp/repos/reflex/Cargo.lock:1177:checksum = "24d5b23dc417412679681396f2b49f3de8c1473deb516bd34410872eff51ed0d"
+/tmp/repos/reflex/Cargo.lock:1183:checksum = "589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec"
+/tmp/repos/reflex/Cargo.lock:1189:checksum = "cba8a86aee14fc8cc6c208af60854b3d4ab7185a9a369a12c648faa2716ff42a"
+/tmp/repos/reflex/Cargo.lock:1198:checksum = "f89bca3b96ceb3cfcb4572790402f977442270d252b9a8504ebc258760c55f94"
+/tmp/repos/reflex/core/tests/certify.rs:183:            b"\xff\xff\xff\xff\xff\xff\x02\x00\x00\x0c\xe7\x01\x88\xb5nonce-8f3a\x00\x00".to_vec(),
