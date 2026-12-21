@@ -1,0 +1,293 @@
+========================================
+АУДИТ РЕПОЗИТОРИЯ: reflex (https://github.com/rcd27/reflex)
+========================================
+
+--- [1] ПОИСК СКРИПТОВ СБОРКИ (build.rs) ---
+
+--- [2] ПОИСК ОПАСНЫХ И СЕТЕВЫХ ВЫЗОВОВ (grep) ---
+./instrument/src/lib.rs:14:#![forbid(unsafe_code)]
+./windivert/src/ffi.rs:7://! раскладка `WINDIVERT_ADDRESS` — ЧИСТЫЕ ДАННЫЕ (`#[repr(C)]`, ноль unsafe, ноль линковки), и
+./windivert/src/ffi.rs:159:    /// потребовал бы `unsafe` на каждое чтение поля, а копия 8 байт дешева и не расширяет
+./windivert/src/ffi.rs:160:    /// unsafe-поверхность (ту же цену называет докблок `core::local` про разбор пятёрки).
+./windivert/src/carrier.rs:111:unsafe impl Send for WinDivertHandle {}
+./windivert/src/carrier.rs:127:        let handle = unsafe {
+./windivert/src/carrier.rs:136:            return Err(WinError(unsafe { ffi::GetLastError() }));
+./windivert/src/carrier.rs:169:        let event = unsafe {
+./windivert/src/carrier.rs:185:        let ok = unsafe {
+./windivert/src/carrier.rs:201:        } else if unsafe { ffi::GetLastError() } != ffi::ERROR_IO_PENDING {
+./windivert/src/carrier.rs:206:            unsafe { ffi::CloseHandle(event) };
+./windivert/src/carrier.rs:209:            match unsafe { ffi::WaitForSingleObject(event, Self::millis_until(until)) } {
+./windivert/src/carrier.rs:212:                    let done = unsafe {
+./windivert/src/carrier.rs:248:                    unsafe { ffi::CancelIoEx(self.handle, &mut overlapped) };
+./windivert/src/carrier.rs:250:                    let done = unsafe {
+./windivert/src/carrier.rs:264:        unsafe { ffi::CloseHandle(event) };
+./windivert/src/carrier.rs:305:                let ok = unsafe {
+./windivert/src/carrier.rs:320:                        why: WinError(unsafe { ffi::GetLastError() }),
+./windivert/src/carrier.rs:428:        let ok = unsafe {
+./windivert/src/carrier.rs:440:            Err(WinError(unsafe { ffi::GetLastError() }))
+./windivert/src/carrier.rs:453:        unsafe {
+./examples/detect-silent-drop/src/edges_main.rs:88:    let queue: u16 = std::env::var("QUEUE")
+./examples/detect-silent-drop/src/edges_main.rs:92:    let local = matches!(std::env::var("CARRIER").as_deref(), Ok("local"));
+./examples/certify-replays/src/main.rs:99:    let spoiled = std::env::var("MUTANT").is_ok();
+./linux-ebpf/src/main.rs:95:        unsafe { *p += 1 }
+./linux-ebpf/src/main.rs:101:    match unsafe { try_classify(&ctx) } {
+./linux-ebpf/src/main.rs:108:unsafe fn try_classify(ctx: &TcContext) -> Result<i32, ()> {
+./linux-ebpf/src/main.rs:223:    match unsafe { try_steer(&ctx) } {
+./linux-ebpf/src/main.rs:230:unsafe fn try_steer(ctx: &TcContext) -> Result<i32, ()> {
+./linux-ebpf/src/main.rs:401:unsafe fn try_steer_udp(ip_start: *const u8, data: *const u8, data_end: *const u8) -> i32 {
+./linux-ebpf/src/main.rs:477:    match unsafe { try_return(&ctx) } {
+./linux-ebpf/src/main.rs:484:unsafe fn try_return(ctx: &TcContext) -> Result<i32, ()> {
+./linux-ebpf/src/main.rs:489:        unsafe { *p += 1 } // seen: кадр на ingress несущей
+./linux-ebpf/src/main.rs:500:        unsafe { *p += 1 } // ipv4
+./linux-ebpf/src/main.rs:546:            unsafe { *p = rc_head as u64 } // не смогли дорастить → зафиксировать ошибку
+./linux-ebpf/src/main.rs:561:            unsafe { *p = rc_store as u64 }
+./linux-ebpf/src/main.rs:568:        unsafe { *p = rc as u64 } // 7=TC_ACT_REDIRECT успех
+./linux-ebpf/src/main.rs:579:    unsafe { observe(&ctx, DIR_UPSTREAM) };
+./linux-ebpf/src/main.rs:585:    unsafe { observe(&ctx, DIR_DOWNSTREAM) };
+./linux-ebpf/src/main.rs:593:unsafe fn observe(ctx: &TcContext, dir: u8) {
+./os/tests/netlink_link_flaps.rs:24:    match std::env::var(IN_NETNS) {
+./os/tests/netlink_link_flaps.rs:38:    let child = std::process::Command::new("unshare")
+./os/tests/netlink_link_flaps.rs:56:    std::process::Command::new("ip")
+./os/tests/netlink_link_flaps.rs:65:    let remounted = unsafe {
+./os/tests/netlink_link_event.rs:23:    match std::env::var(IN_NETNS) {
+./os/tests/netlink_link_event.rs:39:    let child = std::process::Command::new("unshare")
+./os/tests/netlink_link_event.rs:60:    let remounted = unsafe {
+./os/tests/netlink_link_event.rs:80:        std::process::Command::new("ip")
+./os/src/link.rs:64:    let raw = unsafe {
+./os/src/link.rs:75:    let owned = unsafe { std::os::fd::FromRawFd::from_raw_fd(raw) };
+./os/src/link.rs:79:        let mut slot: libc::sockaddr_nl = unsafe { std::mem::zeroed() };
+./os/src/link.rs:84:    let bound = unsafe {
+./os/src/lib.rs:55:        let flags = unsafe { libc::fcntl(raw, libc::F_GETFL) };
+./os/src/lib.rs:56:        let _armed = unsafe { libc::fcntl(raw, libc::F_SETFL, flags | libc::O_NONBLOCK) };
+./os/src/lib.rs:154:        let _parked = unsafe { libc::poll(fds.as_mut_ptr(), fds.len() as libc::nfds_t, ms) };
+./os/src/lib.rs:185:            unsafe { libc::read(fd, scratch.as_mut_ptr() as *mut libc::c_void, scratch.len()) };
+./os/src/lib.rs:204:        let rc = unsafe { libc::pipe(slots.as_mut_ptr()) };
+./os/src/lib.rs:206:        (unsafe { OwnedFd::from_raw_fd(slots[0]) }, slots[1])
+./os/src/lib.rs:211:        let written = unsafe { libc::write(fd, byte.as_ptr() as *const libc::c_void, byte.len()) };
+./reflex/tests/parse_state_cost.rs:29:unsafe impl GlobalAlloc for Counted {
+./reflex/tests/parse_state_cost.rs:30:    unsafe fn alloc(&self, layout: Layout) -> *mut u8 {
+./reflex/tests/parse_state_cost.rs:32:        unsafe { System.alloc(layout) }
+./reflex/tests/parse_state_cost.rs:35:    unsafe fn dealloc(&self, ptr: *mut u8, layout: Layout) {
+./reflex/tests/parse_state_cost.rs:37:        unsafe { System.dealloc(ptr, layout) }
+./reflex/tests/parse_state_cost.rs:40:    unsafe fn realloc(&self, ptr: *mut u8, layout: Layout, new_size: usize) -> *mut u8 {
+./reflex/tests/parse_state_cost.rs:43:        unsafe { System.realloc(ptr, layout, new_size) }
+./reflex/tests/emit.rs:96:    let built = std::process::Command::new(env!("CARGO"))
+./reflex/tests/emit.rs:147:    let compiled = std::process::Command::new("rustc")
+./reflex/tests/steer_gate.rs:13:    match std::env::var(IN_NETNS) {
+./reflex/tests/steer_gate.rs:17:            let child = std::process::Command::new("unshare")
+./reflex/tests/steer_gate.rs:32:    let done = std::process::Command::new("ip")
+./runtime/src/pid.rs:102:                let _ = unsafe { libc::flock(file.as_raw_fd(), libc::LOCK_UN) };
+./runtime/src/pid.rs:122:    let rc = unsafe { libc::flock(file.as_raw_fd(), libc::LOCK_EX | libc::LOCK_NB) };
+./linux/examples/certify.rs:344:    let socket = std::net::UdpSocket::bind("0.0.0.0:0").map_err(|why| format!("маяк: {why}"))?;
+./linux/examples/certify.rs:615:    let socket = std::net::UdpSocket::bind("0.0.0.0:0").map_err(|why| format!("проба: {why}"))?;
+./linux/examples/certify.rs:721:    let probe = std::net::UdpSocket::bind("0.0.0.0:0").map_err(|why| format!("проба: {why}"))?;
+./linux/examples/certify.rs:962:    let shown = std::process::Command::new("nft")
+./linux/tests/leave.rs:32:    let raised = unsafe { libc::raise(libc::SIGTERM) };
+./linux/tests/leave.rs:49:            let _raised = unsafe { libc::raise(*signal) };
+./linux/tests/socks_udp.rs:10:use tokio::net::{TcpListener, TcpStream, UdpSocket};
+./linux/tests/socks_udp.rs:16:async fn fake_server() -> (SocketAddrV4, UdpSocket, TcpListener) {
+./linux/tests/socks_udp.rs:24:    let relay = UdpSocket::bind((Ipv4Addr::LOCALHOST, 0))
+./linux/tests/socks_udp.rs:32:async fn handshake(mut control: TcpStream, relay_port: u16) -> TcpStream {
+./linux/tests/steer_path.rs:19:    match std::env::var(IN_NETNS) {
+./linux/tests/steer_path.rs:27:    let child = std::process::Command::new("unshare")
+./linux/tests/steer_path.rs:45:    let done = std::process::Command::new("ip")
+./linux/src/tun.rs:43:    let rc = unsafe { libc::ioctl(owned.as_raw_fd(), TUNSETIFF as _, &mut req as *mut IfReq) };
+./linux/src/tun.rs:48:    let cur = unsafe { libc::fcntl(owned.as_raw_fd(), libc::F_GETFL) };
+./linux/src/tun.rs:50:        || unsafe { libc::fcntl(owned.as_raw_fd(), libc::F_SETFL, cur | libc::O_NONBLOCK) } < 0
+./linux/src/tun.rs:62:            let n = unsafe {
+./linux/src/tun.rs:87:            let n = unsafe {
+./linux/src/tun_listen.rs:191:        let unfilled = unsafe {
+./linux/src/tun_listen.rs:519:    std::env::var("REFLEX_FLOW_CAP")
+./linux/src/tun_egress.rs:11://! в tun (как вход/возврат), не `TcpStream::connect`. Этот модуль — тот самый netstack.
+./linux/src/tun_egress.rs:240:/// шаффлит их со smoltcp-сокетом). Зеркалит `netstack-smoltcp::TcpStream`.
+./linux/src/tun_egress.rs:274:        let unfilled = unsafe {
+./linux/src/nfqueue/backend.rs:23:        unsafe {
+./linux/src/nfqueue/backend.rs:125:                match unsafe { libc::poll(&mut watched, 1, millis) } {
+./linux/src/nfqueue/preflight.rs:346:    let is_root = unsafe { libc::geteuid() } == 0;
+./linux/src/nfqueue/preflight.rs:390:    let _ = Command::new("modprobe").arg("nfnetlink_queue").output();
+./linux/src/leave.rs:50:        let mut pleas: libc::sigset_t = unsafe { std::mem::zeroed() };
+./linux/src/leave.rs:51:        let emptied = unsafe { libc::sigemptyset(&mut pleas) };
+./linux/src/leave.rs:54:            .map(|plea| unsafe { libc::sigaddset(&mut pleas, plea.signal()) })
+./linux/src/leave.rs:62:        match unsafe { libc::pthread_sigmask(libc::SIG_BLOCK, &pleas, std::ptr::null_mut()) } {
+./linux/src/leave.rs:77:        Plea::of(unsafe { libc::sigtimedwait(&self.pleas, std::ptr::null_mut(), &now) })
+./linux/src/capture.rs:38:unsafe impl Send for Capture {}
+./linux/src/capture.rs:42:        let fd = unsafe { socket(AF_PACKET, SOCK_RAW, (ETH_P_ALL as u16).to_be() as c_int) };
+./linux/src/capture.rs:50:        let ifindex = match unsafe { get_ifindex(fd, interface) } {
+./linux/src/capture.rs:53:                unsafe { close(fd) };
+./linux/src/capture.rs:60:        let ret = unsafe {
+./linux/src/capture.rs:70:            unsafe { close(fd) };
+./linux/src/capture.rs:118:        let ret = unsafe {
+./linux/src/capture.rs:128:            unsafe { close(fd) };
+./linux/src/capture.rs:136:        let ring = unsafe {
+./linux/src/capture.rs:147:            unsafe { close(fd) };
+./linux/src/capture.rs:155:        let mut sll: sockaddr_ll = unsafe { mem::zeroed() };
+./linux/src/capture.rs:160:        let ret = unsafe {
+./linux/src/capture.rs:168:            unsafe {
+./linux/src/capture.rs:180:            let mut mreq: packet_mreq = unsafe { mem::zeroed() };
+./linux/src/capture.rs:184:            let ret = unsafe {
+./linux/src/capture.rs:194:                unsafe {
+./linux/src/capture.rs:217:        let hdr_ptr = unsafe { self.ring.add(frame_offset) as *mut tpacket2_hdr };
+./linux/src/capture.rs:219:        let status = unsafe { (*hdr_ptr).tp_status };
+./linux/src/capture.rs:227:            let ret = unsafe { poll(&mut pfd, 1, 0) };
+./linux/src/capture.rs:232:            let status = unsafe { (*hdr_ptr).tp_status };
+./linux/src/capture.rs:238:        let mac_offset = unsafe { (*hdr_ptr).tp_mac } as usize;
+./linux/src/capture.rs:239:        let snaplen = unsafe { (*hdr_ptr).tp_snaplen } as usize;
+./linux/src/capture.rs:240:        let data_ptr = unsafe { self.ring.add(frame_offset + mac_offset) };
+./linux/src/capture.rs:242:        unsafe {
+./linux/src/capture.rs:248:        Some(unsafe { std::slice::from_raw_parts(data_ptr, snaplen) })
+./linux/src/capture.rs:254:        unsafe {
+./linux/src/capture.rs:261:unsafe fn get_ifindex(fd: i32, name: &str) -> Result<i32, String> {
+./linux/src/conntrack/dump.rs:113:        match unsafe { send(self.fd, asked.as_ptr() as *const c_void, asked.len(), 0) } {
+./linux/src/conntrack/dump.rs:123:        match unsafe { socket(AF_NETLINK, SOCK_RAW, NETLINK_NETFILTER) } {
+./linux/src/conntrack/dump.rs:133:        match unsafe { send(self.fd, asked.as_ptr() as *const c_void, asked.len(), 0) } {
+./linux/src/conntrack/dump.rs:142:        match unsafe { recv(self.fd, buffer.as_mut_ptr() as *mut c_void, BUFFER, 0) } {
+./linux/src/conntrack/dump.rs:156:        unsafe { close(self.fd) };
+./linux/src/conntrack/events.rs:43:        match unsafe { socket(AF_NETLINK, SOCK_RAW, NETLINK_NETFILTER) } {
+./linux/src/conntrack/events.rs:45:            fd => match unsafe {
+./linux/src/conntrack/events.rs:54:                    unsafe { close(fd) };
+./linux/src/conntrack/events.rs:66:        match unsafe { recv(self.fd, buffer.as_mut_ptr() as *mut c_void, BUFFER, 0) } {
+./linux/src/conntrack/events.rs:75:        unsafe { close(self.fd) };
+./linux/src/socks_tcp.rs:16:use tokio::net::TcpStream;
+./linux/src/socks_tcp.rs:26:pub async fn connected(proxy: SocketAddrV4, target: SocketAddrV4) -> Result<TcpStream, String> {
+./linux/src/socks_tcp.rs:27:    let mut stream = TcpStream::connect(SocketAddr::V4(proxy))
+./linux/src/socks_udp.rs:38:use tokio::net::{TcpStream, UdpSocket};
+./linux/src/socks_udp.rs:59:    socket: UdpSocket,
+./linux/src/socks_udp.rs:73:        let mut control = TcpStream::connect(SocketAddr::V4(proxy))
+./linux/src/socks_udp.rs:94:        let socket = UdpSocket::bind((Ipv4Addr::UNSPECIFIED, 0))
+./linux/src/socks_udp.rs:203:async fn watch_control(mut control: TcpStream, closed: watch::Sender<bool>) {
+./linux/src/socks_udp.rs:248:    control: &mut TcpStream,
+./linux/src/queue/socket.rs:154:    std::env::var("REFLEX_LAB_TINY_QUEUE")
+./linux/src/queue/socket.rs:163:    std::env::var("REFLEX_LAB_TINY_RCVBUF")
+./linux/src/queue/socket.rs:242:        let fd = unsafe { socket(AF_NETLINK, SOCK_RAW, NETLINK_NETFILTER) };
+./linux/src/queue/socket.rs:247:            let ret = unsafe {
+./linux/src/queue/socket.rs:258:                unsafe { close(fd) };
+./linux/src/queue/socket.rs:313:        match unsafe { send(self.fd, message.as_ptr() as *const c_void, message.len(), 0) } {
+./linux/src/queue/socket.rs:326:        match unsafe { poll(&mut watched, 1, millis) } {
+./linux/src/queue/socket.rs:337:        match unsafe { recv(self.fd, buffer.as_mut_ptr() as *mut c_void, BUFFER, 0) } {
+./linux/src/queue/socket.rs:361:        unsafe { close(self.fd) };
+./linux/src/rawsend.rs:10:unsafe impl Send for RawSender {}
+./linux/src/rawsend.rs:11:unsafe impl Sync for RawSender {}
+./linux/src/rawsend.rs:18:        let fd = unsafe {
+./linux/src/rawsend.rs:31:        let ret = unsafe {
+./linux/src/rawsend.rs:42:            unsafe { libc::close(fd) };
+./linux/src/rawsend.rs:47:        let ret = unsafe {
+./linux/src/rawsend.rs:58:            unsafe { libc::close(fd) };
+./linux/src/rawsend.rs:81:        let mut addr: libc::sockaddr_in = unsafe { std::mem::zeroed() };
+./linux/src/rawsend.rs:85:        let ret = unsafe {
+./linux/src/rawsend.rs:106:        unsafe { libc::close(self.fd) };
+./linux/src/inject.rs:28:unsafe impl Send for Injector {}
+./linux/src/inject.rs:29:unsafe impl Sync for Injector {}
+./linux/src/inject.rs:33:        let fd = unsafe { socket(AF_PACKET, SOCK_RAW, (ETH_P_ALL as u16).to_be() as c_int) };
+./linux/src/inject.rs:41:        let ifindex = match unsafe { get_ifindex(fd, interface) } {
+./linux/src/inject.rs:44:                unsafe { close(fd) };
+./linux/src/inject.rs:53:        let mut sll: sockaddr_ll = unsafe { mem::zeroed() };
+./linux/src/inject.rs:64:        let ret = unsafe {
+./linux/src/inject.rs:88:        unsafe {
+./linux/src/inject.rs:94:unsafe fn get_ifindex(fd: i32, name: &str) -> Result<i32, String> {
+./linux/src/route/socket.rs:20:        .map(|name| unsafe { libc::if_nametoindex(name.as_ptr()) })
+./linux/src/route/socket.rs:30:        match unsafe { socket(AF_NETLINK, SOCK_RAW | SOCK_CLOEXEC, NETLINK_ROUTE) } {
+./linux/src/route/socket.rs:71:        match unsafe { send(self.fd, request.as_ptr() as *const c_void, request.len(), 0) } {
+./linux/src/route/socket.rs:80:        match unsafe { recv(self.fd, buffer.as_mut_ptr() as *mut c_void, BUFFER, 0) } {
+./linux/src/route/socket.rs:92:        unsafe { close(self.fd) };
+./linux/src/tc/loader.rs:637:    match unsafe { libc::clock_gettime(libc::CLOCK_MONOTONIC, &mut ts) } {
+./linux/src/tc/loader.rs:728:                let ev = unsafe { core::ptr::read_unaligned(item.as_ptr() as *const FlowEvent) };
+./linux/src/tc/loader.rs:785:                let s = unsafe { core::ptr::read_unaligned(item.as_ptr() as *const Sighting) };
+
+--- [3] СТАТИЧЕСКИЙ АНАЛИЗ SEMGREP (только код) ---
+
+--- [4] ПРОВЕРКА УЯЗВИМОСТЕЙ (cargo-audit) ---
+    Updating crates.io index
+     Locking 116 packages to highest compatible versions
+      Adding aya v0.13.1 (available: v0.16.0)
+      Adding smoltcp v0.12.0 (available: v0.14.0)
+      Adding spin v0.9.9 (available: v0.12.3)
+    Fetching advisory database from `https://github.com/RustSec/advisory-db.git`
+      Loaded 1596 security advisories (from /usr/local/cargo/advisory-db)
+    Updating crates.io index
+    Scanning Cargo.lock for vulnerabilities (136 crate dependencies)
+Crate:     heapless
+Version:   0.8.0
+Warning:   unsound
+Title:     The `Deque` implementation from `TryFrom` was wrong when the `Deque` ended up full
+Date:      2026-11-18
+ID:        RUSTSEC-2026-0579
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0579
+Solution:  Upgrade to >=0.9.4 (patched)
+
+Crate:     heapless
+Version:   0.8.0
+Warning:   unsound
+Title:     `FindMutView::pop` after mutating the value would lead to a use after free
+Date:      2026-11-18
+ID:        RUSTSEC-2026-0574
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0574
+Solution:  Upgrade to >=0.9.4 (patched)
+
+Crate:     heapless
+Version:   0.8.0
+Warning:   unsound
+Title:     The treiber stack implementation in heapless had a race condition
+Date:      2026-11-18
+ID:        RUSTSEC-2026-0580
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0580
+Solution:  Upgrade to >=0.9.4 (patched)
+
+Crate:     heapless
+Version:   0.8.0
+Warning:   unsound
+Title:     On maps of `u16::MAX` elements, `IndexMap::insert` could lead to a broken invariant
+Date:      2026-11-18
+ID:        RUSTSEC-2026-0582
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0582
+Solution:  Upgrade to >=0.9.4 (patched)
+
+Crate:     heapless
+Version:   0.8.0
+Warning:   unsound
+Title:     `SortedLinkedList::zeroize` lead to an inconsistent state
+Date:      2026-11-18
+ID:        RUSTSEC-2026-0578
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0578
+Solution:  Upgrade to >=0.9.4 (patched)
+
+Crate:     heapless
+Version:   0.8.0
+Warning:   unsound
+Title:     `Spsc::peek` used `Relaxed` ordering where it should have use `Acquire`
+Date:      2026-11-18
+ID:        RUSTSEC-2026-0575
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0575
+Solution:  Upgrade to >=0.9.4 (patched)
+
+Crate:     heapless
+Version:   0.8.0
+Warning:   unsound
+Title:     `IndexMap::truncate` could lead to an inconsistent state
+Date:      2026-11-18
+ID:        RUSTSEC-2026-0576
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0576
+Solution:  Upgrade to >=0.9.4 (patched)
+
+Crate:     heapless
+Version:   0.8.0
+Warning:   unsound
+Title:     `Deque::make_contiguous` could lead to broken invariants
+Date:      2026-11-18
+ID:        RUSTSEC-2026-0581
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0581
+Solution:  Upgrade to >=0.9.4 (patched)
+
+Crate:     heapless
+Version:   0.8.0
+Warning:   unsound
+Title:     Panicking `Drop` implementation could lead to UB
+Date:      2026-11-18
+ID:        RUSTSEC-2026-0577
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0577
+Solution:  Upgrade to >=0.9.4 (patched)
+
+warning: 9 allowed warnings found
+
+--- [5] ПОДСЧЕТ UNSAFE В ЗАВИСИМОСТЯХ (cargo-geiger) ---
+manifest path `/tmp/repos/reflex/Cargo.toml` is a virtual manifest, but this command requires running against an actual package in this workspace
+manifest path `/tmp/repos/reflex/Cargo.toml` is a virtual manifest, but this command requires running against an actual package in this workspace
