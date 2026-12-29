@@ -110,18 +110,20 @@ Private Sub DrawOuterBorder(hdr As HeaderFooter)
         .WrapFormat.Type = wdWrapNone
     End With
 End Sub
+
 Private Sub CreateBigStamp(ftr As HeaderFooter)
     Dim tbl As Table
     Dim colWidths As Variant
     
     Set tbl = ftr.Range.Tables.Add(Range:=ftr.Range, NumRows:=8, NumColumns:=9)
+    ' Строгие размеры по ГОСТ 2.104-2006 Форма 2 (сумма = 185 мм)
     colWidths = Array(7, 10, 23, 15, 10, 70, 15, 15, 20)
     
-    ' 252 мм от верхнего края страницы + 40 мм высота = 292 мм (ровно стык с нижней линией рамки!)
     FormatStampTable tbl, colWidths, 8, 252
     
+    ' Объединение ячеек (справа налево и снизу вверх)
     tbl.Cell(6, 7).Merge MergeTo:=tbl.Cell(8, 9) ' Вуз / кафедра
-    tbl.Cell(4, 6).Merge MergeTo:=tbl.Cell(8, 6) ' Наименование
+    tbl.Cell(4, 6).Merge MergeTo:=tbl.Cell(8, 6) ' Наименование раздела
     tbl.Cell(1, 6).Merge MergeTo:=tbl.Cell(3, 9) ' Шифр документа
     
     SetCellText tbl.Cell(3, 1), "Изм.", 7
@@ -153,20 +155,21 @@ Private Sub CreateSmallStamp(ftr As HeaderFooter)
     Dim colWidths As Variant
     
     Set tbl = ftr.Range.Tables.Add(Range:=ftr.Range, NumRows:=3, NumColumns:=7)
+    ' Строгие размеры по ГОСТ 2.104-2006 Форма 2а: 7+10+23+15+10 = 65 мм, далее 110 мм (шифр) и 10 мм (Лист). Сумма = 185 мм
     colWidths = Array(7, 10, 23, 15, 10, 110, 10)
     
-    ' 277 мм от верхнего края страницы + 15 мм высота = 292 мм (ровно стык с нижней линией рамки!)
     FormatStampTable tbl, colWidths, 3, 277
     
+    ' Объединение ячеек
     tbl.Cell(2, 7).Merge MergeTo:=tbl.Cell(3, 7) ' Номер листа
-    tbl.Cell(1, 6).Merge MergeTo:=tbl.Cell(3, 6) ' Шифр документа
+    tbl.Cell(1, 6).Merge MergeTo:=tbl.Cell(3, 6) ' Шифр документа (110 мм)
     
     SetCellText tbl.Cell(3, 1), "Изм.", 7
     SetCellText tbl.Cell(3, 2), "Лист", 7
     SetCellText tbl.Cell(3, 3), "№ докум.", 7
     SetCellText tbl.Cell(3, 4), "Подпись", 7
     SetCellText tbl.Cell(3, 5), "Дата", 7
-    SetCellText tbl.Cell(1, 7), "Лист", 8
+    SetCellText tbl.Cell(1, 7), "Лист", 7
     
     SetCellText tbl.Cell(1, 6), "ВКР 00.00.00 0.000-0", 12, True
     InsertPageField tbl.Cell(2, 7), "PAGE"
@@ -177,8 +180,7 @@ Private Sub FormatStampTable(tbl As Table, colWidths As Variant, numRows As Inte
     
     With tbl
         .AllowAutoFit = False
-        .PreferredWidthType = wdPreferredWidthPoints
-        .PreferredWidth = MillimetersToPoints(185)
+        .Borders.Enable = False
         
         .Rows.WrapAroundText = True
         .Rows.HorizontalPosition = MillimetersToPoints(20)
@@ -189,59 +191,39 @@ Private Sub FormatStampTable(tbl As Table, colWidths As Variant, numRows As Inte
         
         .TopPadding = 0
         .BottomPadding = 0
-        .LeftPadding = MillimetersToPoints(0.3)
-        .RightPadding = MillimetersToPoints(0.3)
+        .LeftPadding = MillimetersToPoints(0.2)
+        .RightPadding = MillimetersToPoints(0.2)
         
-        .Borders.InsideLineStyle = wdLineStyleSingle
-        .Borders.OutsideLineStyle = wdLineStyleSingle
-        .Borders.InsideLineWidth = wdLineWidth150pt
-        .Borders.OutsideLineWidth = wdLineWidth150pt
+        ' Включаем ТОЛЬКО верхнюю и внутренние линии (левая, правая и нижняя уже нарисованы внешней рамкой листа!)
+        .Borders(wdBorderTop).LineStyle = wdLineStyleSingle
+        .Borders(wdBorderTop).LineWidth = wdLineWidth150pt
+        
+        .Borders(wdBorderHorizontal).LineStyle = wdLineStyleSingle
+        .Borders(wdBorderHorizontal).LineWidth = wdLineWidth150pt
+        
+        .Borders(wdBorderVertical).LineStyle = wdLineStyleSingle
+        .Borders(wdBorderVertical).LineWidth = wdLineWidth150pt
     End With
+    
+    ' Жёстко фиксируем ширину каждого столбца и каждой ячейки
+    For c = 1 To UBound(colWidths) + 1
+        tbl.Columns(c).PreferredWidthType = wdPreferredWidthPoints
+        tbl.Columns(c).PreferredWidth = MillimetersToPoints(colWidths(c - 1))
+    Next c
     
     For r = 1 To numRows
         tbl.Rows(r).HeightRule = wdRowHeightExactly
         tbl.Rows(r).Height = MillimetersToPoints(5)
         For c = 1 To UBound(colWidths) + 1
             With tbl.Cell(r, c)
-                .PreferredWidthType = wdPreferredWidthPoints
-                .PreferredWidth = MillimetersToPoints(colWidths(c - 1))
+                .Width = MillimetersToPoints(colWidths(c - 1))
                 .VerticalAlignment = wdCellAlignVerticalCenter
             End With
         Next c
     Next r
 End Sub
 
-Private Sub FormatStampTable(tbl As Table, colWidths As Variant, numRows As Integer)
-    Dim r As Integer, c As Integer
-    
-    With tbl
-        .Rows.WrapAroundText = True
-        .Rows.HorizontalPosition = MillimetersToPoints(20)
-        .Rows.RelativeHorizontalPosition = wdRelativeHorizontalPositionPage
-        .Rows.VerticalPosition = wdTableBottom
-        .Rows.RelativeVerticalPosition = wdRelativeVerticalPositionMargin
-        .Rows.AllowOverlap = True
-        
-        .TopPadding = 0
-        .BottomPadding = 0
-        .LeftPadding = MillimetersToPoints(1)
-        .RightPadding = MillimetersToPoints(1)
-        
-        .Borders.InsideLineStyle = wdLineStyleSingle
-        .Borders.OutsideLineStyle = wdLineStyleSingle
-        .Borders.InsideLineWidth = wdLineWidth150pt
-        .Borders.OutsideLineWidth = wdLineWidth150pt
-    End With
-    
-    For r = 1 To numRows
-        tbl.Rows(r).HeightRule = wdRowHeightExactly
-        tbl.Rows(r).Height = MillimetersToPoints(5)
-        For c = 1 To UBound(colWidths) + 1
-            tbl.Cell(r, c).Width = MillimetersToPoints(colWidths(c - 1))
-            tbl.Cell(r, c).VerticalAlignment = wdCellAlignVerticalCenter
-        Next c
-    Next r
-End Sub
+
 
 Private Sub SetCellText(cel As Cell, txt As String, fSize As Integer, Optional isBold As Boolean = False)
     cel.Range.Text = txt
