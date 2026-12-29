@@ -1,254 +1,250 @@
 Option Explicit
 
-Sub BuildFullGOSTDocument()
+Sub MakeCourseworkFast()
     Dim doc As Document
-    Dim sec As Section
+    Dim sectionsList As Variant
     Dim i As Integer
-    Dim headings As Variant
-    Dim h As Variant
+    Dim rng As Range
+    Dim sec As Section
+    Dim origView As WdViewType
     
     Set doc = ActiveDocument
+    origView = doc.ActiveWindow.View.Type
+    
+    ' Отключаем отрисовку и переводим в режим Черновика для максимальной скорости
     Application.ScreenUpdating = False
+    doc.ActiveWindow.View.Type = wdNormalView
     
-    ' 1. Список заголовков для разбиения на разделы
-    headings = Array("СОДЕРЖАНИЕ", "ВВЕДЕНИЕ", "ГЛАВА 1", "ГЛАВА 2", "ГЛАВА 3", "ЗАКЛЮЧЕНИЕ", "СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ", "СПИСОК ЛИТЕРАТУРЫ")
+    ' 1. Титульный лист (без рамки)
+    Set rng = doc.Content
+    rng.Text = "ТИТУЛЬНЫЙ ЛИСТ" & vbCrLf & "(Без рамки)"
+    rng.Font.Name = "Times New Roman"
+    rng.Font.Size = 14
+    rng.ParagraphFormat.Alignment = wdAlignParagraphCenter
     
-    For Each h In headings
-        InsertSectionBreakBeforeText doc, CStr(h)
-    Next h
+    ' 2. Список разделов
+    sectionsList = Array( _
+        "СОДЕРЖАНИЕ", _
+        "ВВЕДЕНИЕ", _
+        "ГЛАВА 1. НАЗВАНИЕ ПЕРВОЙ ГЛАВЫ", _
+        "ГЛАВА 2. НАЗВАНИЕ ВТОРОЙ ГЛАВЫ", _
+        "ЗАКЛЮЧЕНИЕ", _
+        "СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ", _
+        "ПРИЛОЖЕНИЕ А" _
+    )
     
-    If doc.Sections.Count < 2 Then
-        Application.ScreenUpdating = True
-        MsgBox "Не найдено ни одного заголовка для создания разделов! Сначала запустите скрипт создания каркаса или добавьте заголовки в текст.", vbExclamation
-        Exit Sub
-    End If
-    
-    ' 2. Настраиваем разделы начиная со 2-го (1-й — титульный лист)
-    For i = 2 To doc.Sections.Count
-        Set sec = doc.Sections(i)
+    For i = LBound(sectionsList) To UBound(sectionsList)
+        Set rng = doc.Content
+        rng.Collapse wdCollapseEnd
+        rng.InsertBreak Type:=wdSectionBreakNextPage
         
-        With sec.PageSetup
-            .PaperSize = wdPaperA4
-            .Orientation = wdOrientPortrait
-            .LeftMargin = MillimetersToPoints(25)
-            .RightMargin = MillimetersToPoints(10)
-            .TopMargin = MillimetersToPoints(10)
-            .BottomMargin = MillimetersToPoints(25)
-            .FooterDistance = MillimetersToPoints(5)
-            .HeaderDistance = MillimetersToPoints(5)
-            .DifferentFirstPageHeaderFooter = True
+        Set rng = doc.Content
+        rng.Collapse wdCollapseEnd
+        rng.Text = sectionsList(i) & vbCrLf & "Текст первой страницы раздела..." & Chr(12) & "Текст второй страницы раздела (маленькая рамка 15 мм)..."
+        
+        With doc.Sections(doc.Sections.Count).Range
+            .Font.Name = "Times New Roman"
+            .Font.Size = 14
+            .Paragraphs(1).Range.Bold = True
+            .Paragraphs(1).Alignment = wdAlignParagraphCenter
+            .Paragraphs(2).Range.Bold = False
+            .Paragraphs(2).Alignment = wdAlignParagraphJustify
         End With
-        
-        sec.Headers(wdHeaderFooterFirstPage).LinkToPrevious = False
-        sec.Headers(wdHeaderFooterPrimary).LinkToPrevious = False
-        sec.Footers(wdHeaderFooterFirstPage).LinkToPrevious = False
-        sec.Footers(wdHeaderFooterPrimary).LinkToPrevious = False
-        
-        sec.Headers(wdHeaderFooterFirstPage).Range.Delete
-        sec.Headers(wdHeaderFooterPrimary).Range.Delete
-        sec.Footers(wdHeaderFooterFirstPage).Range.Delete
-        sec.Footers(wdHeaderFooterPrimary).Range.Delete
-        
-        ' Внешняя рамка листа
-        DrawOuterBorder sec.Headers(wdHeaderFooterFirstPage)
-        DrawOuterBorder sec.Headers(wdHeaderFooterPrimary)
-        
-        ' Штампы
-        CreateBigStamp sec.Footers(wdHeaderFooterFirstPage)
-        CreateSmallStamp sec.Footers(wdHeaderFooterPrimary)
     Next i
     
+    ' 3. Настраиваем 2-й раздел (создаём эталонные рамки и штампы ОДИН раз)
+    Set sec = doc.Sections(2)
+    SetupSectionPage sec
+    
+    DrawBorder sec.Headers(wdHeaderFooterFirstPage)
+    DrawBorder sec.Headers(wdHeaderFooterPrimary)
+    
+    AddBigStamp sec.Footers(wdHeaderFooterFirstPage), CStr(sectionsList(0))
+    AddSmallStamp sec.Footers(wdHeaderFooterPrimary)
+    
+    ' 4. Для остальных разделов (с 3-го по 8-й) мгновенно клонируем готовые колонтитулы!
+    For i = 3 To doc.Sections.Count
+        Set sec = doc.Sections(i)
+        SetupSectionPage sec
+        
+        ' Копируем внешние рамки и штампы из 2-го раздела без перестройки таблиц
+        sec.Headers(wdHeaderFooterFirstPage).Range.FormattedText = doc.Sections(2).Headers(wdHeaderFooterFirstPage).Range.FormattedText
+        sec.Headers(wdHeaderFooterPrimary).Range.FormattedText = doc.Sections(2).Headers(wdHeaderFooterPrimary).Range.FormattedText
+        sec.Footers(wdHeaderFooterFirstPage).Range.FormattedText = doc.Sections(2).Footers(wdHeaderFooterFirstPage).Range.FormattedText
+        sec.Footers(wdHeaderFooterPrimary).Range.FormattedText = doc.Sections(2).Footers(wdHeaderFooterPrimary).Range.FormattedText
+        
+        ' Обновляем только название текущего раздела в скопированном большом штампе
+        PutTxt sec.Footers(wdHeaderFooterFirstPage).Range.Tables(1).Cell(4, 6), CStr(sectionsList(i - 2)), 10, True
+
+    Next i
+    
+    ' Возвращаем обычный вид разметки страницы и обновляем номера листов
+    doc.ActiveWindow.View.Type = origView
     doc.Fields.Update
     Application.ScreenUpdating = True
-    MsgBox "Готово! Создано разделов с рамками: " & (doc.Sections.Count - 1), vbInformation
+    MsgBox "Готово! Создано 15 страниц.", vbInformation
 End Sub
 
-Private Sub InsertSectionBreakBeforeText(doc As Document, targetText As String)
-    Dim p As Paragraph
-    Dim cleanTxt As String
+Private Sub SetupSectionPage(sec As Section)
+    With sec.PageSetup
+        .PaperSize = wdPaperA4
+        .Orientation = wdOrientPortrait
+        .LeftMargin = MillimetersToPoints(25)
+        .RightMargin = MillimetersToPoints(10)
+        .TopMargin = MillimetersToPoints(10)
+        .BottomMargin = MillimetersToPoints(22)
+        .FooterDistance = MillimetersToPoints(5)
+        .HeaderDistance = MillimetersToPoints(5)
+        .DifferentFirstPageHeaderFooter = True
+    End With
     
-    For Each p In doc.Paragraphs
-        cleanTxt = UCase(Trim(p.Range.Text))
-        cleanTxt = Replace(cleanTxt, Chr(13), "")
-        cleanTxt = Replace(cleanTxt, Chr(7), "")
-        
-        If Len(cleanTxt) > 0 And Len(cleanTxt) < 60 Then
-            If InStr(1, cleanTxt, UCase(targetText), vbTextCompare) > 0 Then
-                If Not IsNumeric(Right(cleanTxt, 1)) Or InStr(1, cleanTxt, "ГЛАВА", vbTextCompare) > 0 Then
-                    If p.Range.Start > 10 Then
-                        Dim prevChar As String
-                        prevChar = doc.Range(p.Range.Start - 1, p.Range.Start).Text
-                        If prevChar <> Chr(12) Then
-                            Dim rng As Range
-                            Set rng = p.Range
-                            rng.Collapse wdCollapseStart
-                            rng.InsertBreak Type:=wdSectionBreakNextPage
-                        End If
-                    End If
-                End If
-            End If
-        End If
-    Next p
+    sec.Headers(wdHeaderFooterFirstPage).LinkToPrevious = False
+    sec.Headers(wdHeaderFooterPrimary).LinkToPrevious = False
+    sec.Footers(wdHeaderFooterFirstPage).LinkToPrevious = False
+    sec.Footers(wdHeaderFooterPrimary).LinkToPrevious = False
+    
+    sec.Headers(wdHeaderFooterFirstPage).Range.Text = ""
+    sec.Headers(wdHeaderFooterPrimary).Range.Text = ""
+    sec.Footers(wdHeaderFooterFirstPage).Range.Text = ""
+    sec.Footers(wdHeaderFooterPrimary).Range.Text = ""
 End Sub
 
-Private Sub DrawOuterBorder(hdr As HeaderFooter)
+Private Sub DrawBorder(hdr As HeaderFooter)
     Dim shp As Shape
     Set shp = hdr.Shapes.AddShape(msoShapeRectangle, _
-        Left:=MillimetersToPoints(20), _
-        Top:=MillimetersToPoints(5), _
-        Width:=MillimetersToPoints(185), _
-        Height:=MillimetersToPoints(287), _
-        Anchor:=hdr.Range)
-        
-    With shp
-        .RelativeHorizontalPosition = wdRelativeHorizontalPositionPage
-        .RelativeVerticalPosition = wdRelativeVerticalPositionPage
-        .Fill.Visible = msoFalse
-        .Line.Visible = msoTrue
-        .Line.ForeColor.RGB = RGB(0, 0, 0)
-        .Line.Weight = 1.5
-        .WrapFormat.Type = wdWrapNone
-    End With
+        MillimetersToPoints(20), MillimetersToPoints(5), _
+        MillimetersToPoints(185), MillimetersToPoints(287), hdr.Range)
+    shp.RelativeHorizontalPosition = wdRelativeHorizontalPositionPage
+    shp.RelativeVerticalPosition = wdRelativeVerticalPositionPage
+    shp.Fill.Visible = msoFalse
+    shp.Line.ForeColor.RGB = RGB(0, 0, 0)
+    shp.Line.Weight = 1.5
+    shp.WrapFormat.Type = wdWrapNone
 End Sub
 
-Private Sub CreateBigStamp(ftr As HeaderFooter)
+Private Sub AddBigStamp(ftr As HeaderFooter, secName As String)
+    Dim rng As Range
     Dim tbl As Table
-    Dim colWidths As Variant
+    Dim w As Variant
     
-    Set tbl = ftr.Range.Tables.Add(Range:=ftr.Range, NumRows:=8, NumColumns:=9)
-    ' Строгие размеры по ГОСТ 2.104-2006 Форма 2 (сумма = 185 мм)
-    colWidths = Array(7, 10, 23, 15, 10, 70, 15, 15, 20)
+    Set rng = ftr.Range
+    rng.Collapse wdCollapseStart
+    Set tbl = ftr.Range.Tables.Add(rng, 8, 9)
+    w = Array(7, 10, 23, 15, 10, 70, 15, 15, 20)
     
-    FormatStampTable tbl, colWidths, 8, 252
+    SetupTable tbl, w, 8, 252
     
-    ' Объединение ячеек (справа налево и снизу вверх)
-    tbl.Cell(6, 7).Merge MergeTo:=tbl.Cell(8, 9) ' Вуз / кафедра
-    tbl.Cell(4, 6).Merge MergeTo:=tbl.Cell(8, 6) ' Наименование раздела
-    tbl.Cell(1, 6).Merge MergeTo:=tbl.Cell(3, 9) ' Шифр документа
+    tbl.Cell(6, 7).Merge tbl.Cell(8, 9)
+    tbl.Cell(4, 6).Merge tbl.Cell(8, 6)
+    tbl.Cell(1, 6).Merge tbl.Cell(3, 9)
     
-    SetCellText tbl.Cell(3, 1), "Изм.", 7
-    SetCellText tbl.Cell(3, 2), "Лист", 7
-    SetCellText tbl.Cell(3, 3), "№ докум.", 7
-    SetCellText tbl.Cell(3, 4), "Подпись", 7
-    SetCellText tbl.Cell(3, 5), "Дата", 7
+    PutTxt tbl.Cell(3, 1), "Изм.", 6
+    PutTxt tbl.Cell(3, 2), "Лист", 7
+    PutTxt tbl.Cell(3, 3), "№ докум.", 7
+    PutTxt tbl.Cell(3, 4), "Подпись", 7
+    PutTxt tbl.Cell(3, 5), "Дата", 7
     
-    SetCellText tbl.Cell(4, 1), "Разраб.", 7
-    SetCellText tbl.Cell(5, 1), "Провер.", 7
-    SetCellText tbl.Cell(6, 1), "Реценз.", 7
-    SetCellText tbl.Cell(7, 1), "Н. контр.", 7
-    SetCellText tbl.Cell(8, 1), "Утверд.", 7
+    PutTxt tbl.Cell(4, 1), "Разраб.", 6
+    PutTxt tbl.Cell(5, 1), "Провер.", 6
+    PutTxt tbl.Cell(6, 1), "Реценз.", 6
+    PutTxt tbl.Cell(7, 1), "Н. контр.", 6
+    PutTxt tbl.Cell(8, 1), "Утверд.", 6
     
-    SetCellText tbl.Cell(4, 7), "Лит.", 8
-    SetCellText tbl.Cell(4, 8), "Лист", 8
-    SetCellText tbl.Cell(4, 9), "Листов", 8
+    PutTxt tbl.Cell(4, 7), "Лит.", 8
+    PutTxt tbl.Cell(4, 8), "Лист", 8
+    PutTxt tbl.Cell(4, 9), "Листов", 8
     
-    InsertPageField tbl.Cell(5, 8), "PAGE"
-    InsertPageField tbl.Cell(5, 9), "NUMPAGES"
+    PutField tbl.Cell(5, 8), "PAGE"
+    PutField tbl.Cell(5, 9), "NUMPAGES"
     
-    SetCellText tbl.Cell(1, 6), "ВКР 00.00.00 0.000-0", 12, True
-    SetCellText tbl.Cell(4, 6), "НАИМЕНОВАНИЕ РАЗДЕЛА", 11, True
-    SetCellText tbl.Cell(6, 7), "АлтГУ, кафедра ИБ", 9, True
+    PutTxt tbl.Cell(1, 6), "ВКР 00.00.00 0.000-0", 12, True
+    PutTxt tbl.Cell(4, 6), secName, 10, True
+    PutTxt tbl.Cell(6, 7), "АлтГУ, кафедра ИБ", 9, True
 End Sub
 
-Private Sub CreateSmallStamp(ftr As HeaderFooter)
+
+Private Sub AddSmallStamp(ftr As HeaderFooter)
+    Dim rng As Range
     Dim tbl As Table
-    Dim colWidths As Variant
+    Dim w As Variant
     
-    Set tbl = ftr.Range.Tables.Add(Range:=ftr.Range, NumRows:=3, NumColumns:=7)
-    ' Строгие размеры по ГОСТ 2.104-2006 Форма 2а: 7+10+23+15+10 = 65 мм, далее 110 мм (шифр) и 10 мм (Лист). Сумма = 185 мм
-    colWidths = Array(7, 10, 23, 15, 10, 110, 10)
+    Set rng = ftr.Range
+    rng.Collapse wdCollapseStart
+    Set tbl = ftr.Range.Tables.Add(rng, 3, 7)
+    w = Array(7, 10, 23, 15, 10, 110, 10)
     
-    FormatStampTable tbl, colWidths, 3, 277
+    SetupTable tbl, w, 3, 277
     
-    ' Объединение ячеек
-    tbl.Cell(2, 7).Merge MergeTo:=tbl.Cell(3, 7) ' Номер листа
-    tbl.Cell(1, 6).Merge MergeTo:=tbl.Cell(3, 6) ' Шифр документа (110 мм)
+    tbl.Cell(2, 7).Merge tbl.Cell(3, 7)
+    tbl.Cell(1, 6).Merge tbl.Cell(3, 6)
     
-    SetCellText tbl.Cell(3, 1), "Изм.", 7
-    SetCellText tbl.Cell(3, 2), "Лист", 7
-    SetCellText tbl.Cell(3, 3), "№ докум.", 7
-    SetCellText tbl.Cell(3, 4), "Подпись", 7
-    SetCellText tbl.Cell(3, 5), "Дата", 7
-    SetCellText tbl.Cell(1, 7), "Лист", 7
+    PutTxt tbl.Cell(3, 1), "Изм.", 6
+    PutTxt tbl.Cell(3, 2), "Лист", 7
+    PutTxt tbl.Cell(3, 3), "№ докум.", 7
+    PutTxt tbl.Cell(3, 4), "Подпись", 7
+    PutTxt tbl.Cell(3, 5), "Дата", 7
+    PutTxt tbl.Cell(1, 7), "Лист", 7
     
-    SetCellText tbl.Cell(1, 6), "ВКР 00.00.00 0.000-0", 12, True
-    InsertPageField tbl.Cell(2, 7), "PAGE"
+    PutTxt tbl.Cell(1, 6), "ВКР 00.00.00 0.000-0", 12, True
+    PutField tbl.Cell(2, 7), "PAGE"
 End Sub
 
-Private Sub FormatStampTable(tbl As Table, colWidths As Variant, numRows As Integer, topPosMM As Double)
+Private Sub SetupTable(tbl As Table, w As Variant, rowsCount As Integer, topMM As Double)
     Dim r As Integer, c As Integer
+    tbl.AllowAutoFit = False
+    tbl.Borders.Enable = False
+    tbl.Rows.WrapAroundText = True
+    tbl.Rows.HorizontalPosition = MillimetersToPoints(20)
+    tbl.Rows.RelativeHorizontalPosition = wdRelativeHorizontalPositionPage
+    tbl.Rows.VerticalPosition = MillimetersToPoints(topMM)
+    tbl.Rows.RelativeVerticalPosition = wdRelativeVerticalPositionPage
+    tbl.Rows.AllowOverlap = True
+    tbl.TopPadding = 0
+    tbl.BottomPadding = 0
+    tbl.LeftPadding = 0
+    tbl.RightPadding = 0
     
-    With tbl
-        .AllowAutoFit = False
-        .Borders.Enable = False
-        
-        .Rows.WrapAroundText = True
-        .Rows.HorizontalPosition = MillimetersToPoints(20)
-        .Rows.RelativeHorizontalPosition = wdRelativeHorizontalPositionPage
-        .Rows.VerticalPosition = MillimetersToPoints(topPosMM)
-        .Rows.RelativeVerticalPosition = wdRelativeVerticalPositionPage
-        .Rows.AllowOverlap = True
-        
-        .TopPadding = 0
-        .BottomPadding = 0
-        .LeftPadding = MillimetersToPoints(0.2)
-        .RightPadding = MillimetersToPoints(0.2)
-        
-        ' Включаем ТОЛЬКО верхнюю и внутренние линии (левая, правая и нижняя уже нарисованы внешней рамкой листа!)
-        .Borders(wdBorderTop).LineStyle = wdLineStyleSingle
-        .Borders(wdBorderTop).LineWidth = wdLineWidth150pt
-        
-        .Borders(wdBorderHorizontal).LineStyle = wdLineStyleSingle
-        .Borders(wdBorderHorizontal).LineWidth = wdLineWidth150pt
-        
-        .Borders(wdBorderVertical).LineStyle = wdLineStyleSingle
-        .Borders(wdBorderVertical).LineWidth = wdLineWidth150pt
-    End With
+    tbl.Borders(wdBorderTop).LineStyle = wdLineStyleSingle
+    tbl.Borders(wdBorderTop).LineWidth = wdLineWidth150pt
+    tbl.Borders(wdBorderHorizontal).LineStyle = wdLineStyleSingle
+    tbl.Borders(wdBorderHorizontal).LineWidth = wdLineWidth150pt
+    tbl.Borders(wdBorderVertical).LineStyle = wdLineStyleSingle
+    tbl.Borders(wdBorderVertical).LineWidth = wdLineWidth150pt
     
-    ' Жёстко фиксируем ширину каждого столбца и каждой ячейки
-    For c = 1 To UBound(colWidths) + 1
-        tbl.Columns(c).PreferredWidthType = wdPreferredWidthPoints
-        tbl.Columns(c).PreferredWidth = MillimetersToPoints(colWidths(c - 1))
-    Next c
-    
-    For r = 1 To numRows
+    For r = 1 To rowsCount
         tbl.Rows(r).HeightRule = wdRowHeightExactly
         tbl.Rows(r).Height = MillimetersToPoints(5)
-        For c = 1 To UBound(colWidths) + 1
+        For c = 1 To UBound(w) + 1
             With tbl.Cell(r, c)
-                .Width = MillimetersToPoints(colWidths(c - 1))
+                .Width = MillimetersToPoints(w(c - 1))
                 .VerticalAlignment = wdCellAlignVerticalCenter
+                .LeftPadding = 0
+                .RightPadding = 0
+                .TopPadding = 0
+                .BottomPadding = 0
             End With
         Next c
     Next r
 End Sub
 
-
-
-Private Sub SetCellText(cel As Cell, txt As String, fSize As Integer, Optional isBold As Boolean = False)
+Private Sub PutTxt(cel As Cell, txt As String, sz As Integer, Optional bld As Boolean = False)
     cel.Range.Text = txt
-    With cel.Range.Font
-        .Name = "Times New Roman"
-        .Size = fSize
-        .Bold = isBold
-    End With
+    cel.Range.Font.Name = "Times New Roman"
+    cel.Range.Font.Size = sz
+    cel.Range.Font.Bold = bld
     cel.Range.ParagraphFormat.Alignment = wdAlignParagraphCenter
     cel.Range.ParagraphFormat.SpaceBefore = 0
     cel.Range.ParagraphFormat.SpaceAfter = 0
     cel.Range.ParagraphFormat.LineSpacingRule = wdLineSpaceSingle
 End Sub
 
-Private Sub InsertPageField(cel As Cell, fieldName As String)
+Private Sub PutField(cel As Cell, fName As String)
     Dim rng As Range
     cel.Range.Text = ""
     Set rng = cel.Range
     rng.Collapse wdCollapseStart
-    
-    rng.Fields.Add Range:=rng, Type:=wdFieldEmpty, Text:=fieldName, PreserveFormatting:=True
-    
-    With cel.Range.Font
-        .Name = "Times New Roman"
-        .Size = 10
-    End With
+    rng.Fields.Add rng, wdFieldEmpty, fName, True
+    cel.Range.Font.Name = "Times New Roman"
+    cel.Range.Font.Size = 10
     cel.Range.ParagraphFormat.Alignment = wdAlignParagraphCenter
 End Sub
