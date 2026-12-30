@@ -121,11 +121,11 @@ Private Sub DrawBorder(hdr As HeaderFooter)
     shp.Line.Weight = 1.5
     shp.WrapFormat.Type = wdWrapNone
 End Sub
-
 Private Sub AddBigStamp(ftr As HeaderFooter, secName As String)
     Dim rng As Range
     Dim tbl As Table
     Dim w As Variant
+    Dim r As Integer, c As Integer
     
     Set rng = ftr.Range
     rng.Collapse wdCollapseStart
@@ -134,10 +134,32 @@ Private Sub AddBigStamp(ftr As HeaderFooter, secName As String)
     
     SetupTable tbl, w, 8, 252
     
+    ' 1. Делаем тонкими (0.5 пт) вспомогательные горизонтальные линии ДО объединения ячеек
+    ' Верхние пустые строки в левой части (строки 1 и 2)
+    For r = 1 To 2
+        For c = 1 To 5
+            tbl.Cell(r, c).Borders(wdBorderBottom).LineWidth = wdLineWidth050pt
+        Next c
+    Next r
+    
+    ' Строки должностей в левой части (строки 4, 5, 6, 7)
+    For r = 4 To 7
+        For c = 1 To 5
+            tbl.Cell(r, c).Borders(wdBorderBottom).LineWidth = wdLineWidth050pt
+        Next c
+    Next r
+    
+    ' Линия под заголовками Лит. / Лист / Листов (4-я строка, столбцы 7-9)
+    For c = 7 To 9
+        tbl.Cell(4, c).Borders(wdBorderBottom).LineWidth = wdLineWidth050pt
+    Next c
+    
+    ' 2. Объединяем основные ячейки
     tbl.Cell(6, 7).Merge tbl.Cell(8, 9)
     tbl.Cell(4, 6).Merge tbl.Cell(8, 6)
     tbl.Cell(1, 6).Merge tbl.Cell(3, 9)
     
+    ' 3. Заполняем текст
     PutTxt tbl.Cell(3, 1), "Изм.", 6
     PutTxt tbl.Cell(3, 2), "Лист", 7
     PutTxt tbl.Cell(3, 3), "№ докум.", 7
@@ -162,11 +184,11 @@ Private Sub AddBigStamp(ftr As HeaderFooter, secName As String)
     PutTxt tbl.Cell(6, 7), "АлтГУ, кафедра ИБ", 9, True
 End Sub
 
-
 Private Sub AddSmallStamp(ftr As HeaderFooter)
     Dim rng As Range
     Dim tbl As Table
     Dim w As Variant
+    Dim r As Integer, c As Integer
     
     Set rng = ftr.Range
     rng.Collapse wdCollapseStart
@@ -175,9 +197,18 @@ Private Sub AddSmallStamp(ftr As HeaderFooter)
     
     SetupTable tbl, w, 3, 277
     
+    ' 1. Делаем тонкими (0.5 пт) две верхние горизонтальные линии в левой части (строки 1 и 2, столбцы 1-5)
+    For r = 1 To 2
+        For c = 1 To 5
+            tbl.Cell(r, c).Borders(wdBorderBottom).LineWidth = wdLineWidth050pt
+        Next c
+    Next r
+    
+    ' 2. Объединяем ячейки
     tbl.Cell(2, 7).Merge tbl.Cell(3, 7)
     tbl.Cell(1, 6).Merge tbl.Cell(3, 6)
     
+    ' 3. Заполняем текст
     PutTxt tbl.Cell(3, 1), "Изм.", 6
     PutTxt tbl.Cell(3, 2), "Лист", 7
     PutTxt tbl.Cell(3, 3), "№ докум.", 7
@@ -204,6 +235,7 @@ Private Sub SetupTable(tbl As Table, w As Variant, rowsCount As Integer, topMM A
     tbl.LeftPadding = 0
     tbl.RightPadding = 0
     
+    ' Базовые границы задаём сплошной основной линией (1.5 пт)
     tbl.Borders(wdBorderTop).LineStyle = wdLineStyleSingle
     tbl.Borders(wdBorderTop).LineWidth = wdLineWidth150pt
     tbl.Borders(wdBorderHorizontal).LineStyle = wdLineStyleSingle
